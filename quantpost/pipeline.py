@@ -264,7 +264,8 @@ def _relocate(path: str) -> str:
         return path
     except ValueError:
         pass
-    parts = p.parts
+    import re
+    parts = tuple(x for x in re.split(r"[\\/]", path) if x)  # Windows 存的路徑搬到 Linux（GitHub）也能拆
     if "output" in parts:
         i = len(parts) - 1 - parts[::-1].index("output")
         cand = OUTPUT_DIR.joinpath(*parts[i + 1:])
