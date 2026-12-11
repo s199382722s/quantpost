@@ -1,0 +1,11 @@
+yfinance>=1.0
+pandas
+matplotlib
+pillow
+flask
+anthropic
+feedparser
+requests
+lxml
+tzdata
+waitress

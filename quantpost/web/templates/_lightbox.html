@@ -1,0 +1,73 @@
+<!-- 圖片預覽（燈箱）：點有 data-lb 容器內的圖片即可放大；← → 切換、Esc 或點背景關閉 -->
+<style>
+  [data-lb] img { cursor: zoom-in; }
+  #lb { position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.86); display:none;
+        flex-direction:column; align-items:center; justify-content:center; padding:56px 72px 64px; }
+  #lb.open { display:flex; }
+  #lb img { max-width:100%; max-height:100%; object-fit:contain; border-radius:6px; box-shadow:0 10px 40px rgba(0,0,0,.5);
+            cursor:default; background:#fff; }
+  #lb .lb-top { position:absolute; top:0; left:0; right:0; display:flex; align-items:center; gap:12px; padding:12px 16px;
+                color:#eee; font-size:14px; }
+  #lb .lb-cap { flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #lb .lb-count { color:#aaa; font-variant-numeric:tabular-nums; }
+  #lb a, #lb button { color:#eee; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2);
+                      border-radius:8px; padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; text-decoration:none; }
+  #lb a:hover, #lb button:hover { background:rgba(255,255,255,.22); }
+  #lb .lb-nav { position:absolute; top:50%; transform:translateY(-50%); width:44px; height:64px; font-size:26px; padding:0; }
+  #lb .lb-prev { left:14px; } #lb .lb-next { right:14px; }
+  #lb .lb-hint { position:absolute; bottom:16px; color:#999; font-size:12px; }
+  @media (max-width:700px) { #lb { padding:52px 8px 48px; } #lb .lb-nav { width:36px; height:52px; } }
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片預覽">
+  <div class="lb-top">
+    <span class="lb-cap" id="lbCap"></span><span class="lb-count" id="lbCount"></span>
+    <a id="lbOpen" href="#" target="_blank" rel="noopener">開新分頁</a>
+    <a id="lbDl" href="#" download>↓ 下載</a>
+    <button type="button" id="lbClose" aria-label="關閉預覽">✕</button>
+  </div>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="上一張">‹</button>
+  <img id="lbImg" alt="">
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="下一張">›</button>
+  <div class="lb-hint">← → 切換　Esc 關閉</div>
+</div>
+<script>
+(() => {
+  const lb = document.getElementById("lb"), img = document.getElementById("lbImg");
+  let list = [], idx = 0;
+  const visible = (el) => el.offsetParent !== null;  // 隱藏的（另一套深淺色、收起的比較圖）不算
+  const dl = (src) => src.split("?")[0].replace("/files/", "/download/");
+  function show(i) {
+    idx = (i + list.length) % list.length;
+    const el = list[idx], src = el.currentSrc || el.src;
+    img.src = src; img.alt = el.alt || "";
+    document.getElementById("lbCap").textContent = el.alt || "";
+    document.getElementById("lbCount").textContent = list.length > 1 ? `${idx + 1} / ${list.length}` : "";
+    document.getElementById("lbOpen").href = src;
+    document.getElementById("lbDl").href = dl(src);
+    document.getElementById("lbPrev").hidden = document.getElementById("lbNext").hidden = list.length < 2;
+  }
+  function open(el) {
+    const group = el.closest("[data-lb]");
+    list = [...group.querySelectorAll("img")].filter((x) => visible(x) || x === el);
+    lb.classList.add("open"); document.body.style.overflow = "hidden";
+    show(Math.max(0, list.indexOf(el)));
+    document.getElementById("lbClose").focus();
+  }
+  function close() { lb.classList.remove("open"); document.body.style.overflow = ""; img.src = ""; }
+  document.addEventListener("click", (e) => {
+    const el = e.target.closest("[data-lb] img");
+    if (!el || lb.contains(el)) return;
+    e.preventDefault(); open(el);
+  });
+  lb.addEventListener("click", (e) => { if (e.target === lb) close(); });
+  document.getElementById("lbClose").onclick = close;
+  document.getElementById("lbPrev").onclick = () => show(idx - 1);
+  document.getElementById("lbNext").onclick = () => show(idx + 1);
+  document.addEventListener("keydown", (e) => {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowLeft") show(idx - 1);
+    else if (e.key === "ArrowRight") show(idx + 1);
+  });
+})();
+</script>

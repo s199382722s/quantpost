@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>登入｜發文工作台</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";</script>
+<style>
+  :root { --bg:#141414; --panel:#1e1e1e; --line:#333; --text:#efefef; --muted:#9c9c9c; --accent:#2a7de1; --down:#eb6263; }
+  [data-theme="light"] { --bg:#f4f4f4; --panel:#fff; --line:#e2e2e2; --text:#191919; --muted:#666; --down:#dc3c3d; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--text);
+         font:15px/1.6 "Microsoft JhengHei","PingFang TC",system-ui,sans-serif; padding:16px; }
+  form { width:100%; max-width:360px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:24px; }
+  h1 { font-size:18px; margin:0 0 4px; } h1::before { content:"■ "; color:var(--accent); }
+  p { color:var(--muted); font-size:13px; margin:0 0 16px; }
+  input { width:100%; font:inherit; color:var(--text); background:transparent; border:1px solid var(--line);
+          border-radius:8px; padding:10px 12px; }
+  input:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  button { width:100%; margin-top:12px; font:inherit; font-weight:700; color:#fff; background:var(--accent);
+           border:none; border-radius:8px; padding:10px; cursor:pointer; }
+  .err { color:var(--down); font-size:13px; margin:10px 0 0; }
+  a { color:var(--accent); font-size:13px; display:inline-block; margin-top:14px; text-decoration:none; }
+</style>
+</head>
+<body>
+<form method="post" action="/login">
+  <input type="hidden" name="next" value="{{ nxt }}">
+  {% if configured %}
+  <h1>發文工作台</h1>
+  <p>登入後可以抓最新數據、產生貼文。只想看報告不用登入。</p>
+  <label for="pw" style="position:absolute;left:-9999px">密碼</label>
+  <input id="pw" type="password" name="password" placeholder="密碼" autocomplete="current-password" autofocus required>
+  <button type="submit">登入</button>
+  {% elif local %}
+  <h1>設定登入密碼</h1>
+  <p>第一次使用：設定發文工作台的密碼（至少 10 個字元）。之後從手機或其他電腦開公開網址時，用這組密碼登入。</p>
+  <label for="pw" style="position:absolute;left:-9999px">新密碼</label>
+  <input id="pw" type="password" name="password" placeholder="新密碼" autocomplete="new-password" minlength="10" autofocus required>
+  <label for="pw2" style="position:absolute;left:-9999px">再輸入一次</label>
+  <input id="pw2" type="password" name="confirm" placeholder="再輸入一次" autocomplete="new-password" minlength="10" required style="margin-top:8px">
+  <button type="submit">設定並登入</button>
+  {% else %}
+  <h1>發文工作台</h1>
+  <p>這個網站還沒設定密碼，目前只開放看報告。</p>
+  {% endif %}
+  {% if err %}<p class="err" role="alert">{{ err }}</p>{% endif %}
+  <a href="/browse">← 直接看報告</a>
+</form>
+</body>
+</html>

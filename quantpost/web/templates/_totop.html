@@ -1,0 +1,22 @@
+<!-- 回到頂端：往下捲超過一個畫面高度才出現 -->
+<style>
+  #toTop { position:fixed; right:24px; bottom:24px; z-index:900; width:48px; height:48px; border-radius:50%;
+           display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0;
+           background:var(--accent, #257de0); color:#fff; border:none; cursor:pointer; font:700 11px/1 inherit;
+           box-shadow:0 4px 14px rgba(0,0,0,.28); opacity:0; transform:translateY(12px); pointer-events:none;
+           transition:opacity .2s, transform .2s; }
+  #toTop.show { opacity:1; transform:none; pointer-events:auto; }
+  #toTop:hover { filter:brightness(1.1); }
+  #toTop:focus-visible { outline:3px solid #f2a600; outline-offset:2px; }
+  #toTop .arr { font-size:18px; line-height:16px; }
+  @media print { #toTop { display:none; } }
+</style>
+<button type="button" id="toTop" aria-label="回到頂端" title="回到頂端"><span class="arr">↑</span>TOP</button>
+<script>
+(() => {
+  const b = document.getElementById("toTop");
+  const upd = () => b.classList.toggle("show", window.scrollY > window.innerHeight * 0.8);
+  window.addEventListener("scroll", upd, { passive: true }); upd();
+  b.onclick = () => window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+})();
+</script>

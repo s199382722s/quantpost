@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ brand.name }}｜發文工作台</title>
+<style>
+  :root { --bg:#141414; --panel:#1e1e1e; --panel2:#262626; --line:#333; --text:#efefef; --muted:#9c9c9c;
+          --accent:{{ brand.accent }}; --up:#0aac23; --down:#eb6263; --warn:#fbb315; }
+  [data-theme="light"] { --bg:#f4f4f4; --panel:#ffffff; --panel2:#f6f6f6; --line:#e2e2e2; --text:#191919; --muted:#666;
+          --up:#008a17; --down:#dc3c3d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 "Microsoft JhengHei","PingFang TC",system-ui,sans-serif; }
+  header { position:sticky; top:0; z-index:5; display:flex; gap:12px; align-items:center; padding:12px 24px;
+           background:var(--panel); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0 12px 0 0; }
+  header h1 span { color:var(--accent); }
+  select, button, input[type=text], textarea { font:inherit; color:var(--text); background:var(--panel2);
+           border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+  button { cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  button:disabled { opacity:.5; cursor:wait; }
+  #status { color:var(--muted); font-size:13px; }
+  .spacer { flex:1; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 420px; gap:20px; padding:18px 24px; max-width:1500px; margin:auto; }
+  @media (max-width:1100px) { main { grid-template-columns:minmax(0,1fr); } }
+  @media (max-width:640px) {
+    main { padding:12px; gap:12px; }
+    header { padding:10px 12px; gap:8px; }
+    header h1 { font-size:16px; flex-basis:100%; }
+    header select { flex:1 1 140px; min-width:0; }
+    #btnTheme .tx { display:none; }
+    .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .panel { padding:12px; }
+    .block { grid-template-columns:22px 84px minmax(0,1fr); gap:10px; }
+    .block .thumb { width:84px; height:56px; }
+    .blk-tools { flex-wrap:wrap; gap:10px; }
+  }
+  .tablewrap { overflow-x:auto; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:14px; }
+  .panel h2 { font-size:16px; margin:0 0 12px; }
+  .banner { border-left:4px solid var(--warn); }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .kpi { background:var(--panel2); border-radius:10px; padding:10px 12px; }
+  .kpi .n { font-size:13px; color:var(--muted); }
+  .kpi .v { font-size:22px; font-weight:700; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  label.f { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+  textarea, input[type=text] { width:100%; }
+  textarea { min-height:70px; resize:vertical; line-height:1.6; }
+  .block { display:grid; grid-template-columns:22px 136px minmax(0,1fr); gap:14px; align-items:start;
+           border-top:1px solid var(--line); padding:10px 0; }
+  .block:first-of-type { border-top:none; }
+  .block .thumb { width:136px; height:84px; border-radius:6px; background:var(--panel2); overflow:hidden; display:flex;
+                  align-items:center; justify-content:center; color:var(--muted); font-size:12px; }
+  .block .thumb img { width:100%; height:100%; object-fit:cover; object-position:top left; display:block; }
+  .block .head { display:flex; align-items:center; gap:6px; }
+  .block .head strong { flex:1; font-size:14px; }
+  .block .head button { padding:1px 7px; font-size:12px; }
+  .block .preview { font-size:13px; color:var(--muted); margin-top:2px; cursor:pointer;
+                    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .block .preview:hover { color:var(--text); }
+  .block.editing .preview { display:none; }
+  .block textarea { display:none; margin-top:6px; font-size:14px; }
+  .block.editing textarea { display:block; }
+  .block.off .body, .block.off .thumb { opacity:.4; }
+  .blk-tools { display:flex; gap:14px; align-items:center; margin:-4px 0 6px; font-size:13px; }
+  details.panel > summary { cursor:pointer; font-weight:700; font-size:16px; list-style:none; }
+  details.panel > summary::-webkit-details-marker { display:none; }
+  details.panel > summary::before { content:"▸ "; color:var(--muted); }
+  details.panel[open] > summary::before { content:"▾ "; }
+  details.panel[open] > summary { margin-bottom:12px; }
+  .kpi .v { font-size:20px; }
+  .banner { padding:10px 14px; font-size:14px; }
+  input[type=checkbox] { width:18px; height:18px; margin-top:4px; accent-color:var(--accent); }
+  aside { position:sticky; top:76px; align-self:start; max-height:calc(100vh - 92px); overflow:auto; padding-right:2px; }
+  @media (max-width:1100px) { aside { position:static; max-height:none; overflow:visible; } }
+  .seg { display:flex; flex-wrap:wrap; gap:6px; }
+  .step { border-top:1px solid var(--line); padding:12px 0 4px; margin-top:12px; }
+  .step:first-of-type { border-top:none; margin-top:0; padding-top:0; }
+  .step > h3 { display:flex; align-items:center; gap:8px; font-size:14px; margin:0 0 4px; }
+  .step > h3 .no { display:inline-grid; place-items:center; width:20px; height:20px; border-radius:50%;
+                   background:var(--accent); color:#fff; font-size:12px; }
+  .step > h3 .muted { font-weight:400; font-size:12px; }
+  .grid2 { display:grid; grid-template-columns:auto 1fr; gap:6px 12px; align-items:center; margin-top:6px; }
+  .grid2 > .k { font-size:13px; color:var(--muted); }
+  .check { display:flex; gap:8px; align-items:flex-start; font-size:13px; margin-top:10px; cursor:pointer; }
+  .check input { margin-top:2px; flex:none; }
+  .actions { position:sticky; bottom:0; background:var(--panel); border-top:1px solid var(--line);
+             margin:12px -16px -14px; padding:12px 16px; border-radius:0 0 12px 12px; display:flex; gap:8px; align-items:center; z-index:2; }
+  .actions .primary { flex:1; padding:10px; font-size:15px; }
+  .hint { font-size:12px; color:var(--muted); margin:4px 0 0; }
+  .seg label { border:1px solid var(--line); border-radius:999px; padding:4px 12px; cursor:pointer; font-size:13px; }
+  .seg input { display:none; }
+  .seg input:checked + span { color:var(--accent); font-weight:700; }
+  .seg label:has(input:checked) { border-color:var(--accent); }
+  #out textarea { min-height:260px; font-size:13px; }
+  #summary, #analysis, #conclusion { min-height:110px; font-size:13px; }
+  #conclusion { min-height:70px; }
+  .thumbs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-top:10px; }
+  .thumbs figure { margin:0; position:relative; }
+  .thumbs img { width:100%; aspect-ratio:4/5; object-fit:contain; border-radius:6px;
+                border:1px solid var(--line); background:var(--panel2); display:block; transition:transform .15s; }
+  .thumbs img:hover { transform:translateY(-2px); border-color:var(--accent); }
+  .thumbs figcaption { position:absolute; left:6px; top:6px; font-size:11px; line-height:1; padding:4px 6px; border-radius:6px;
+                       background:rgba(0,0,0,.65); color:#fff; pointer-events:none; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:10px; }
+  .muted { color:var(--muted); font-size:13px; }
+  .news li { margin:4px 0; }
+  #events td, #events th { padding:6px 8px; border-top:1px solid var(--line); text-align:left; }
+  #events th { color:var(--muted); font-weight:400; border-top:none; }
+  #events input { width:90px; font:inherit; color:var(--text); background:var(--panel2); border:1px solid var(--line); border-radius:6px; padding:3px 6px; }
+  a { color:var(--accent); }
+  .checks { list-style:none; margin:0 0 12px; padding:10px 12px; background:var(--panel2); border-radius:10px; font-size:13px; }
+  .checks li { padding:3px 0 3px 22px; position:relative; }
+  .checks li::before { position:absolute; left:0; font-weight:700; }
+  .checks li.error { color:var(--down); } .checks li.error::before { content:"✖"; }
+  .checks li.warn { color:var(--warn); } .checks li.warn::before { content:"!"; left:5px; }
+  .checks li.ok { color:var(--up); } .checks li.ok::before { content:"✓"; }
+  .ptabs { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }
+  .ptabs button { border-radius:999px; padding:4px 12px; font-size:13px; }
+  .ptabs button[aria-selected=true] { border-color:var(--accent); color:var(--accent); font-weight:700; }
+  .ptabs .dot { display:inline-block; width:7px; height:7px; border-radius:50%; margin-left:6px; vertical-align:middle; }
+  .ptabs .dot.error { background:var(--down); } .ptabs .dot.warn { background:#d28e05; } .ptabs .dot.ok { background:var(--up); }
+  .row.tight { margin-top:6px; gap:10px; }
+  button.link { background:none; border:none; padding:0; color:var(--accent); cursor:pointer; font-size:13px; }
+  .part { border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:8px; }
+  .part .ph { display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .part .ph button { padding:2px 10px; font-size:12px; }
+  .part .ph .over { color:var(--down); font-weight:700; }
+  .part pre { margin:0; white-space:pre-wrap; font:13px/1.6 inherit; font-family:inherit; }
+  @media (max-width:640px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .kpi .v { font-size:18px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>■</span> {{ brand.name }}｜發文工作台</h1>
+  <select id="date" aria-label="報告"></select>
+  <select id="runKind" aria-label="要更新的報告種類">
+    {% for key, name in kinds.items() %}<option value="{{ key }}">{{ name }}</option>{% endfor %}
+  </select>
+  <input id="ticker" placeholder="代號，例如 NVDA" aria-label="股票代號" maxlength="10" hidden
+         style="width:130px;font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 8px">
+  <button id="btnRun" class="primary">抓最新數據</button>
+  <button id="btnRewrite">重寫文字</button>
+  <label class="muted"><input type="checkbox" id="useAi" checked> 使用 AI</label>
+  <span id="status"></span>
+  <span class="spacer"></span>
+  <a href="/browse" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none">瀏覽頁</a>
+  <button id="btnTheme" aria-label="切換介面深淺色">◐<span class="tx"> 介面深淺色</span></button>
+  <form method="post" action="/logout" style="margin:0"><button type="submit" title="登出這台裝置">登出</button></form>
+</header>
+
+<main>
+  <section>
+    <div id="banner"></div>
+    <div class="panel">
+      <h2 id="asofTitle">—</h2>
+      <div class="kpis" id="kpis"></div>
+    </div>
+
+    <details class="panel" id="eventsPanel" hidden>
+      <summary>經濟數據實際值 <span class="muted" id="evSummary"></span></summary>
+      <p class="muted" style="margin:0 0 8px">會自動從 Nasdaq、FRED 補上；兩者都沒有時可在這裡手動填，再按「重寫文字」。</p>
+      <div class="tablewrap"><table id="events" style="width:100%;border-collapse:collapse;font-size:14px"></table></div>
+    </details>
+
+    <details class="panel" id="textPanel">
+      <summary>標題與重點 <span class="muted" id="headSummary"></span></summary>
+      <label class="f" for="headline">今日標題</label>
+      <input type="text" id="headline">
+      <label class="f" for="points">今日重點（一行一點）</label>
+      <textarea id="points"></textarea>
+      <label class="f" for="shortPost">短文（X / Threads 用）</label>
+      <textarea id="shortPost"></textarea>
+    </details>
+
+    <div class="panel">
+      <h2>內容積木 <span class="muted" id="blkCount"></span></h2>
+      <div class="blk-tools muted">勾選要放進貼文的區塊、↑↓ 調整順序；點縮圖預覽，點文字修改
+        <span class="spacer"></span>
+        <button type="button" class="link" id="blkAll">全選</button>
+        <button type="button" class="link" id="blkNone">全不選</button>
+        <button type="button" class="link" id="blkExpand">展開全部文字</button>
+      </div>
+      <div id="blocks" data-lb></div>
+    </div>
+
+    <details class="panel">
+      <summary>新聞來源 <span class="muted" id="newsCount"></span></summary>
+      <ul class="news" id="news"></ul>
+    </details>
+  </section>
+
+  <aside>
+    <div class="panel">
+      <h2>產生貼文</h2>
+      <div class="step">
+        <h3><span class="no">1</span>發文平台 <span class="muted">可複選，一次產生多個</span></h3>
+        <div class="seg" id="platforms">
+          {% for key, name in platforms.items() %}
+          <label><input type="checkbox" name="platform" value="{{ key }}" {% if loop.first %}checked{% endif %}><span>{{ name }}</span></label>
+          {% endfor %}
+        </div>
+        <div class="row tight"><button type="button" id="pfAll" class="link">全選</button><button type="button" id="pfNone" class="link">清除</button>
+          <span class="muted" id="pfCount"></span></div>
+      </div>
+      <div class="step">
+        <h3><span class="no">2</span>圖片</h3>
+        <div class="grid2">
+          <span class="k">風格</span>
+          <div class="seg">
+            <label><input type="radio" name="theme" value="dark" checked><span>深色專業</span></label>
+            <label><input type="radio" name="theme" value="light"><span>淺色簡約</span></label>
+          </div>
+          <span class="k">語言</span>
+          <div class="seg">
+            <label><input type="radio" name="lang" value="zh" checked><span>中文</span></label>
+            <label><input type="radio" name="lang" value="en"><span>English</span></label>
+          </div>
+          <span class="k">比例</span>
+          <div class="seg">
+            <label><input type="radio" name="size" value="4:5" checked><span>4:5 直式</span></label>
+            <label><input type="radio" name="size" value="1:1"><span>1:1 方形</span></label>
+          </div>
+        </div>
+        <label class="check"><input type="checkbox" id="recap" checked>
+          <span>附「總整理」圖<span class="hint" style="display:block">關鍵數據看板＋總結；IG / Threads 放最後，其他平台放第一張</span></span></label>
+        <p class="hint">英文版：圖上文字全換英文，IG / Threads 不放中文封面與短評。比例只影響 IG / Threads 圖卡。</p>
+      </div>
+      <div class="step">
+        <h3><span class="no">3</span>貼文重點 <span class="muted">依勾選的圖表自動整理，可直接修改</span></h3>
+        <label class="f" for="summary">重點摘要 <span class="muted">— 一行一點</span></label>
+        <textarea id="summary" rows="5" placeholder="勾選圖表後會自動整理…"></textarea>
+        <label class="f" for="analysis">觀點分析 <span class="muted">— 數字代表什麼、彼此印證還是矛盾</span></label>
+        <textarea id="analysis" rows="5" placeholder="勾選圖表後會自動整理…"></textarea>
+        <label class="f" for="conclusion">總結 <span class="muted">— 整體判斷＋接下來觀察的條件</span></label>
+        <textarea id="conclusion" rows="3" placeholder="勾選圖表後會自動整理…"></textarea>
+        <div class="row tight"><button type="button" class="link" id="btnSummary">↻ 依勾選重新整理</button>
+          <span class="muted" id="sumNote"></span></div>
+      </div>
+      <div class="actions">
+        <button id="btnSave" title="儲存標題、重點與各段文字的修改">儲存修改</button>
+        <button id="btnCompose" class="primary">產生貼文 →</button>
+      </div>
+    </div>
+
+    <div class="panel" id="out" hidden>
+      <h2 id="outTitle">貼文</h2>
+      <div class="ptabs" id="ptabs" role="tablist" aria-label="各平台貼文"></div>
+      <ul class="checks" id="checks" aria-label="發文前檢查"></ul>
+      <div id="parts"></div>
+      <textarea id="outText" aria-label="貼文文字"></textarea>
+      <div class="row">
+        <button id="btnCopy">複製全文</button>
+        <a id="zip" href="#">下載文字 + 圖片（zip）</a>
+        <span class="muted" id="outCount"></span>
+      </div>
+      <div class="thumbs" id="thumbs" data-lb></div>
+    </div>
+  </aside>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+let report = null, order = [];
+
+const fmtPct = (v) => (v == null ? "—" : `${v > 0 ? "▲" : v < 0 ? "▼" : "■"} ${v > 0 ? "+" : ""}${v.toFixed(2)}%`);
+const cls = (v) => (v > 0 ? "up" : v < 0 ? "down" : "");
+const radio = (name) => document.querySelector(`input[name=${name}]:checked`).value;
+const platformsSel = () => [...document.querySelectorAll("input[name=platform]:checked")].map((x) => x.value);
+const PF_NAMES = Object.fromEntries([...document.querySelectorAll("input[name=platform]")].map((x) => [x.value, x.nextElementSibling.textContent]));
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// 介面深淺色
+const savedTheme = localStorage.getItem("ui-theme");
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+$("#btnTheme").onclick = () => {
+  const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = t; localStorage.setItem("ui-theme", t);
+};
+
+async function loadDates(select) {
+  const list = await (await fetch("/api/reports")).json();
+  $("#date").innerHTML = list.map((r) => `<option value="${r.kind}|${r.date}">${r.date}｜${esc(r.label)}</option>`).join("");
+  if (!list.length) { $("#status").textContent = "還沒有報告，請選種類後按「抓最新數據」。"; return; }
+  if (select && list.some((r) => `${r.kind}|${r.date}` === select)) $("#date").value = select;
+  await loadReport($("#date").value);
+}
+
+async function loadReport(value) {
+  const [kind, date] = value.split("|");
+  report = await (await fetch(`/api/report/${kind}/${date}`)).json();
+  const [base, sym] = kind.split("_");
+  $("#runKind").value = base;
+  if (sym) $("#ticker").value = sym;
+  toggleTicker();
+  const m = report.meta;
+  $("#banner").innerHTML = m.mode === "template"
+    ? `<div class="panel banner"><strong>範本模式</strong>：文字由規則產生${/auth|api_key|credential/i.test(m.error || "") ? "（尚未設定 Claude API 憑證）" : ""}，發布前建議潤飾。
+       <details class="muted" style="margin-top:4px"><summary style="cursor:pointer">怎麼改用 AI 撰寫？</summary>
+       設定 Claude API 憑證後，勾選「使用 AI」再按「重寫文字」即可產生 AI 初稿（詳見 README）。
+       ${m.error ? `<div style="margin-top:4px;word-break:break-all">技術訊息：${esc(m.error)}</div>` : ""}</details></div>`
+    : `<div class="panel"><span class="muted">文字初稿由 ${esc(m.model)} 撰寫，請審稿後再發布。</span></div>`;
+  $("#asofTitle").textContent = `${report.asof}｜${report.label}`;
+  $("#kpis").innerHTML = report.tiles.map((t) => `
+    <div class="kpi"><div class="n">${esc(t.label)}</div><div class="v">${esc(t.value)}</div>
+    <div class="${t.tone === "up" ? "up" : t.tone === "down" ? "down" : "muted"}">${esc(t.delta)}</div></div>`).join("");
+  renderEvents();
+  $("#headline").value = report.content.headline;
+  $("#points").value = report.content.key_points.join("\n");
+  $("#shortPost").value = report.content.short_post;
+  $("#headSummary").textContent = "— " + (report.content.headline || "").slice(0, 40);
+  $("#newsCount").textContent = `（${Math.min(report.news.length, 12)} 則）`;
+  $("#news").innerHTML = report.news.slice(0, 12).map((n) =>
+    `<li><a href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a> <span class="muted">${esc(n.source)}</span></li>`).join("") || "<li class='muted'>無</li>";
+  applyPreset();
+}
+
+function renderEvents() {
+  const evs = report.events || [];
+  $("#eventsPanel").hidden = !evs.length;
+  const missing = evs.filter((e) => !e.actual).length;
+  $("#evSummary").textContent = evs.length ? (missing ? `— ${missing} 筆待補` : `— ${evs.length} 筆都已補上`) : "";
+  $("#eventsPanel").open = missing > 0;
+  $("#events").innerHTML = `<tr><th>時間（台灣）</th><th>事件</th><th>預期</th><th>前值</th><th>實際</th><th></th></tr>` +
+    evs.map((e, i) => `<tr><td>${esc(e.weekday_tw)} ${esc(e.tw_time)}</td><td>${esc(e.title_zh)}</td>
+      <td>${esc(e.forecast) || "—"}</td><td>${esc(e.previous) || "—"}</td>
+      <td><input id="act-${i}" value="${esc(e.actual)}" aria-label="${esc(e.title_zh)} 實際值"></td>
+      <td><button data-ev="${i}">儲存</button></td></tr>`).join("");
+}
+$("#events").addEventListener("click", async (e) => {
+  const i = e.target.dataset.ev; if (i == null) return;
+  const ev = report.events[i];
+  await fetch("/api/actual", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: ev.id, actual: document.getElementById(`act-${i}`).value }) });
+  e.target.textContent = "已儲存 ✓";
+  $("#status").textContent = "實際值已儲存；按「重寫文字」更新圖表與文字。";
+});
+
+function presetKey(pf) { return `blocks-${report.kind.split("_")[0]}-${pf || platformsSel()[0] || "ig"}`; }
+function applyPreset() {
+  const all = report.blocks.map((b) => b.id);
+  const saved = JSON.parse(localStorage.getItem(presetKey()) || "null");
+  const sel = saved ? saved.filter((id) => all.includes(id)) : all;
+  order = [...sel, ...all.filter((id) => !sel.includes(id))];
+  sumDirty = false;  // 換報告或換平台：摘要重新依勾選整理
+  renderBlocks(new Set(sel));
+}
+function savePreset(all) {
+  const sel = order.filter((id) => document.getElementById(`chk-${id}`).checked);
+  const pfs = all ? platformsSel() : [platformsSel()[0]];
+  for (const pf of pfs) if (pf) localStorage.setItem(presetKey(pf), JSON.stringify(sel));
+  return sel;
+}
+
+function renderBlocks(selected) {
+  const theme = radio("theme") + (radio("lang") === "en" && report.charts[radio("theme") + "_en"] ? "_en" : "");
+  const byId = Object.fromEntries(report.blocks.map((b) => [b.id, b]));
+  $("#blocks").innerHTML = order.map((id) => {
+    const b = byId[id], img = report.charts[theme]?.[id];
+    const readonly = id === "news" ? "readonly" : "";
+    const prev = (b.text || "").replace(/\s+/g, " ").trim();
+    return `<div class="block ${selected.has(id) ? "" : "off"}" data-id="${id}">
+      <input type="checkbox" id="chk-${id}" ${selected.has(id) ? "checked" : ""} aria-label="${esc(b.title)}">
+      <div class="thumb">${img ? `<img src="${img}?v=${report.asof}" alt="${esc(b.title)}" loading="lazy" title="點擊預覽">` : "純文字"}</div>
+      <div class="body">
+        <div class="head"><strong>${esc(b.title)}</strong>
+          <button data-mv="-1" aria-label="上移">↑</button><button data-mv="1" aria-label="下移">↓</button></div>
+        <div class="preview" data-edit title="點擊修改文字">${esc(prev) || "<span class='muted'>（沒有文字）</span>"}</div>
+        <textarea id="txt-${id}" ${readonly} aria-label="${esc(b.title)} 文字">${esc(b.text)}</textarea>
+      </div></div>`;
+  }).join("");
+  updateBlkCount();
+  queueSummary();
+}
+function updateBlkCount() {
+  const n = order.filter((x) => document.getElementById(`chk-${x}`)?.checked).length;
+  $("#blkCount").textContent = `— 已選 ${n} / ${order.length}`;
+}
+$("#blocks").addEventListener("click", (e) => {
+  const p = e.target.closest("[data-edit]"); if (!p) return;
+  const blk = p.closest(".block"); blk.classList.add("editing"); blk.querySelector("textarea").focus();
+});
+$("#blocks").addEventListener("focusout", (e) => {
+  if (e.target.tagName !== "TEXTAREA") return;
+  const blk = e.target.closest(".block"), pv = blk.querySelector(".preview");
+  pv.textContent = e.target.value.replace(/\s+/g, " ").trim() || "（沒有文字）";
+  if (!$("#blocks").classList.contains("expand")) blk.classList.remove("editing");
+});
+const setAll = (on) => { order.forEach((x) => { const c = document.getElementById(`chk-${x}`); c.checked = on;
+  c.closest(".block").classList.toggle("off", !on); }); savePreset(); updateBlkCount(); queueSummary(); };
+$("#blkAll").onclick = () => setAll(true);
+$("#blkNone").onclick = () => setAll(false);
+$("#blkExpand").onclick = () => {
+  const on = $("#blocks").classList.toggle("expand");
+  document.querySelectorAll("#blocks .block").forEach((b) => b.classList.toggle("editing", on));
+  $("#blkExpand").textContent = on ? "收合文字" : "展開全部文字";
+};
+
+$("#blocks").addEventListener("change", (e) => {
+  if (e.target.type === "checkbox") { e.target.closest(".block").classList.toggle("off", !e.target.checked); savePreset(); updateBlkCount(); queueSummary(); }
+});
+$("#blocks").addEventListener("click", (e) => {
+  const mv = e.target.dataset.mv; if (!mv) return;
+  syncTexts();
+  const id = e.target.closest(".block").dataset.id, i = order.indexOf(id), j = i + Number(mv);
+  if (j < 0 || j >= order.length) return;
+  [order[i], order[j]] = [order[j], order[i]];
+  const sel = new Set(order.filter((x) => document.getElementById(`chk-${x}`).checked));
+  renderBlocks(sel); savePreset();
+});
+function onPlatforms() {
+  const sel = platformsSel();
+  localStorage.setItem("platforms", JSON.stringify(sel));
+  $("#pfCount").textContent = sel.length ? `已選 ${sel.length} 個` : "請至少選一個平台";
+  $("#btnCompose").textContent = sel.length > 1 ? `產生 ${sel.length} 份貼文` : "產生貼文";
+  if (report) applyPreset();
+}
+(() => {  // 還原上次勾選的平台
+  const saved = JSON.parse(localStorage.getItem("platforms") || "null");
+  if (saved && saved.length) document.querySelectorAll("input[name=platform]").forEach((x) => (x.checked = saved.includes(x.value)));
+  onPlatforms();
+})();
+document.querySelectorAll("input[name=platform]").forEach((r) => r.addEventListener("change", onPlatforms));
+$("#pfAll").onclick = () => { document.querySelectorAll("input[name=platform]").forEach((x) => (x.checked = true)); onPlatforms(); };
+$("#pfNone").onclick = () => { document.querySelectorAll("input[name=platform]").forEach((x) => (x.checked = false)); onPlatforms(); };
+document.querySelectorAll("input[name=theme], input[name=lang]").forEach((r) => r.addEventListener("change", () => {
+  syncTexts(); renderBlocks(new Set(order.filter((x) => document.getElementById(`chk-${x}`).checked)));
+}));
+
+function syncTexts() {
+  for (const b of report.blocks) { const t = document.getElementById(`txt-${b.id}`); if (t) b.text = t.value; }
+}
+
+async function saveTexts() {
+  syncTexts();
+  const blocks = Object.fromEntries(report.blocks.filter((b) => b.id !== "news").map((b) => [b.id, b.text]));
+  await fetch(`/api/report/${report.kind}/${report.asof}/text`, { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ headline: $("#headline").value, key_points: $("#points").value.split("\n"),
+                           short_post: $("#shortPost").value, blocks }) });
+}
+
+$("#btnSave").onclick = async () => { await saveTexts(); $("#status").textContent = "文字已儲存"; };
+
+// ── 重點摘要：依勾選的積木整理；手動改過就不自動覆蓋 ──
+let sumDirty = false, sumTimer = null, sumSeq = 0;
+const selectedBlocks = () => order.filter((x) => document.getElementById(`chk-${x}`)?.checked);
+async function fetchSummary(sel, useAi) {
+  const r = await fetch("/api/summary", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ date: report.asof, kind: report.kind, blocks: sel, use_ai: useAi }) });
+  return r.json();
+}
+function fillSummary(d) {
+  $("#summary").value = (d.points || []).join("\n");
+  $("#analysis").value = d.analysis || "";
+  $("#conclusion").value = d.conclusion || "";
+}
+async function refreshSummary(force) {
+  if (!report || (sumDirty && !force)) return;
+  const seq = ++sumSeq, sel = selectedBlocks();
+  if (!sel.length) { ["#summary", "#analysis", "#conclusion"].forEach((k) => ($(k).value = "")); $("#sumNote").textContent = "沒有勾選任何積木"; return; }
+  // 先用範本立刻顯示；有勾「使用 AI」再在背景請 AI 整理，回來後（你沒手動改過）才替換
+  const t = await fetchSummary(sel, false);
+  if (seq !== sumSeq) return;
+  fillSummary(t);
+  sumDirty = false;
+  $("#sumNote").textContent = `依 ${sel.length} 個積木整理（範本）`;
+  if (!$("#useAi").checked) return;
+  $("#sumNote").textContent += "；AI 整理中…";
+  const a = await fetchSummary(sel, true);
+  if (seq !== sumSeq || sumDirty) return;
+  if (a.mode === "claude") {
+    fillSummary(a);
+    $("#sumNote").textContent = `依 ${sel.length} 個積木整理（AI）`;
+  } else {
+    $("#sumNote").textContent = `依 ${sel.length} 個積木整理（範本；AI 未設定）`;
+  }
+}
+const queueSummary = () => { clearTimeout(sumTimer); sumTimer = setTimeout(() => refreshSummary(false), 350); };
+["#summary", "#analysis", "#conclusion"].forEach((k) => $(k).addEventListener("input", () => {
+  sumDirty = true; $("#sumNote").textContent = "已手動修改（改勾選不會覆蓋）"; }));
+$("#btnSummary").onclick = () => refreshSummary(true);
+
+let posts = [], current = 0;
+const xlen = (t) => [...t].reduce((n, c) => n + (c.codePointAt(0) > 0x2E80 ? 2 : 1), 0);
+const worst = (p) => (p.error ? "error" : (p.checks || []).some((c) => c.level === "error") ? "error" :
+  (p.checks || []).some((c) => c.level === "warn") ? "warn" : "ok");
+
+function showPost(i) {
+  current = i;
+  const post = posts[i];
+  $("#ptabs").hidden = posts.length < 2;
+  $("#ptabs").innerHTML = posts.map((p, j) =>
+    `<button role="tab" aria-selected="${j === i}" data-tab="${j}">${esc(p.platform_name)}<span class="dot ${worst(p)}"></span></button>`).join("");
+  if (post.error) {
+    $("#outTitle").textContent = `${post.platform_name}（產生失敗）`;
+    $("#checks").innerHTML = `<li class="error">${esc(post.error)}</li>`;
+    $("#parts").innerHTML = ""; $("#outText").value = ""; $("#thumbs").innerHTML = ""; $("#outCount").textContent = "";
+    return;
+  }
+  $("#outText").value = post.text;
+  $("#checks").innerHTML = (post.checks || []).map((c) => `<li class="${c.level}">${esc(c.msg)}</li>`).join("");
+  const parts = post.parts || [];
+  $("#outText").hidden = parts.length > 0;
+  $("#parts").innerHTML = parts.map((p, k) => {
+    const n = post.part_measure === "x" ? xlen(p) : [...p].length;
+    return `<div class="part"><div class="ph"><span>第 ${k + 1} / ${parts.length} 則　
+      <span class="${n > post.part_limit ? "over" : ""}">${n} / ${post.part_limit}${post.part_measure === "x" ? "（X 計法）" : " 字"}</span></span>
+      <button data-part="${k}">複製</button></div><pre>${esc(p)}</pre></div>`;
+  }).join("");
+  window._parts = parts;
+  $("#outCount").textContent = parts.length ? `共 ${parts.length} 則串文` : `${[...post.text].length} 字`;
+  $("#zip").href = post.zip_url.replace("/files/", "/download/");
+  // 縮圖標上順序與種類（封面／總整理），一眼看出發文時的排列
+  const kindOf = (u) => /\/cover\.png/.test(u) ? "封面" : /\/summary\.png/.test(u) ? "總整理" : "";
+  $("#thumbs").innerHTML = post.image_urls.map((u, k) =>
+    `<figure><img src="${u}?v=${Date.now()}" alt="${esc(post.platform_name)}｜第 ${k + 1} 張" title="點擊預覽" loading="lazy">
+     <figcaption>${k + 1}${kindOf(u) ? "・" + kindOf(u) : ""}</figcaption></figure>`).join("");
+  $("#outTitle").textContent = posts.length > 1
+    ? `${posts.length} 個平台的貼文｜目前：${post.platform_name}（${post.image_urls.length} 張圖）`
+    : `${post.platform_name}（${post.image_urls.length} 張圖）`;
+}
+$("#ptabs").addEventListener("click", (e) => { const t = e.target.closest("[data-tab]"); if (t) showPost(Number(t.dataset.tab)); });
+
+$("#btnCompose").onclick = async () => {
+  const pfs = platformsSel();
+  if (!pfs.length) { alert("請至少選一個發文平台"); return; }
+  const btn = $("#btnCompose"); btn.disabled = true;
+  try {
+    await saveTexts();
+    const sel = savePreset(true);
+    posts = [];
+    for (const [k, pf] of pfs.entries()) {
+      btn.textContent = pfs.length > 1 ? `產生中…（${k + 1}/${pfs.length}）` : "產生中…";
+      try {
+        const summary = $("#summary").value.split("\n").map((x) => x.trim()).filter(Boolean);
+        const res = await fetch("/api/compose", { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ date: report.asof, kind: report.kind, blocks: sel, platform: pf, theme: radio("theme"), lang: radio("lang"), recap: $("#recap").checked, card_size: radio("size"), summary,
+            analysis: $("#analysis").value.trim(), conclusion: $("#conclusion").value.trim() }) });
+        if (!res.ok) throw new Error(await res.text());
+        posts.push(await res.json());
+      } catch (err) { posts.push({ platform_name: PF_NAMES[pf] || pf, error: String(err.message).slice(0, 300) }); }
+    }
+    $("#out").hidden = false;
+    showPost(0);
+  } catch (err) { alert("產生失敗：" + err.message); }
+  finally { btn.disabled = false; onPlatforms(); }
+};
+
+$("#parts").addEventListener("click", async (e) => {
+  const i = e.target.dataset.part; if (i == null) return;
+  await navigator.clipboard.writeText(window._parts[i]);
+  e.target.textContent = "已複製 ✓"; setTimeout(() => (e.target.textContent = "複製"), 1500);
+});
+$("#btnCopy").onclick = async () => { await navigator.clipboard.writeText($("#outText").value); $("#btnCopy").textContent = "已複製 ✓"; setTimeout(() => ($("#btnCopy").textContent = "複製全文"), 1500); };
+$("#date").onchange = () => loadReport($("#date").value);
+
+async function startJob(payload) {
+  const res = await fetch("/api/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+  if (!res.ok) { $("#status").textContent = (await res.json()).message; return; }
+  $("#btnRun").disabled = $("#btnRewrite").disabled = true;
+  $("#status").textContent = "執行中…（約需 10–60 秒）";
+  const timer = setInterval(async () => {
+    const s = await (await fetch("/api/status")).json();
+    if (s.running) return;
+    clearInterval(timer);
+    $("#btnRun").disabled = $("#btnRewrite").disabled = false;
+    $("#status").textContent = s.error ? `失敗：${s.error}` : s.message;
+    if (!s.error && s.result) await loadDates(`${s.result.kind}|${s.result.date}`);
+  }, 2000);
+}
+function toggleTicker() { $("#ticker").hidden = $("#runKind").value !== "company"; }
+$("#runKind").onchange = () => { toggleTicker(); if (!$("#ticker").hidden) $("#ticker").focus(); };
+$("#ticker").onkeydown = (e) => { if (e.key === "Enter") $("#btnRun").click(); };
+$("#btnRun").onclick = () => {
+  const kind = $("#runKind").value, ticker = $("#ticker").value.trim().toUpperCase();
+  if (kind === "company" && !/^[A-Z0-9.\-]{1,10}$/.test(ticker)) { $("#status").textContent = "請輸入股票代號，例如 NVDA"; $("#ticker").focus(); return; }
+  startJob({ use_ai: $("#useAi").checked, kind, ticker });
+};
+$("#btnRewrite").onclick = () => report && confirm(`重寫「${report.asof} ${report.label}」的文字？你手動改過的內容會被覆蓋。`) &&
+  startJob({ use_ai: $("#useAi").checked, kind: report.kind, rewrite: report.asof });
+
+loadDates(new URLSearchParams(location.search).get("r") || undefined);
+</script>
+{% include '_lightbox.html' %}
+{% include '_totop.html' %}
+</body>
+</html>

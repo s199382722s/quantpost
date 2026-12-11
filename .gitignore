@@ -1,0 +1,11 @@
+# 密碼與登入金鑰：絕對不要上傳
+config/auth.json
+# 資料與輸出另存在 state 分支（由 GitHub Actions 管理）
+data/
+output/
+logs/
+site/
+fonts/
+__pycache__/
+*.pyc
+.claude/

@@ -1,0 +1,102 @@
+# 每天在 GitHub 上自動抓數據、出圖，並把瀏覽頁發布到 GitHub Pages（電腦不用開機）。
+# 前一天的資料（資料庫、近 30 天報告）存在 state 分支，每次執行先取回、跑完再存回去。
+name: 每日更新與發布
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # UTC 週一～五 22:30＝台灣週二～週六 06:30（美股收盤後）
+  workflow_dispatch:           # 也可以在 Actions 頁面手動按「Run workflow」
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Taipei
+      PYTHONUTF8: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 取回前一天的資料（state 分支）
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: state
+          path: .state
+
+      - name: 放回資料夾
+        run: |
+          if [ -d .state ]; then
+            cp -r .state/data .state/output . 2>/dev/null || true
+          fi
+          mkdir -p data output
+          du -sh data output
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: 安裝套件
+        run: pip install -r requirements.txt
+
+      - name: 下載繁體中文字型（思源黑體）
+        run: |
+          mkdir -p fonts
+          for f in Regular Bold; do
+            curl -fsSL -o "fonts/NotoSansTC-$f.otf" \
+              "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/SubsetOTF/TC/NotoSansTC-$f.otf"
+          done
+
+      - name: 抓數據、出圖（某一項失敗不影響其他項）
+        run: |
+          run() { python -m quantpost "$@" || echo "::warning::$* 執行失敗"; }
+          run daily
+          run macro
+          run earnings
+          run refresh
+          # 量化週報：台灣時間週六早上跑一次（涵蓋整週）
+          if [ "$(date +%u)" = "6" ]; then run quant; fi
+
+      - name: 只保留近 30 天
+        run: python -m quantpost prune --keep-days 30
+
+      - name: 存回資料（state 分支，只留最新一份，不累積歷史）
+        run: |
+          rm -rf /tmp/state && mkdir /tmp/state && cp -r data output /tmp/state/
+          cd /tmp/state
+          git init -q -b state
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "資料 $(date +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state
+
+      - name: 輸出靜態網站
+        run: |
+          repo="${{ github.event.repository.name }}"
+          case "$repo" in *.github.io) base="/";; *) base="/$repo/";; esac
+          python -m quantpost export-site --out site --base "$base"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

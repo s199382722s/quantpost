@@ -1,0 +1,9 @@
+{
+  "name": "美股量化日報",
+  "handle": "@your_handle",
+  "watermark": "美股量化日報",
+  "accent": "#338ced",
+  "logo": "",
+  "hashtags": ["美股", "美股盤後", "投資", "量化分析", "SP500", "Nasdaq"],
+  "disclaimer": "本內容僅為數據整理與市場觀察，不構成任何投資建議。"
+}
