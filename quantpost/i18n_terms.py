@@ -254,7 +254,7 @@ TERMS: dict[str, str] = {
     "動能反轉，落後股反彈": "Momentum reversal: laggards rebounding",
     "VIX 較高：市場在為後續風險付溢價": "VIX higher: market paying up for future risk",
     "四大指數": "Major Indices", "近一個月走勢": "Past-Month Trend", "個股漲跌排行": "Top Movers", "七巨頭": "Magnificent 7",
-    "重點新聞": "Top News", "市場解讀": "Market Commentary", "通膨": "Inflation", "就業市場": "Labor Market",
+    "重點新聞": "Top News", "新聞分析": "News Analysis", "市場解讀": "Market Commentary", "通膨": "Inflation", "就業市場": "Labor Market",
     "利率與殖利率曲線": "Rates & Yield Curve", "個股體檢": "Stock Checkup", "估值歷史": "Valuation History",
     "類股報酬": "Sector Returns", "動能領先股": "Momentum Leaders", "動能落後股": "Momentum Laggards",
     "上漲家數": "Advancers", "10 年期殖利率": "10Y yield", "美元指數": "Dollar index", "52 週新高": "52-week highs",

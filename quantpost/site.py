@@ -5,6 +5,8 @@
 """
 from __future__ import annotations
 
+import gzip
+import json
 import shutil
 from datetime import date, timedelta
 from pathlib import Path
@@ -41,6 +43,7 @@ def export(out: Path, base: str = "/") -> int:
 
     reps = pipeline.list_reports()
     n = 0
+    index: list[dict] = []
     for kind in KINDS:
         mine = [r for r in reps if base_kind(r["kind"]) == kind]
         _write(out, f"browse/{kind}", page(f"/browse/{kind}"))
@@ -60,6 +63,14 @@ def export(out: Path, base: str = "/") -> int:
                 src = OUTPUT_DIR / d / slug / "charts"
                 if src.exists():
                     shutil.copytree(src, out / "files" / d / slug / "charts", dirs_exist_ok=True)
+                # 報告資料（壓縮）與目錄：給本機 sync 下載用
+                rj = OUTPUT_DIR / d / slug / "report.json"
+                (out / "files" / d / slug).mkdir(parents=True, exist_ok=True)
+                (out / "files" / d / slug / "report.json.gz").write_bytes(gzip.compress(rj.read_bytes(), 9))
+                files = sorted(x.relative_to(OUTPUT_DIR / d / slug).as_posix() for x in src.rglob("*.png")) \
+                    if src.exists() else []
+                index.append({"date": d, "kind": slug, "files": files})
+    (out / "files" / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
     root = f'<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={base}browse/daily/">' \
            f'<link rel="canonical" href="{base}browse/daily/"><a href="{base}browse/daily/">美股量化日報</a>'
     (out / "index.html").write_text(root, encoding="utf-8")
@@ -69,35 +80,90 @@ def export(out: Path, base: str = "/") -> int:
 
 
 def prune(keep_days: int = 30) -> list[str]:
-    """雲端只保留近 keep_days 天的報告，並刪掉瀏覽頁用不到的貼文圖卡與草稿（省空間）。"""
+    """雲端只保留近 keep_days 天的市場報告；個股分析每檔只留最新一份（不論日期）；
+    並刪掉瀏覽頁用不到的貼文圖卡與草稿（省空間）。"""
     cutoff = (date.today() - timedelta(days=keep_days)).isoformat()
     removed = []
-    for d in sorted(p for p in OUTPUT_DIR.iterdir() if p.is_dir()) if OUTPUT_DIR.exists() else []:
-        if d.name < cutoff:
-            shutil.rmtree(d)
-            removed.append(d.name)
-            continue
-        for k in d.iterdir():
+    if not OUTPUT_DIR.exists():
+        return removed
+    latest: dict[str, str] = {}
+    for p in OUTPUT_DIR.glob("*/company_*/report.json"):
+        k, d = p.parent.name, p.parent.parent.name
+        latest[k] = max(latest.get(k, ""), d)
+    for d in sorted(p for p in OUTPUT_DIR.iterdir() if p.is_dir()):
+        for k in [x for x in d.iterdir() if x.is_dir()]:
+            old = latest.get(k.name, d.name) > d.name if k.name.startswith("company_") else d.name < cutoff
+            if old:
+                shutil.rmtree(k)
+                removed.append(f"{d.name}/{k.name}")
+                continue
             for sub in ("cards", "posts"):
                 if (k / sub).exists():
                     shutil.rmtree(k / sub)
+        if not any(d.iterdir()):
+            d.rmdir()
     return removed
 
 
-def sync_from_github(remote: str = "origin", branch: str = "state") -> list[str]:
-    """把 GitHub 每日更新產生、這台電腦還沒有的報告複製過來（本機已有的報告不覆蓋）。"""
-    import io
+def site_url() -> str:
+    """公開網站網址：預設從 git remote 推算 https://<帳號>.github.io/<repo>/，也可用 QUANTPOST_SITE 指定。"""
+    import os
+    import re
     import subprocess
-    import tarfile
     from .config import ROOT
-    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True).stdout  # noqa: E731
-    git("fetch", "-q", remote, branch)
-    names = git("ls-tree", "-r", "--name-only", "FETCH_HEAD", "output").decode("utf-8").splitlines()
+    if os.environ.get("QUANTPOST_SITE"):
+        return os.environ["QUANTPOST_SITE"].rstrip("/") + "/"
+    url = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True).stdout
+    m = re.search(r"github\.com[:/]([^/]+)/([^/.\s]+)", url)
+    if not m:
+        raise RuntimeError("找不到 GitHub 網址，請設定環境變數 QUANTPOST_SITE")
+    owner, repo = m.groups()
+    return f"https://{owner.lower()}.github.io/" + ("" if repo.endswith(".github.io") else f"{repo}/")
+
+
+def sync_from_site(all_companies: bool = False) -> list[str]:
+    """從公開網站下載本機還沒有的報告（本機已有的不覆蓋）。
+
+    個股分析只下載完整版清單（熱門 50 檔＋自選）與本機已經在追的代號；all_companies=True 則 500 檔全抓。
+    下載來的個股分析有新版時，刪掉舊的下載版（自己在本機產生的不會動）。
+    """
+    import urllib.request
+    from concurrent.futures import ThreadPoolExecutor
+    from .coverage import full_list
+    base = site_url() + "files/"
+    ua = {"User-Agent": "quantpost personal-research/1.0"}
+
+    def get(rel: str) -> bytes:
+        with urllib.request.urlopen(urllib.request.Request(base + rel, headers=ua), timeout=60) as r:
+            return r.read()
+
+    index = json.loads(get("index.json"))
     have = {p.parent.relative_to(OUTPUT_DIR).as_posix() for p in OUTPUT_DIR.glob("*/*/report.json")}
-    new = sorted({"/".join(n.split("/")[1:3]) for n in names if n.endswith("/report.json")} - have)
-    if not new:
-        return []
-    raw = git("archive", "--format=tar", "FETCH_HEAD", *[f"output/{k}" for k in new])
-    with tarfile.open(fileobj=io.BytesIO(raw)) as t:
-        t.extractall(ROOT, filter="data")
+    mine = {p.parent.name for p in OUTPUT_DIR.glob("*/company_*/report.json")}
+    want = set(full_list())
+    new = []
+    for e in sorted(index, key=lambda e: e["date"]):
+        key = f"{e['date']}/{e['kind']}"
+        if key in have:
+            continue
+        if e["kind"].startswith("company_") and not all_companies:
+            if e["kind"].split("_", 1)[1] not in want and e["kind"] not in mine:
+                continue
+        dest = OUTPUT_DIR / e["date"] / e["kind"]
+        tmp = dest.with_name(dest.name + ".part")
+        shutil.rmtree(tmp, ignore_errors=True)
+        for f in e["files"]:
+            (tmp / f).parent.mkdir(parents=True, exist_ok=True)
+        with ThreadPoolExecutor(8) as ex:  # 一份報告約 40 張圖，同時下載 8 張
+            for f, data in zip(e["files"], ex.map(lambda f: get(f"{key}/{f}"), e["files"])):
+                (tmp / f).write_bytes(data)
+        (tmp / "report.json").write_bytes(gzip.decompress(get(f"{key}/report.json.gz")))
+        (tmp / ".synced").write_text("從公開網站下載", encoding="utf-8")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        tmp.rename(dest)
+        new.append(key)
+        if e["kind"].startswith("company_"):  # 同一檔較舊的下載版刪掉
+            for old in OUTPUT_DIR.glob(f"*/{e['kind']}/.synced"):
+                if old.parent.parent.name < e["date"]:
+                    shutil.rmtree(old.parent)
     return new

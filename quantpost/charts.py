@@ -24,6 +24,10 @@ plt.rcParams["axes.unicode_minus"] = False
 plt.rcParams["text.parse_math"] = False  # 美元符號 $ 不當成數學式
 
 W, DPI = 10.8, 150  # 寬 10.8 吋 × 150 dpi = 1620 px，社群與部落格都清楚
+# 輸出解析度倍率：精簡版個股（S&P 500 全面涵蓋）用 0.8 → 寬 1296 px，網頁上一樣清楚、檔案小約三成
+from contextvars import ContextVar  # noqa: E402
+SCALE: ContextVar[float] = ContextVar("SCALE", default=1.0)
+COLORS: ContextVar[int] = ContextVar("COLORS", default=256)  # 精簡版用 64 色，再小約兩成
 
 
 def signed(v: float | None, digits: int = 2, suffix: str = "%") -> str:
@@ -121,9 +125,21 @@ def _save(fig, path: Path) -> str:
             i18n.declutter(fig)
         except Exception:  # noqa: BLE001
             pass
-    fig.savefig(path, facecolor=fig.get_facecolor())
+    fig.savefig(path, facecolor=fig.get_facecolor(), dpi=DPI * SCALE.get())
     plt.close(fig)
+    _shrink_png(path)
     return str(path)
+
+
+def _shrink_png(path: Path) -> None:
+    """圖表只有少數幾種顏色：轉成 256 色調色盤 PNG，檔案約小 60%，肉眼看不出差別（雲端 500 檔個股才放得下）。"""
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            q = im.convert("RGB").quantize(colors=COLORS.get(), method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+        q.save(path, "PNG", optimize=True)
+    except Exception:  # noqa: BLE001  壓縮失敗就保留原檔
+        pass
 
 
 def bar_pct(rows: list[dict], label_key: str, th: dict, brand: dict, title: str, subtitle: str,

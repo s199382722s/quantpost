@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     env:
       TZ: Asia/Taipei
       PYTHONUTF8: "1"
@@ -68,18 +68,34 @@ jobs:
           # 量化週報：台灣時間週六早上跑一次（涵蓋整週）
           if [ "$(date +%u)" = "6" ]; then run quant; fi
 
-      - name: 只保留近 30 天
-        run: python -m quantpost prune --keep-days 30
+      - name: S&P 500 個股分析輪流更新（每天約 100 檔，最久沒更新的優先）
+        timeout-minutes: 120
+        continue-on-error: true
+        run: python -m quantpost companies --count ${{ vars.COMPANY_COUNT || 100 }} --no-ai
 
-      - name: 存回資料（state 分支，只留最新一份，不累積歷史）
+      - name: 只保留近 30 天（個股每檔只留最新一份）
         run: |
-          rm -rf /tmp/state && mkdir /tmp/state && cp -r data output /tmp/state/
-          cd /tmp/state
-          git init -q -b state
-          git add -A
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -qm "資料 $(date +%F)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state
+          python -m quantpost prune --keep-days 30
+          du -sh data output
+
+      - name: 存回資料（state 分支：平日只上傳當天的變動，週六整理成一份、不累積歷史）
+        run: |
+          git_bot() { git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" "$@"; }
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if [ -d .state/.git ] && [ "$(date +%u)" != "6" ]; then
+            cd .state
+            rm -rf data output && cp -r ../data ../output .
+            git add -A
+            git_bot commit -qm "資料 $(date +%F)" || true
+            git push -q "$url" HEAD:state
+          else
+            rm -rf /tmp/state && mkdir /tmp/state && cp -r data output /tmp/state/
+            cd /tmp/state
+            git init -q -b state
+            git add -A
+            git_bot commit -qm "資料 $(date +%F)"
+            git push -qf "$url" state
+          fi
 
       - name: 輸出靜態網站
         run: |

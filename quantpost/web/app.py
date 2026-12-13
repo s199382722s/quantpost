@@ -40,15 +40,22 @@ def _load(kind: str, date: str) -> dict:
 POPULAR = ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA", "AVGO", "TSM", "AMD", "NFLX", "COST", "JPM", "LLY"]
 
 
+_NAME_CACHE: dict[str, tuple[float, str, bool]] = {}
+
+
 def _ticker_names(reps: list[dict]) -> dict:
-    """每個代號最新一份報告裡的公司名稱（給選股列顯示）。"""
+    """每個代號最新一份報告裡的公司名稱（給選股列顯示）；依檔案修改時間快取，500 檔也不用每次重讀。"""
+    import json
     out = {}
     for r in sorted(reps, key=lambda r: r["date"]):
         f = OUTPUT_DIR / r["date"] / r["kind"] / "report.json"
         try:
-            import json
-            snap = json.loads(f.read_text(encoding="utf-8"))["snapshot"]
-            out[r["kind"].split("_", 1)[1]] = snap.get("name") or ""
+            mt = f.stat().st_mtime
+            hit = _NAME_CACHE.get(str(f))
+            if not hit or hit[0] != mt:
+                snap = json.loads(f.read_text(encoding="utf-8"))["snapshot"]
+                hit = _NAME_CACHE[str(f)] = (mt, snap.get("name") or "", bool(snap.get("lite")))
+            out[r["kind"].split("_", 1)[1]] = hit[1]
         except Exception:  # noqa: BLE001
             pass
     return out
@@ -87,7 +94,14 @@ def create_app() -> Flask:
             abort(404)
         reps = [r for r in pipeline.list_reports() if base_kind(r["kind"]) == kind]
         tickers = sorted({r["kind"].split("_", 1)[1] for r in reps if "_" in r["kind"]}) if kind == "company" else []
-        ticker = (request.args.get("ticker") or (tickers[0] if tickers else "")).strip().upper()
+        if len(tickers) > 40:
+            # 涵蓋 S&P 500 時不列 500 個按鈕：只列熱門／自選的完整版，其他用搜尋框（可打代號或公司名稱）
+            from ..coverage import full_list
+            have = set(tickers)
+            chips = [t for t in full_list() if t in have]
+        else:
+            chips = tickers
+        ticker = (request.args.get("ticker") or (chips or tickers or [""])[0]).strip().upper()
         if ticker and not TICKER.match(ticker):
             ticker = ""
         slug = f"company_{ticker}" if kind == "company" else kind
@@ -103,6 +117,7 @@ def create_app() -> Flask:
                "tickers": tickers, "ticker": ticker, "label": kind_label(slug),
                "names": _ticker_names(reps) if kind == "company" else {},
                "popular": [t for t in POPULAR if t not in tickers]}
+        ctx["chips"] = chips
         if rep:
             c = rep["content"]
             view = c.get("market_view", "")

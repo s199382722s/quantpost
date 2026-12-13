@@ -614,6 +614,47 @@ def t_st_risk(s: dict) -> str:
     return txt + "。"
 
 
+def t_news_an(s: dict) -> str:
+    """新聞分析文字：主題、情緒、點名個股，並對照大盤或個股當天的走勢。"""
+    from .newsan import mood
+    a = s["news_an"]
+    if not a["kept"]:
+        return "今天沒有抓到相關的財經新聞。"
+    tp = a["topics"]
+    txt = f"共 {a['kept']} 則財經新聞" + (f"（濾掉 {a['dropped']} 則生活、理財專欄等無關內容）" if a["dropped"] else "") + "。"
+    if tp:
+        txt += "討論最多的是" + "、".join(f"{t['name']}（{t['n']} 則）" for t in tp[:3]) + "。"
+    m = mood(a["score"])
+    txt += f"標題整體情緒{m}（{a['score']:+d}；正面 {a['pos']}、負面 {a['neg']}、中性 {a['neu']}）"
+    # 和市場實際走勢對照
+    mkt = None
+    if s.get("indices"):
+        sp = next((i for i in s["indices"] if "500" in str(i.get("name", "")) or i.get("symbol") == "^GSPC"), None)
+        mkt = sp.get("pct") if sp else None
+    elif s.get("symbol") and s.get("pct") is not None:
+        mkt = s["pct"]
+    if mkt is not None:
+        who = "股價" if s.get("symbol") else "標普 500 "
+        same = (a["score"] >= 15 and mkt > 0) or (a["score"] <= -15 and mkt < 0)
+        opp = (a["score"] >= 15 and mkt < 0) or (a["score"] <= -15 and mkt > 0)
+        txt += (f"，與{who}當天 {mkt:+.2f}% 的方向一致" if same else
+                f"，但{who}當天 {mkt:+.2f}%，新聞氣氛和實際走勢相反，值得留意" if opp else
+                f"；{who}當天 {mkt:+.2f}%")
+    txt += "。"
+    ms = [x for x in a["mentions"] if x["pct"] is not None]
+    if ms:
+        txt += "新聞點名的個股當天表現：" + "、".join(
+            f"{x['t']} {x['pct']:+.2f}%" + (f"（{x['n']} 則）" if x["n"] > 1 else "") for x in ms[:5]) + "。"
+    elif a["mentions"]:
+        txt += "被點名最多的個股：" + "、".join(f"{x['t']}（{x['n']} 則）" for x in a["mentions"][:5]) + "。"
+    return txt
+
+
+def _news_an_chart(s, th, b, p):
+    from . import news_charts
+    return news_charts.news_analysis(s, th, b, p)
+
+
 def _ec(name):
     def f(s, th, b, p):
         from . import earnings_charts as ec
@@ -656,6 +697,7 @@ KIND_BLOCKS: dict[str, list[Block]] = {
         Block("mag7", "七巨頭", _mag7_chart, t_mag7),
         Block("earnings_next", "下一個交易日財報", _earnings_next_chart, t_earnings_next, needs="earnings_next"),
         Block("cross_asset", "跨資產觀察", charts.cross_asset, t_cross),
+        Block("news_an", "新聞分析", _news_an_chart, t_news_an, needs="news_an"),
         Block("news", "重點新聞", None, None),
         Block("market_view", "市場解讀", None, None),
     ],
@@ -666,6 +708,7 @@ KIND_BLOCKS: dict[str, list[Block]] = {
         Block("inflation", "通膨", _mc("inflation"), t_inflation),
         Block("labor", "就業市場", _mc("labor"), t_labor),
         Block("rates", "利率與殖利率曲線", _mc("rates"), t_rates),
+        Block("news_an", "新聞分析", _news_an_chart, t_news_an, needs="news_an"),
         Block("news", "重點新聞", None, None),
         Block("market_view", "總經解讀", None, None),
     ],
@@ -673,6 +716,7 @@ KIND_BLOCKS: dict[str, list[Block]] = {
         Block("results", "本週財報成績單", _ec("results_table"), t_results, needs="results"),
         Block("reactions", "財報驚喜 vs 股價反應", _ec("reaction_scatter"), t_reactions, needs="reactions"),
         Block("upcoming", "財報行事曆", _upcoming_chart, t_upcoming, needs="upcoming"),
+        Block("news_an", "新聞分析", _news_an_chart, t_news_an, needs="news_an"),
         Block("news", "重點新聞", None, None),
         Block("market_view", "財報季解讀", None, None),
     ],
@@ -691,6 +735,7 @@ KIND_BLOCKS: dict[str, list[Block]] = {
         Block("co_outlook", "分析師預估", _ec("outlook_table"), t_co_outlook, needs="estimates"),
         Block("st_analyst", "分析師目標價與評等", _sc("analyst_chart"), t_st_analyst, needs="has_targets"),
         Block("st_risk", "回檔與風險", _sc("drawdown_chart"), t_st_risk, needs="risk"),
+        Block("news_an", "新聞分析", _news_an_chart, t_news_an, needs="news_an"),
         Block("news", "相關新聞", None, None),
         Block("market_view", "個股解讀", None, None),
     ],
@@ -706,6 +751,7 @@ KIND_BLOCKS: dict[str, list[Block]] = {
         Block("q_risk", "風險偏好", _qc("risk_chart"), t_q_risk, needs="risk"),
         Block("q_vol", "波動度", _qc("vol_chart"), t_q_vol, needs="vol"),
         Block("q_season", "季節性", _qc("season_chart"), t_q_season, needs="season"),
+        Block("news_an", "新聞分析", _news_an_chart, t_news_an, needs="news_an"),
         Block("news", "重點新聞", None, None),
         Block("market_view", "量化解讀", None, None),
     ],
@@ -735,15 +781,24 @@ def data_blocks(kind: str, snap: dict | None = None) -> list[Block]:
     return [b for b in blocks if b.template]
 
 
+# 精簡版個股分析（S&P 500 自動涵蓋用）：最重要的 8 張圖＋新聞分析，雲端空間才放得下 500 檔
+LITE_BLOCKS = {"st_score", "st_price", "st_pe", "st_years", "co_eps", "co_revenue", "st_analyst", "st_risk",
+               "news_an", "news", "market_view"}
+
+
 def available(snap: dict, kind: str = "daily") -> list[Block]:
-    return [b for b in KIND_BLOCKS[_base(kind)] if not b.needs or snap.get(b.needs)]
+    return [b for b in KIND_BLOCKS[_base(kind)] if (not b.needs or snap.get(b.needs))
+            and (not snap.get("lite") or b.id in LITE_BLOCKS)]
 
 
 def render_charts(snap: dict, brand: dict, out_dir: Path, kind: str = "daily") -> dict:
     """回傳 {theme: {block_id: path}}；中文版 key 為 dark / light，英文版為 dark_en / light_en。"""
     from . import i18n
+    from .charts import COLORS, SCALE
     from .config import THEMES
     result: dict = {}
+    scale_tok = SCALE.set(0.8 if snap.get("lite") else 1.0)
+    color_tok = COLORS.set(64 if snap.get("lite") else 256)
     for lang in ("zh", "en"):
         tok = i18n.LANG.set(lang)
         try:
@@ -755,4 +810,6 @@ def render_charts(snap: dict, brand: dict, out_dir: Path, kind: str = "daily") -
                         result[key][b.id] = b.chart(snap, th, brand, out_dir / key / f"{b.id}.png")
         finally:
             i18n.LANG.reset(tok)
+    SCALE.reset(scale_tok)
+    COLORS.reset(color_tok)
     return result

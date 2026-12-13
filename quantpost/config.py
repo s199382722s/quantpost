@@ -43,10 +43,18 @@ CROSS_ASSET = {
 }
 
 NEWS_FEEDS = [
-    ("CNBC Markets", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),
-    ("CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
+    ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
+    ("CNBC 市場", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),
+    ("CNBC 經濟", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
+    ("CNBC 科技", "https://www.cnbc.com/id/19854910/device/rss/rss.html"),
+    ("CNBC 財報", "https://www.cnbc.com/id/15839135/device/rss/rss.html"),
     ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
+    ("MarketWatch 市場", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"),
+    ("Nasdaq", "https://www.nasdaq.com/feed/rssoutbound?category=Markets"),
+    ("Seeking Alpha", "https://seekingalpha.com/market_currents.xml"),
+    ("Investing.com", "https://www.investing.com/rss/news_25.rss"),
+    ("Benzinga", "https://www.benzinga.com/feed"),
+    ("聯準會", "https://www.federalreserve.gov/feeds/press_all.xml"),
 ]
 
 # ── 配色（綠漲紅跌；來源：dataviz 參考調色盤，status good / critical） ──

@@ -226,6 +226,8 @@ def _breadth(asof: pd.Timestamp) -> dict:
         "new_52w_low": int((last <= lo52).sum()),
         "top_gainers": movers(pct.nlargest(5)),
         "top_losers": movers(pct.nsmallest(5)),
+        # 每檔當日漲跌幅（新聞分析用：新聞點名的個股當天怎麼走）
+        "moves": {t: round(float(p), 2) for t, p in pct.items()},
     }
     out["checks"] = validate_breadth(out, asof)
     for c in out["checks"]:

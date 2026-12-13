@@ -147,10 +147,13 @@ def run_earnings(use_ai: bool = True) -> dict:
     return _finish("earnings", snap, headlines, use_ai, _cover_tiles_earnings(snap))
 
 
-def run_company(ticker: str, use_ai: bool = True) -> dict:
+def run_company(ticker: str, use_ai: bool = True, lite: bool = False) -> dict:
+    """lite＝精簡版（8 張重點圖，S&P 500 全面涵蓋用）。"""
     ticker = ticker.strip().upper()
     log.info("1/4 抓取 %s 財報數據…", ticker)
     snap = earnings.build_company_snapshot(ticker)
+    if lite:
+        snap["lite"] = True
     log.info("2/4 抓取 %s 新聞…", ticker)
     headlines = earnings.company_news(ticker)
     return _finish(f"company_{ticker}", snap, headlines, use_ai, _cover_tiles_company(snap))
@@ -184,6 +187,16 @@ def run_quant(use_ai: bool = True, asof_date: str | None = None) -> dict:
 
 def _finish(kind: str, snap: dict, headlines: list, use_ai: bool, tiles: list) -> dict:
     out = report_dir(snap["asof"], kind)
+    # 新聞分析：過濾、主題、情緒，並對照當天股價（盤後用 500 檔成分股；個股用自己的漲跌）
+    try:
+        from . import newsan
+        moves = dict((snap.get("breadth") or {}).get("moves") or {})
+        focus = snap.get("symbol") if kind.startswith("company_") else None
+        if focus and snap.get("pct") is not None:
+            moves[focus] = round(float(snap["pct"]), 2)
+        snap["news_an"] = newsan.analyze(headlines, moves, focus)
+    except Exception as e:  # noqa: BLE001  新聞分析失敗不影響報告
+        log.warning("新聞分析失敗：%s", e)
     log.info("3/4 產生圖表…")
     chart_paths = blocks.render_charts(snap, load_brand(), out / "charts", kind)
     log.info("4/4 撰寫文字（%s）…", "Claude AI" if use_ai else "範本")

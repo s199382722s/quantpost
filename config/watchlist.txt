@@ -1,0 +1,6 @@
+# 自選清單：這裡的代號在 GitHub 每日更新時做「完整版」個股分析（14 張圖），
+# 其他 S&P 500 成分股做精簡版（8 張重點圖）。熱門 50 檔已內建（見 quantpost/coverage.py）。
+# 一行一個代號，# 後面是註解。改完 commit、push 到 GitHub 就會生效。
+# 例：
+# PANW
+# SHOP

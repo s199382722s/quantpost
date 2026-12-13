@@ -125,6 +125,11 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
   .news li { padding:8px 0; border-top:1px solid var(--line); font-size:15px; display:flex; gap:12px; }
   .news li:first-child { border-top:none; }
   .news .src { color:var(--muted); font-size:13px; white-space:nowrap; min-width:120px; }
+  .news .nt { display:flex; flex-direction:column; gap:4px; }
+  .news .tags { display:flex; flex-wrap:wrap; gap:6px; }
+  .news .tg { font-size:12px; line-height:1.5; padding:0 8px; border:1px solid var(--line); border-radius:999px; color:var(--muted); }
+  .news .tg.sp { color:var(--up); border-color:var(--up); } .news .tg.sn { color:var(--down); border-color:var(--down); }
+  .news .tg.tk { color:var(--text); font-weight:600; }
   .disc { color:var(--muted); font-size:13px; padding:22px 56px 30px; line-height:1.7; }
   details.menu { position:relative; }
   details.menu summary { list-style:none; } details.menu summary::-webkit-details-marker { display:none; }
@@ -161,6 +166,7 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
   .chip { font:inherit; font-size:13px; padding:4px 12px; border-radius:999px; border:1px solid var(--line); color:var(--text);
           background:transparent; text-decoration:none; cursor:pointer; display:inline-flex; gap:6px; align-items:baseline; }
   .chip small { color:var(--muted); font-size:11px; }
+  .sp-note { margin:0; color:var(--muted); font-size:13px; }
   .chip.on { border-color:var(--accent); color:var(--accent); font-weight:700; }
   .chip.ghost { color:var(--muted); border-style:dashed; }
   .chip:hover { border-color:var(--accent); }
@@ -250,7 +256,7 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
   <section class="stockpick" aria-label="選擇個股">
     <form id="spForm" class="sp-row" autocomplete="off">
       <label for="spInput">選擇個股</label>
-      <input id="spInput" list="spList" placeholder="輸入代號，例如 TSLA、AAPL、TSM" maxlength="10" value="{{ ticker }}"
+      <input id="spInput" list="spList" placeholder="{{ '輸入代號或公司名稱（%d 檔）' % tickers|length if tickers|length > 40 else '輸入代號，例如 TSLA、AAPL、TSM' }}" maxlength="40" value="{{ ticker }}"
              aria-describedby="spMsg">
       <datalist id="spList">
         {% for t in tickers %}<option value="{{ t }}">{{ names.get(t, '') }}</option>{% endfor %}
@@ -260,12 +266,15 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
       {% if rep and not STATIC %}<button type="button" class="btn" id="spRefresh" title="重新抓 {{ ticker }} 最新的股價與財報">↻ 更新 {{ ticker }}</button>{% endif %}
       <span class="sp-msg" id="spMsg" role="status"></span>
     </form>
-    {% if tickers %}
-    <div class="sp-chips"><span class="sp-lab">已分析</span>
-      {% for t in tickers %}<a class="chip {{ 'on' if t == ticker }}" href="{{ link('company', '', t) }}">{{ t }}{% if names.get(t) %}<small>{{ names[t] }}</small>{% endif %}</a>{% endfor %}
+    {% if chips %}
+    <div class="sp-chips"><span class="sp-lab">{{ '熱門' if chips|length < tickers|length else '已分析' }}</span>
+      {% for t in chips %}<a class="chip {{ 'on' if t == ticker }}" href="{{ link('company', '', t) }}">{{ t }}{% if names.get(t) %}<small>{{ names[t] }}</small>{% endif %}</a>{% endfor %}
     </div>
     {% endif %}
-    {% if popular and not STATIC %}
+    {% if rep and rep.snapshot.lite %}
+    <p class="sp-note">這是精簡版（8 張重點圖＋新聞分析）。熱門 50 檔與自選清單有完整版 14 張圖{% if not STATIC %}；按「↻ 更新」可在本機產生完整版{% endif %}。</p>
+    {% endif %}
+    {% if popular and not STATIC and tickers|length <= 40 %}
     <div class="sp-chips"><span class="sp-lab">熱門</span>
       {% for t in popular %}<button type="button" class="chip ghost" data-sp="{{ t }}">＋ {{ t }}</button>{% endfor %}
     </div>
@@ -380,10 +389,16 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
   {% endif %}
 
   {% if news %}
-  <section><details class="sec"><summary><h2>新聞來源（{{ news[:8]|length }} 則）</h2></summary>
+  {% set rel = news | selectattr('relevant', 'ne', false) | list %}
+  <section><details class="sec"><summary><h2>新聞列表（{{ rel|length }} 則{% if rel|length < news|length %}，已濾掉 {{ news|length - rel|length }} 則無關{% endif %}）</h2></summary>
     <ul class="news">
-      {% for n in news[:8] %}<li><span class="src">{{ n.source }}</span>
-        {% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener noreferrer">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}</li>{% endfor %}
+      {% for n in rel[:40] %}<li><span class="src">{{ n.source }}</span>
+        <span class="nt">{% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener noreferrer">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}
+        {% if n.topic %}<span class="tags">
+          <span class="tg s{{ 'p' if n.sent > 0 else 'n' if n.sent < 0 else 'z' }}" title="標題情緒">{{ '正面' if n.sent > 0 else '負面' if n.sent < 0 else '中性' }}</span>
+          <span class="tg">{{ n.topic }}</span>
+          {% for t in n.tickers %}<span class="tg tk">{{ t.t }}{% if t.pct is not none %} <b class="{{ 'up' if t.pct > 0 else 'down' if t.pct < 0 else 'muted' }}">{{ '%+.2f'|format(t.pct) }}%</b>{% endif %}</span>{% endfor %}
+        </span>{% endif %}</span></li>{% endfor %}
     </ul>
   </details></section>
   {% endif %}
@@ -421,7 +436,7 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
     const form = document.getElementById("spForm");
     if (!form) return;
     const input = document.getElementById("spInput"), msg = document.getElementById("spMsg");
-    const have = {{ tickers | tojson }};
+    const have = {{ tickers | tojson }}, names = {{ names | tojson }};
     const STATIC = {{ 'true' if STATIC else 'false' }};
     const go = (t) => (location.href = STATIC ? `{{ B }}browse/company/${encodeURIComponent(t)}/`
                                                : `/browse/company?ticker=${encodeURIComponent(t)}`);
@@ -445,7 +460,11 @@ document.documentElement.dataset.lang = localStorage.getItem("browseLang") || "z
       }
     }
     function pick(raw) {
-      const t = (raw || "").trim().toUpperCase();
+      let t = (raw || "").trim().toUpperCase();
+      if (!have.includes(t) && t.length >= 2) {  // 也可以打公司名稱，例如 apple、coca
+        const hit = have.find((k) => (names[k] || "").toUpperCase().includes(t));
+        if (hit) t = hit;
+      }
       if (!/^[A-Z0-9.\-]{1,10}$/.test(t)) { say("請輸入美股代號，例如 TSLA", true); input.focus(); return; }
       if (have.includes(t)) return go(t);
       if (STATIC) { say(`還沒有 ${t} 的分析（公開版只顯示已產生的個股）`, true); return; }
