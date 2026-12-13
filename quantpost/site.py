@@ -82,3 +82,22 @@ def prune(keep_days: int = 30) -> list[str]:
                 if (k / sub).exists():
                     shutil.rmtree(k / sub)
     return removed
+
+
+def sync_from_github(remote: str = "origin", branch: str = "state") -> list[str]:
+    """把 GitHub 每日更新產生、這台電腦還沒有的報告複製過來（本機已有的報告不覆蓋）。"""
+    import io
+    import subprocess
+    import tarfile
+    from .config import ROOT
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True).stdout  # noqa: E731
+    git("fetch", "-q", remote, branch)
+    names = git("ls-tree", "-r", "--name-only", "FETCH_HEAD", "output").decode("utf-8").splitlines()
+    have = {p.parent.relative_to(OUTPUT_DIR).as_posix() for p in OUTPUT_DIR.glob("*/*/report.json")}
+    new = sorted({"/".join(n.split("/")[1:3]) for n in names if n.endswith("/report.json")} - have)
+    if not new:
+        return []
+    raw = git("archive", "--format=tar", "FETCH_HEAD", *[f"output/{k}" for k in new])
+    with tarfile.open(fileobj=io.BytesIO(raw)) as t:
+        t.extractall(ROOT, filter="data")
+    return new
