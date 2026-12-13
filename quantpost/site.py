@@ -134,8 +134,18 @@ def sync_from_site(all_companies: bool = False) -> list[str]:
     ua = {"User-Agent": "quantpost personal-research/1.0"}
 
     def get(rel: str) -> bytes:
-        with urllib.request.urlopen(urllib.request.Request(base + rel, headers=ua), timeout=60) as r:
-            return r.read()
+        import time
+        import urllib.error
+        for i in range(6):  # 網站偶爾回 503／連線中斷：等一下再試
+            try:
+                with urllib.request.urlopen(urllib.request.Request(base + rel, headers=ua), timeout=60) as r:
+                    return r.read()
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                if isinstance(e, urllib.error.HTTPError) and e.code not in (429, 500, 502, 503, 504):
+                    raise
+                if i == 5:
+                    raise
+                time.sleep(2 ** i)
 
     index = json.loads(get("index.json"))
     have = {p.parent.relative_to(OUTPUT_DIR).as_posix() for p in OUTPUT_DIR.glob("*/*/report.json")}
@@ -154,7 +164,7 @@ def sync_from_site(all_companies: bool = False) -> list[str]:
         shutil.rmtree(tmp, ignore_errors=True)
         for f in e["files"]:
             (tmp / f).parent.mkdir(parents=True, exist_ok=True)
-        with ThreadPoolExecutor(8) as ex:  # 一份報告約 40 張圖，同時下載 8 張
+        with ThreadPoolExecutor(4) as ex:  # 一份報告約 40 張圖，同時下載 4 張
             for f, data in zip(e["files"], ex.map(lambda f: get(f"{key}/{f}"), e["files"])):
                 (tmp / f).write_bytes(data)
         (tmp / "report.json").write_bytes(gzip.decompress(get(f"{key}/report.json.gz")))
