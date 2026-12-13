@@ -63,7 +63,8 @@ def main() -> None:
     x = sub.add_parser("export-site", help="把瀏覽頁輸出成靜態網站（GitHub Pages）")
     x.add_argument("--out", default="site")
     x.add_argument("--base", default="/", help="網站根路徑，GitHub 專案頁為 /<repo>/")
-    sub.add_parser("sync", help="把 GitHub 每日更新、本機還沒有的報告複製過來")
+    sy = sub.add_parser("sync", help="把 GitHub 每日更新、本機還沒有的報告複製過來")
+    sy.add_argument("--log", help="記錄檔路徑（排程背景執行時用）")
     pr = sub.add_parser("prune", help="只保留近 N 天的報告，刪掉貼文圖卡與草稿")
     pr.add_argument("--keep-days", type=int, default=30)
     args = p.parse_args()
@@ -99,7 +100,9 @@ def main() -> None:
         print(f"已輸出 {export(Path(args.out), args.base)} 頁到 {args.out}")
     elif args.cmd == "sync":
         from .site import sync_from_github
-        print("已從 GitHub 取回：", sync_from_github() or "沒有新的報告")
+        got = sync_from_github()
+        logging.getLogger(__name__).info("sync 已從 GitHub 取回：%s", got or "沒有新的報告")
+        print("已從 GitHub 取回：", got or "沒有新的報告")
     elif args.cmd == "prune":
         from .site import prune
         print("已刪除：", prune(args.keep_days) or "沒有過期的報告")
