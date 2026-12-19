@@ -1,0 +1,2361 @@
+{
+ "kind": "daily",
+ "label": "美股盤後",
+ "asof": "2026-12-11",
+ "snapshot": {
+  "asof": "2026-12-11",
+  "generated": "2026-12-13T22:52:02",
+  "indices": [
+   {
+    "ticker": "^GSPC",
+    "name": "S&P 500",
+    "name_zh": "標普500",
+    "close": 7066.169921875,
+    "prev": 7046.56982421875,
+    "chg": 19.60009765625,
+    "pct": 0.2781509038466634,
+    "pct_5d": -3.1642824846954354,
+    "pct_1m": -7.260564106869238,
+    "ytd": 3.2235763914250315
+   },
+   {
+    "ticker": "^IXIC",
+    "name": "Nasdaq",
+    "name_zh": "那斯達克",
+    "close": 23587.9609375,
+    "prev": 23334.33984375,
+    "chg": 253.62109375,
+    "pct": 1.0869006599213193,
+    "pct_5d": -2.4758085895808746,
+    "pct_1m": -7.375381067835884,
+    "ytd": 1.4885588524742976
+   },
+   {
+    "ticker": "^DJI",
+    "name": "Dow Jones",
+    "name_zh": "道瓊",
+    "close": 48993.87890625,
+    "prev": 49148.58984375,
+    "chg": -154.7109375,
+    "pct": -0.3147820476474439,
+    "pct_5d": -3.480856363510154,
+    "pct_1m": -6.654301877246538,
+    "ytd": 1.9361759502973142
+   },
+   {
+    "ticker": "^RUT",
+    "name": "Russell 2000",
+    "name_zh": "羅素2000",
+    "close": 2646.159912109375,
+    "prev": 2653.030029296875,
+    "chg": -6.8701171875,
+    "pct": -0.2589536157387884,
+    "pct_5d": -4.571010383225193,
+    "pct_1m": -7.030281737075994,
+    "ytd": 6.617887264908973
+   }
+  ],
+  "index_trend": {
+   "dates": [
+    "11/11",
+    "11/12",
+    "11/13",
+    "11/16",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "11/23",
+    "11/24",
+    "11/25",
+    "11/27",
+    "11/30",
+    "12/01",
+    "12/02",
+    "12/03",
+    "12/04",
+    "12/07",
+    "12/08",
+    "12/09",
+    "12/10",
+    "12/11"
+   ],
+   "series": {
+    "^GSPC": [
+     100.0,
+     99.65,
+     99.24,
+     97.34,
+     96.34,
+     96.12,
+     94.18,
+     90.69,
+     94.98,
+     94.51,
+     94.27,
+     95.78,
+     96.4,
+     97.18,
+     97.14,
+     97.2,
+     95.77,
+     94.79,
+     95.25,
+     95.26,
+     92.48,
+     92.74
+    ],
+    "^IXIC": [
+     100.0,
+     99.61,
+     98.7,
+     96.24,
+     95.53,
+     95.93,
+     93.77,
+     88.81,
+     94.59,
+     93.2,
+     92.62,
+     94.75,
+     96.12,
+     97.38,
+     96.95,
+     97.28,
+     94.98,
+     93.56,
+     94.35,
+     94.49,
+     91.63,
+     92.62
+    ],
+    "^DJI": [
+     100.0,
+     99.64,
+     99.74,
+     98.33,
+     96.71,
+     95.64,
+     93.54,
+     91.73,
+     94.49,
+     95.3,
+     95.61,
+     96.74,
+     96.83,
+     97.04,
+     97.66,
+     97.47,
+     96.71,
+     96.06,
+     96.67,
+     96.66,
+     93.64,
+     93.35
+    ],
+    "^RUT": [
+     100.0,
+     98.34,
+     98.04,
+     96.37,
+     94.93,
+     95.36,
+     93.28,
+     90.71,
+     93.8,
+     94.33,
+     95.0,
+     96.63,
+     96.66,
+     97.18,
+     97.72,
+     97.63,
+     97.42,
+     95.75,
+     95.44,
+     96.09,
+     93.21,
+     92.97
+    ]
+   }
+  },
+  "volume": {
+   "spx_volume": 6409710000.0,
+   "vs_20d": 21.585654899260497
+  },
+  "sectors": [
+   {
+    "ticker": "XLC",
+    "name_zh": "通訊服務",
+    "close": 110.9800033569336,
+    "prev": 109.52999877929688,
+    "chg": 1.4500045776367188,
+    "pct": 1.3238424119391023,
+    "pct_5d": 2.730727215561224,
+    "pct_1m": 2.19153307205584,
+    "ytd": -4.866056249240125
+   },
+   {
+    "ticker": "XLK",
+    "name_zh": "科技",
+    "close": 156.07000732421875,
+    "prev": 154.1999969482422,
+    "chg": 1.8700103759765625,
+    "pct": 1.212717518148998,
+    "pct_5d": -2.9475718589249467,
+    "pct_1m": -10.489787349224722,
+    "ytd": 8.795553639509901
+   },
+   {
+    "ticker": "XLY",
+    "name_zh": "非必需消費",
+    "close": 115.2699966430664,
+    "prev": 114.36000061035156,
+    "chg": 0.9099960327148438,
+    "pct": 0.7957293003306276,
+    "pct_5d": -3.9016260310495654,
+    "pct_1m": -4.727664535661569,
+    "ytd": -2.866925350995664
+   },
+   {
+    "ticker": "XLI",
+    "name_zh": "工業",
+    "close": 163.52999877929688,
+    "prev": 162.4600067138672,
+    "chg": 1.0699920654296875,
+    "pct": 0.6586187499759255,
+    "pct_5d": -4.1722797373825005,
+    "pct_1m": -4.351642035611869,
+    "ytd": 6.262760308812476
+   },
+   {
+    "ticker": "XLRE",
+    "name_zh": "房地產",
+    "close": 43.56999969482422,
+    "prev": 43.369998931884766,
+    "chg": 0.20000076293945312,
+    "pct": 0.46115002966351515,
+    "pct_5d": -1.780885718344638,
+    "pct_1m": -2.2875094287356124,
+    "ytd": 10.581556460414742
+   },
+   {
+    "ticker": "XLB",
+    "name_zh": "原物料",
+    "close": 49.86000061035156,
+    "prev": 49.75,
+    "chg": 0.1100006103515625,
+    "pct": 0.22110675447550854,
+    "pct_5d": -5.19110008426571,
+    "pct_1m": -5.960014749395182,
+    "ytd": 11.35685738603398
+   },
+   {
+    "ticker": "XLV",
+    "name_zh": "醫療保健",
+    "close": 179.4600067138672,
+    "prev": 179.63999938964844,
+    "chg": -0.17999267578125,
+    "pct": -0.10019632397728628,
+    "pct_5d": -3.1934394287494117,
+    "pct_1m": -5.022487635696827,
+    "ytd": 17.367677225717415
+   },
+   {
+    "ticker": "XLF",
+    "name_zh": "金融",
+    "close": 54.310001373291016,
+    "prev": 54.66999816894531,
+    "chg": -0.3599967956542969,
+    "pct": -0.6584905939484575,
+    "pct_5d": -3.7909643236947344,
+    "pct_1m": -7.368240859837827,
+    "ytd": 0.3729729645890467
+   },
+   {
+    "ticker": "XLP",
+    "name_zh": "必需消費",
+    "close": 89.27999877929688,
+    "prev": 89.91000366210938,
+    "chg": -0.6300048828125,
+    "pct": -0.7007061029383532,
+    "pct_5d": -3.6061367612175044,
+    "pct_1m": -2.3728794328702563,
+    "ytd": 17.147364859318337
+   },
+   {
+    "ticker": "XLU",
+    "name_zh": "公用事業",
+    "close": 41.810001373291016,
+    "prev": 42.880001068115234,
+    "chg": -1.0699996948242188,
+    "pct": -2.4953350470409585,
+    "pct_5d": -5.854533850606625,
+    "pct_1m": -4.586942801304062,
+    "ytd": -0.01708612043260782
+   },
+   {
+    "ticker": "XLE",
+    "name_zh": "能源",
+    "close": 58.81999969482422,
+    "prev": 61.790000915527344,
+    "chg": -2.970001220703125,
+    "pct": -4.806604914544977,
+    "pct_5d": -6.501351394862764,
+    "pct_1m": -7.180052570225315,
+    "ytd": 34.16625125764736
+   }
+  ],
+  "mag7": [
+   {
+    "ticker": "META",
+    "name_zh": "Meta",
+    "close": 687.3400268554688,
+    "prev": 649.3400268554688,
+    "chg": 38.0,
+    "pct": 5.852095732342422,
+    "pct_5d": 9.851368618487744,
+    "pct_1m": 9.315012724029504,
+    "ytd": 4.396288359895051
+   },
+   {
+    "ticker": "NVDA",
+    "name_zh": "輝達",
+    "close": 127.52999877929688,
+    "prev": 125.56999969482422,
+    "chg": 1.9599990844726562,
+    "pct": 1.560881651060031,
+    "pct_5d": -8.126214954031264,
+    "pct_1m": -26.475664929916697,
+    "ytd": -31.34974559882351
+   },
+   {
+    "ticker": "AMZN",
+    "name_zh": "亞馬遜",
+    "close": 252.38999938964844,
+    "prev": 249.88999938964844,
+    "chg": 2.5,
+    "pct": 1.0004401961287712,
+    "pct_5d": -0.8368713056174371,
+    "pct_1m": -5.177147440700425,
+    "ytd": 9.344940378210653
+   },
+   {
+    "ticker": "TSLA",
+    "name_zh": "特斯拉",
+    "close": 349.1700134277344,
+    "prev": 347.8699951171875,
+    "chg": 1.300018310546875,
+    "pct": 0.373708088882152,
+    "pct_5d": -14.971382292105362,
+    "pct_1m": -10.661647554139153,
+    "ytd": -22.35835353554203
+   },
+   {
+    "ticker": "MSFT",
+    "name_zh": "微軟",
+    "close": 439.9100036621094,
+    "prev": 441.6000061035156,
+    "chg": -1.69000244140625,
+    "pct": -0.3826998229275569,
+    "pct_5d": -2.242221408420142,
+    "pct_1m": -15.422293261510688,
+    "ytd": -8.284179004956105
+   },
+   {
+    "ticker": "AAPL",
+    "name_zh": "蘋果",
+    "close": 338.6499938964844,
+    "prev": 341.42999267578125,
+    "chg": -2.779998779296875,
+    "pct": -0.8142221945734995,
+    "pct_5d": -2.087489901590578,
+    "pct_1m": -4.702271539815239,
+    "ytd": 25.001765723471813
+   },
+   {
+    "ticker": "GOOGL",
+    "name_zh": "Alphabet",
+    "close": 268.8500061035156,
+    "prev": 271.9800109863281,
+    "chg": -3.1300048828125,
+    "pct": -1.1508216620264244,
+    "pct_5d": -5.722904427451114,
+    "pct_1m": -8.3123568043572,
+    "ytd": -13.871953499708322
+   }
+  ],
+  "cross_asset": [
+   {
+    "close": 23.25,
+    "prev": 26.229999542236328,
+    "chg": -2.979999542236328,
+    "pct": -11.361035433637134,
+    "pct_5d": 7.291185593647076,
+    "pct_1m": 24.331545729548587,
+    "ytd": 55.518396632961874,
+    "ticker": "^VIX",
+    "name_zh": "VIX 恐慌指數",
+    "fmt": "{:.2f}",
+    "mode": "pt"
+   },
+   {
+    "close": 4.882999897003174,
+    "prev": 4.928999900817871,
+    "chg": -0.046000003814697266,
+    "pct": -0.9332522771417495,
+    "pct_5d": -2.767820460074766,
+    "pct_1m": -2.300925262503717,
+    "ytd": 17.295214309833497,
+    "ticker": "^TNX",
+    "name_zh": "美10年期公債殖利率",
+    "fmt": "{:.2f}%",
+    "mode": "bp",
+    "chg_bp": -4.600000381469727
+   },
+   {
+    "close": 105.51000213623047,
+    "prev": 105.66999816894531,
+    "chg": -0.15999603271484375,
+    "pct": -0.15141103008163848,
+    "pct_5d": 0.5815067697602316,
+    "pct_1m": 2.5264778754238826,
+    "ytd": 7.356535863588776,
+    "ticker": "DX-Y.NYB",
+    "name_zh": "美元指數 DXY",
+    "fmt": "{:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 77.19999694824219,
+    "prev": 81.91000366210938,
+    "chg": -4.7100067138671875,
+    "pct": -5.7502215886799934,
+    "pct_5d": -7.155748007755469,
+    "pct_1m": -10.78238987943564,
+    "ytd": 34.447926523958984,
+    "ticker": "CL=F",
+    "name_zh": "WTI 原油",
+    "fmt": "${:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 3743.699951171875,
+    "prev": 3745.800048828125,
+    "chg": -2.10009765625,
+    "pct": -0.05606539668092658,
+    "pct_5d": -1.0467078250512074,
+    "pct_1m": -6.4191988208505135,
+    "ytd": -13.761492088305216,
+    "ticker": "GC=F",
+    "name_zh": "黃金",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   },
+   {
+    "close": 46930.4453125,
+    "prev": 46876.62890625,
+    "chg": 53.81640625,
+    "pct": 0.11480434388237981,
+    "pct_5d": 1.123697266430046,
+    "pct_1m": -20.184933584958653,
+    "ytd": -46.370616178903376,
+    "ticker": "BTC-USD",
+    "name_zh": "比特幣",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   }
+  ],
+  "breadth": {
+   "count": 500,
+   "members": 500,
+   "unit": "company",
+   "missing": [],
+   "price_date": "2026-12-11",
+   "advancers": 242,
+   "decliners": 256,
+   "unchanged": 2,
+   "above_50dma": 41.8,
+   "above_200dma": 51.10663983903421,
+   "n_50dma": 500,
+   "n_200dma": 497,
+   "new_52w_high": 1,
+   "new_52w_low": 13,
+   "top_gainers": [
+    {
+     "ticker": "UAL",
+     "name": "United Airlines Holdings",
+     "sector": "Industrials",
+     "pct": 10.807636564479584,
+     "close": 113.19000244140625,
+     "label": "UAL  United Airlines Ho"
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "sector": "Information Technology",
+     "pct": 8.721249554167754,
+     "close": 350.79998779296875,
+     "label": "AVGO  Broadcom"
+    },
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "sector": "Information Technology",
+     "pct": 6.956812249594213,
+     "close": 255.8300018310547,
+     "label": "COHR  Coherent Corp."
+    },
+    {
+     "ticker": "LUV",
+     "name": "Southwest Airlines",
+     "sector": "Industrials",
+     "pct": 6.839284674355395,
+     "close": 43.7400016784668,
+     "label": "LUV  Southwest Airlines"
+    },
+    {
+     "ticker": "TER",
+     "name": "Teradyne",
+     "sector": "Information Technology",
+     "pct": 6.777337147934337,
+     "close": 225.77000427246094,
+     "label": "TER  Teradyne"
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "DELL",
+     "name": "Dell Technologies",
+     "sector": "Information Technology",
+     "pct": -8.845723599274658,
+     "close": 300.79998779296875,
+     "label": "DELL  Dell Technologies"
+    },
+    {
+     "ticker": "PFG",
+     "name": "Principal Financial Group",
+     "sector": "Financials",
+     "pct": -8.633168044042861,
+     "close": 89.63999938964844,
+     "label": "PFG  Principal Financia"
+    },
+    {
+     "ticker": "APA",
+     "name": "APA Corporation",
+     "sector": "Energy",
+     "pct": -8.26067493703736,
+     "close": 39.97999954223633,
+     "label": "APA  APA Corporation"
+    },
+    {
+     "ticker": "HAL",
+     "name": "Halliburton",
+     "sector": "Energy",
+     "pct": -7.972212649374799,
+     "close": 27.81999969482422,
+     "label": "HAL  Halliburton"
+    },
+    {
+     "ticker": "CF",
+     "name": "CF Industries",
+     "sector": "Materials",
+     "pct": -7.389461744464986,
+     "close": 107.02999877929688,
+     "label": "CF  CF Industries"
+    }
+   ],
+   "moves": {
+    "A": -0.28,
+    "AAPL": -0.81,
+    "ABBV": -0.77,
+    "ABNB": 3.01,
+    "ABT": 0.89,
+    "ACGL": -2.11,
+    "ACN": -0.47,
+    "ADBE": 1.9,
+    "ADI": 3.27,
+    "ADM": -1.9,
+    "ADP": -1.01,
+    "ADSK": -0.65,
+    "AEE": -3.57,
+    "AEP": -2.34,
+    "AFL": -2.29,
+    "AIG": -1.57,
+    "AIZ": -1.86,
+    "AJG": -0.86,
+    "AKAM": 1.29,
+    "ALB": 0.58,
+    "ALGN": 1.84,
+    "ALL": -3.64,
+    "ALLE": 1.77,
+    "AMAT": 4.37,
+    "AMCR": 0.23,
+    "AMD": 3.15,
+    "AME": 2.03,
+    "AMGN": 0.14,
+    "AMP": -1.72,
+    "AMT": 0.63,
+    "AMZN": 1.0,
+    "ANET": 0.79,
+    "AON": 0.03,
+    "AOS": 1.1,
+    "APA": -8.26,
+    "APD": -1.18,
+    "APH": 1.75,
+    "APO": -1.24,
+    "APP": 2.32,
+    "APTV": 1.31,
+    "ARE": 0.48,
+    "ARES": 1.16,
+    "ATO": -2.16,
+    "AVGO": 8.72,
+    "AVY": 1.12,
+    "AWK": -0.14,
+    "AXON": 2.28,
+    "AXP": -0.55,
+    "AZO": 0.11,
+    "BA": 1.16,
+    "BAC": 0.02,
+    "BALL": 1.22,
+    "BAX": 1.91,
+    "BBY": -1.7,
+    "BDX": 2.16,
+    "BE": -2.42,
+    "BEN": -1.92,
+    "BF-B": -0.45,
+    "BG": -2.61,
+    "BIIB": 0.14,
+    "BKNG": 2.85,
+    "BKR": -0.71,
+    "BLK": -0.36,
+    "BMY": -1.8,
+    "BNY": -1.17,
+    "BR": 1.25,
+    "BRK-B": -0.5,
+    "BRO": -0.88,
+    "BSX": 2.9,
+    "BX": 0.72,
+    "BXP": 1.3,
+    "C": -1.2,
+    "CAH": -0.2,
+    "CARR": -2.01,
+    "CASY": -0.19,
+    "CAT": -0.04,
+    "CB": -2.49,
+    "CBOE": 0.24,
+    "CBRE": 1.78,
+    "CCI": -0.66,
+    "CCL": 1.2,
+    "CDNS": 1.0,
+    "CDW": -2.2,
+    "CEG": -3.1,
+    "CF": -7.39,
+    "CFG": -1.76,
+    "CHD": -0.06,
+    "CHRW": 2.15,
+    "CHTR": 0.69,
+    "CI": -2.39,
+    "CIEN": 4.04,
+    "CINF": -2.32,
+    "CL": -1.56,
+    "CLX": 0.91,
+    "CMCSA": 0.38,
+    "CME": -1.41,
+    "CMG": 1.55,
+    "CMI": 0.69,
+    "CMS": -1.58,
+    "CNC": -1.55,
+    "CNP": -3.91,
+    "COF": -0.19,
+    "COHR": 6.96,
+    "COIN": -3.04,
+    "COO": 0.36,
+    "COP": -5.05,
+    "COR": 0.84,
+    "COST": -1.64,
+    "CPAY": -2.54,
+    "CPRT": 0.22,
+    "CPT": 0.01,
+    "CRH": 1.02,
+    "CRL": -0.29,
+    "CRM": -2.87,
+    "CRWD": -1.35,
+    "CSCO": 1.29,
+    "CSGP": 1.27,
+    "CSX": 0.33,
+    "CTAS": 1.27,
+    "CTSH": -1.99,
+    "CVNA": 4.98,
+    "CVS": -2.3,
+    "CVX": -5.53,
+    "D": -2.97,
+    "DAL": 6.76,
+    "DASH": 3.6,
+    "DD": 1.79,
+    "DDOG": -5.19,
+    "DE": -0.84,
+    "DECK": 1.38,
+    "DELL": -8.85,
+    "DG": 2.54,
+    "DGX": -0.56,
+    "DHI": 0.31,
+    "DHR": 0.1,
+    "DIS": -0.54,
+    "DLR": 0.53,
+    "DLTR": 2.28,
+    "DOC": 1.62,
+    "DOV": -0.02,
+    "DOW": -5.18,
+    "DPZ": 0.73,
+    "DRI": -0.52,
+    "DTE": -2.62,
+    "DUK": -1.74,
+    "DVA": 0.01,
+    "DVN": -5.04,
+    "DXCM": 2.05,
+    "EBAY": 4.14,
+    "ECHO": -0.05,
+    "ECL": 1.01,
+    "ED": -1.86,
+    "EFX": 0.92,
+    "EG": -3.51,
+    "EIX": -3.12,
+    "EL": 1.79,
+    "ELV": -2.11,
+    "EME": 1.31,
+    "EMR": 1.01,
+    "EOG": -5.36,
+    "EQIX": 0.76,
+    "EQT": -3.34,
+    "ERIE": -0.2,
+    "ES": -1.88,
+    "ESS": -0.07,
+    "ETN": 0.14,
+    "ETR": -3.88,
+    "EVRG": -2.49,
+    "EW": 0.73,
+    "EXC": -1.89,
+    "EXE": -3.6,
+    "EXPD": 0.31,
+    "EXPE": 3.17,
+    "EXR": 0.0,
+    "F": 2.28,
+    "FANG": -5.8,
+    "FAST": 1.39,
+    "FCX": -0.62,
+    "FDS": -2.36,
+    "FDX": -0.79,
+    "FDXF": 2.81,
+    "FE": -2.04,
+    "FERG": 1.63,
+    "FFIV": 3.02,
+    "FICO": -2.01,
+    "FIS": -1.76,
+    "FISV": -0.25,
+    "FITB": -1.55,
+    "FIX": 1.84,
+    "FLEX": 6.42,
+    "FOXA": -0.45,
+    "FRT": -0.54,
+    "FSLR": 2.71,
+    "FTNT": 1.0,
+    "FTV": -0.06,
+    "GD": -1.28,
+    "GDDY": 3.37,
+    "GE": 3.34,
+    "GEHC": 0.73,
+    "GEN": -1.6,
+    "GEV": -0.99,
+    "GILD": -1.87,
+    "GIS": -1.16,
+    "GL": -0.32,
+    "GLW": 0.83,
+    "GM": 2.94,
+    "GNRC": 1.13,
+    "GOOGL": -1.15,
+    "GPC": -1.22,
+    "GPN": 0.35,
+    "GRMN": -0.5,
+    "GS": 0.24,
+    "GWW": -0.23,
+    "HAL": -7.97,
+    "HAS": 1.3,
+    "HBAN": -6.65,
+    "HCA": 0.87,
+    "HD": 0.25,
+    "HIG": -3.19,
+    "HII": -0.23,
+    "HLT": -0.13,
+    "HON": 0.26,
+    "HONA": -0.98,
+    "HOOD": -2.99,
+    "HPE": -3.7,
+    "HPQ": -3.27,
+    "HRL": -2.31,
+    "HSIC": 2.07,
+    "HST": -0.87,
+    "HSY": 0.54,
+    "HUBB": 2.62,
+    "HUM": -2.46,
+    "HWM": 5.52,
+    "IBKR": -0.27,
+    "IBM": -1.11,
+    "ICE": -0.59,
+    "IDXX": 0.42,
+    "IEX": 1.12,
+    "IFF": 0.7,
+    "ILMN": -1.46,
+    "INCY": 0.11,
+    "INTC": 2.57,
+    "INTU": -0.65,
+    "INVH": 0.93,
+    "IP": 2.68,
+    "IQV": 0.29,
+    "IR": 2.35,
+    "IRM": 0.29,
+    "ISRG": 1.78,
+    "IT": -1.49,
+    "ITW": -0.55,
+    "IVZ": -0.64,
+    "J": 0.41,
+    "JBHT": -0.7,
+    "JBL": 0.84,
+    "JCI": 0.41,
+    "JKHY": -5.23,
+    "JNJ": 0.5,
+    "JPM": -0.09,
+    "KDP": -0.45,
+    "KEY": -2.02,
+    "KEYS": 2.8,
+    "KHC": -1.72,
+    "KIM": -0.36,
+    "KKR": 2.41,
+    "KLAC": 4.29,
+    "KMB": 0.85,
+    "KMI": -3.12,
+    "KO": -1.05,
+    "KR": -1.05,
+    "L": -1.85,
+    "LDOS": -1.2,
+    "LEN": 0.09,
+    "LH": -0.04,
+    "LHX": 0.31,
+    "LII": 1.14,
+    "LIN": -0.67,
+    "LITE": 4.01,
+    "LLY": 0.36,
+    "LMT": -1.3,
+    "LNT": -2.79,
+    "LOW": 0.11,
+    "LRCX": 2.41,
+    "LULU": 1.59,
+    "LUV": 6.84,
+    "LVS": 2.55,
+    "LYB": -5.93,
+    "LYV": 1.32,
+    "MA": -0.3,
+    "MAA": 0.09,
+    "MAR": -0.82,
+    "MAS": 0.59,
+    "MCD": 0.16,
+    "MCHP": 4.02,
+    "MCK": -0.98,
+    "MCO": -0.24,
+    "MDLZ": -1.15,
+    "MDT": 1.6,
+    "MET": -3.1,
+    "META": 5.85,
+    "MGM": 0.91,
+    "MKC": 0.71,
+    "MLM": 3.33,
+    "MMM": 1.13,
+    "MNST": -0.19,
+    "MO": -2.47,
+    "MOS": -0.1,
+    "MPC": -2.94,
+    "MPWR": 5.56,
+    "MRK": -0.22,
+    "MRNA": -1.5,
+    "MRSH": 0.91,
+    "MRVL": 2.54,
+    "MS": -0.13,
+    "MSCI": -1.04,
+    "MSFT": -0.38,
+    "MSI": 0.8,
+    "MTB": -2.15,
+    "MTD": 0.25,
+    "MU": 6.62,
+    "NCLH": 1.87,
+    "NDAQ": -0.75,
+    "NDSN": 2.74,
+    "NEE": -2.9,
+    "NEM": 0.59,
+    "NFLX": 3.17,
+    "NI": -4.24,
+    "NKE": 0.21,
+    "NOC": -0.95,
+    "NOW": -5.5,
+    "NRG": -1.49,
+    "NSC": -0.23,
+    "NTAP": -4.99,
+    "NTRS": -0.97,
+    "NUE": -0.6,
+    "NVDA": 1.56,
+    "NVR": -0.66,
+    "NWSA": -0.91,
+    "NXPI": 0.29,
+    "O": 0.34,
+    "ODFL": 0.22,
+    "OKE": -5.34,
+    "OKTA": -0.4,
+    "OMC": -2.0,
+    "ON": 3.41,
+    "ORCL": 0.43,
+    "ORLY": -0.4,
+    "OTIS": -1.07,
+    "OXY": -4.7,
+    "P": -3.53,
+    "PANW": 0.16,
+    "PAYX": -1.83,
+    "PCAR": 0.29,
+    "PCG": -2.93,
+    "PEG": -2.42,
+    "PEP": -0.15,
+    "PFE": -0.82,
+    "PFG": -8.63,
+    "PG": -0.39,
+    "PGR": -1.8,
+    "PH": 1.23,
+    "PHM": 0.22,
+    "PKG": 0.97,
+    "PLD": 0.59,
+    "PLTR": -0.57,
+    "PM": -1.35,
+    "PNC": -1.65,
+    "PNR": 0.69,
+    "PNW": -2.6,
+    "PODD": 0.68,
+    "PPG": 2.01,
+    "PPL": -2.79,
+    "PRU": -2.88,
+    "PSA": 0.01,
+    "PSX": -3.91,
+    "PTC": 0.01,
+    "PWR": -0.42,
+    "PYPL": 1.7,
+    "Q": 2.76,
+    "QCOM": 2.43,
+    "RCL": 1.37,
+    "RDDT": 1.35,
+    "REG": -0.66,
+    "REGN": 0.53,
+    "RF": -2.4,
+    "RJF": -1.36,
+    "RKT": 4.51,
+    "RL": 2.31,
+    "RMD": 2.51,
+    "ROK": 0.47,
+    "ROL": 2.19,
+    "ROP": -1.08,
+    "ROST": 0.19,
+    "RSG": -0.31,
+    "RTX": 0.64,
+    "RVTY": 0.03,
+    "SBAC": 0.09,
+    "SBUX": -1.37,
+    "SCHW": -2.27,
+    "SHW": 2.11,
+    "SJM": -1.45,
+    "SKYD": 1.88,
+    "SLB": -5.3,
+    "SMCI": -3.53,
+    "SN": -2.27,
+    "SNA": 0.03,
+    "SNDK": 0.19,
+    "SNPS": -1.67,
+    "SO": -1.55,
+    "SOLV": -0.63,
+    "SPG": 0.72,
+    "SPGI": -0.16,
+    "SRE": -2.83,
+    "STE": 0.87,
+    "STLD": -1.91,
+    "STT": -0.34,
+    "STX": 0.98,
+    "STZ": 0.64,
+    "SW": 3.89,
+    "SWK": 1.55,
+    "SWKS": 3.71,
+    "SYF": -1.34,
+    "SYK": 1.91,
+    "SYY": -1.26,
+    "T": 0.27,
+    "TDG": 1.9,
+    "TDY": 1.59,
+    "TEL": 3.63,
+    "TER": 6.78,
+    "TFC": -1.82,
+    "TGT": -0.42,
+    "TJX": 1.6,
+    "TKO": 2.97,
+    "TMO": -0.38,
+    "TMUS": -1.96,
+    "TPL": -4.78,
+    "TPR": 0.79,
+    "TRGP": -5.46,
+    "TRMB": -0.56,
+    "TROW": -1.27,
+    "TRV": -2.85,
+    "TSCO": 2.31,
+    "TSLA": 0.37,
+    "TSN": -0.87,
+    "TT": 1.36,
+    "TTWO": 2.73,
+    "TWLO": -2.15,
+    "TXN": 2.25,
+    "TXT": 0.26,
+    "TYL": -1.2,
+    "UAL": 10.81,
+    "UBER": -0.3,
+    "UDR": 0.47,
+    "UHS": -0.16,
+    "ULTA": 0.08,
+    "UNH": -1.25,
+    "UNP": 0.71,
+    "UPS": 0.37,
+    "URI": 0.77,
+    "USB": -1.74,
+    "V": -0.26,
+    "VEEV": -2.13,
+    "VICI": -0.17,
+    "VLO": -3.65,
+    "VLTO": 0.08,
+    "VMC": 2.52,
+    "VMRK": 0.62,
+    "VRSK": -0.11,
+    "VRSN": 0.86,
+    "VRT": 1.07,
+    "VRTX": -0.61,
+    "VST": -4.69,
+    "VTR": 0.61,
+    "VTRS": -0.57,
+    "VYLR": -2.77,
+    "VZ": -0.17,
+    "WAB": 1.48,
+    "WAT": 1.0,
+    "WDAY": -1.42,
+    "WDC": 2.41,
+    "WEC": -2.08,
+    "WELL": 0.22,
+    "WFC": -1.56,
+    "WM": -0.79,
+    "WMB": -2.85,
+    "WMT": -0.16,
+    "WRB": -3.12,
+    "WSM": -0.42,
+    "WST": 0.41,
+    "WTW": 1.07,
+    "WY": 1.81,
+    "WYNN": 1.49,
+    "XEL": -3.07,
+    "XOM": -5.26,
+    "XYL": 0.0,
+    "XYZ": 1.26,
+    "YUM": 0.7,
+    "ZBH": 2.03,
+    "ZBRA": 0.58,
+    "ZTS": -0.51
+   },
+   "checks": [
+    {
+     "level": "ok",
+     "msg": "漲跌家數加總 500 家 = 有報價的成分股數"
+    },
+    {
+     "level": "ok",
+     "msg": "成分股 500 家公司（雙股份公司只算一檔）"
+    },
+    {
+     "level": "ok",
+     "msg": "200 日線比例以有足夠歷史的 497 家計算（3 家上市時間不足）"
+    }
+   ]
+  },
+  "macro_today": [
+   {
+    "id": "2026-12-11T14:00:00-05:00|FOMC Member Waller Speaks",
+    "title": "FOMC Member Waller Speaks",
+    "title_zh": "FOMC Member Waller 談話",
+    "dt": "2026-12-11T14:00:00-05:00",
+    "date_et": "2026-12-11",
+    "tw_time": "12/12 03:00",
+    "weekday_tw": "六",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "surprise": null,
+    "released": true
+   }
+  ],
+  "earnings_next": [
+   {
+    "symbol": "ORCL",
+    "name": "Oracle",
+    "cap": 292576690000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 1.56,
+    "n_est": 10,
+    "last_year_eps": 1.95,
+    "date": "2026-12-14",
+    "weekday_tw": "一 12/14",
+    "timing_zh": "盤後"
+   }
+  ],
+  "news_an": {
+   "total": 54,
+   "kept": 44,
+   "dropped": 10,
+   "topics": [
+    {
+     "name": "AI 與科技",
+     "n": 11,
+     "pos": 1,
+     "neu": 7,
+     "neg": 3
+    },
+    {
+     "name": "市場動態",
+     "n": 8,
+     "pos": 2,
+     "neu": 4,
+     "neg": 2
+    },
+    {
+     "name": "聯準會與利率",
+     "n": 6,
+     "pos": 1,
+     "neu": 5,
+     "neg": 0
+    },
+    {
+     "name": "政策與地緣政治",
+     "n": 5,
+     "pos": 0,
+     "neu": 3,
+     "neg": 2
+    },
+    {
+     "name": "財報與財測",
+     "n": 4,
+     "pos": 0,
+     "neu": 4,
+     "neg": 0
+    },
+    {
+     "name": "併購與 IPO",
+     "n": 3,
+     "pos": 0,
+     "neu": 3,
+     "neg": 0
+    },
+    {
+     "name": "醫療與製藥",
+     "n": 3,
+     "pos": 0,
+     "neu": 3,
+     "neg": 0
+    },
+    {
+     "name": "金融與銀行",
+     "n": 2,
+     "pos": 0,
+     "neu": 1,
+     "neg": 1
+    },
+    {
+     "name": "能源與原物料",
+     "n": 1,
+     "pos": 0,
+     "neu": 1,
+     "neg": 0
+    },
+    {
+     "name": "加密貨幣",
+     "n": 1,
+     "pos": 0,
+     "neu": 1,
+     "neg": 0
+    }
+   ],
+   "pos": 4,
+   "neg": 8,
+   "neu": 32,
+   "score": -9,
+   "mentions": [
+    {
+     "t": "AVGO",
+     "pct": 8.72,
+     "n": 1,
+     "sent": 1,
+     "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus"
+    },
+    {
+     "t": "PFG",
+     "pct": -8.63,
+     "n": 1,
+     "sent": 0,
+     "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all"
+    },
+    {
+     "t": "MU",
+     "pct": 6.62,
+     "n": 1,
+     "sent": 0,
+     "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled"
+    },
+    {
+     "t": "XOM",
+     "pct": -5.26,
+     "n": 1,
+     "sent": 1,
+     "title": "Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea"
+    },
+    {
+     "t": "NFLX",
+     "pct": 3.17,
+     "n": 1,
+     "sent": 0,
+     "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming"
+    },
+    {
+     "t": "BMY",
+     "pct": -1.8,
+     "n": 1,
+     "sent": 0,
+     "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus"
+    },
+    {
+     "t": "AAPL",
+     "pct": -0.81,
+     "n": 1,
+     "sent": 0,
+     "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)"
+    },
+    {
+     "t": "NDAQ",
+     "pct": -0.75,
+     "n": 2,
+     "sent": -2,
+     "title": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?"
+    },
+    {
+     "t": "JNJ",
+     "pct": 0.5,
+     "n": 1,
+     "sent": 0,
+     "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus"
+    },
+    {
+     "t": "TSLA",
+     "pct": 0.37,
+     "n": 1,
+     "sent": 0,
+     "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled"
+    },
+    {
+     "t": "LLY",
+     "pct": 0.36,
+     "n": 2,
+     "sent": 0,
+     "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus"
+    },
+    {
+     "t": "GS",
+     "pct": 0.24,
+     "n": 1,
+     "sent": 0,
+     "title": "Affordable defensive stocks with earnings on the upswing - Goldman"
+    }
+   ],
+   "top": [
+    {
+     "source": "Nasdaq",
+     "title": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
+     "summary": "Key PointsDividend-paying stocks tend to offer a more stable return than volatile technology stocks.",
+     "link": "https://www.nasdaq.com/articles/im-not-worried-about-nasdaq-sell-heres-stock-22-year-dividend-streak-id-buy-instead",
+     "published": "2026-12-13T05:27:01+00:00",
+     "relevant": true,
+     "topics": [
+      "AI 與科技"
+     ],
+     "topic": "AI 與科技",
+     "sent": -2,
+     "tickers": [
+      {
+       "t": "NDAQ",
+       "pct": -0.75
+      }
+     ]
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea",
+     "summary": "",
+     "link": "https://seekingalpha.com/news/4681924-exxon-nears-approval-of-45b-lng-expansion-in-mozambique-papua-new-guinea?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "published": "2026-12-13T06:30:02+00:00",
+     "relevant": true,
+     "topics": [],
+     "topic": "市場動態",
+     "sent": 1,
+     "tickers": [
+      {
+       "t": "XOM",
+       "pct": -5.26
+      }
+     ]
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+     "summary": "",
+     "link": "https://seekingalpha.com/news/4681883-global-top-stories-this-week-broadcoms-ai-boom-rate-hike-avgo-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "published": "2026-12-13T06:00:33+00:00",
+     "relevant": true,
+     "topics": [
+      "聯準會與利率",
+      "AI 與科技"
+     ],
+     "topic": "聯準會與利率",
+     "sent": 1,
+     "tickers": [
+      {
+       "t": "AVGO",
+       "pct": 8.72
+      }
+     ]
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "Anthropic’s early investor calls for AI training pause as market pressures mount",
+     "summary": "",
+     "link": "https://seekingalpha.com/news/4681922-anthropic-s-early-investor-calls-for-ai-training-pause-as-market-pressures-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "published": "2026-12-13T06:18:59+00:00",
+     "relevant": true,
+     "topics": [
+      "AI 與科技"
+     ],
+     "topic": "AI 與科技",
+     "sent": -1,
+     "tickers": []
+    },
+    {
+     "source": "CNBC",
+     "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+     "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+     "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+     "published": "2026-12-13T05:37:55+00:00",
+     "relevant": true,
+     "topics": [
+      "金融與銀行"
+     ],
+     "topic": "金融與銀行",
+     "sent": -1,
+     "tickers": []
+    },
+    {
+     "source": "Nasdaq",
+     "title": "Still Bullish on AI? This 1 Popular Stock Is the One to Sell Before 2027.",
+     "summary": "Key PointsOracle's heavy reliance on OpenAI is causing concern.",
+     "link": "https://www.nasdaq.com/articles/still-bullish-ai-1-popular-stock-one-sell-2027",
+     "published": "2026-12-13T05:20:02+00:00",
+     "relevant": true,
+     "topics": [
+      "AI 與科技"
+     ],
+     "topic": "AI 與科技",
+     "sent": 1,
+     "tickers": []
+    }
+   ]
+  }
+ },
+ "news": [
+  {
+   "source": "Seeking Alpha",
+   "title": "Armani is said to near deal to sell 15% stake by year-end",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681925-armani-is-said-to-near-deal-to-sell-15-percent-stake-by-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:36:03+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681924-exxon-nears-approval-of-45b-lng-expansion-in-mozambique-papua-new-guinea?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:30:02+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "XOM",
+     "pct": -5.26
+    }
+   ]
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "‘Dunesday’ could deliver record $500M weekend for movie theaters",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681923-dunesday-could-deliver-record-500m-weekend-for-movie-theaters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:26:08+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Anthropic’s early investor calls for AI training pause as market pressures mount",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681922-anthropic-s-early-investor-calls-for-ai-training-pause-as-market-pressures-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:18:59+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Daktronics: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Key PointsOrders rose 27%, while revenue fell 5% on order timing.",
+   "link": "https://www.nasdaq.com/articles/daktronics-3-key-takeaways-long-term-investors",
+   "published": "2026-12-13T06:09:57+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/armani-could-seal-by-yearend-deal-for-initial-15-stake-sale-sources-say-5083985",
+   "published": "2026-12-13T06:06:20+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681874-notable-healthcare-headlines-for-the-week-j-and-j-bristol-myers-and-eli-lilly-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:05:22+00:00",
+   "relevant": true,
+   "topics": [
+    "醫療與製藥"
+   ],
+   "topic": "醫療與製藥",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "LLY",
+     "pct": 0.36
+    },
+    {
+     "t": "BMY",
+     "pct": -1.8
+    },
+    {
+     "t": "JNJ",
+     "pct": 0.5
+    }
+   ]
+  },
+  {
+   "source": "Nasdaq",
+   "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
+   "summary": "Key PointsApple's consensus 12-month price target sits slightly below the current share price.",
+   "link": "https://www.nasdaq.com/articles/will-be-apples-stock-price-end-2027-according-wall-street-hint-it-may-shock-you",
+   "published": "2026-12-13T06:05:02+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "AAPL",
+     "pct": -0.81
+    }
+   ]
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681921-affordable-defensive-stocks-with-earnings-on-the-upswing-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:03:34+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "GS",
+     "pct": 0.24
+    }
+   ]
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Amtech: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Key PointsFourth-quarter bookings reached about $42 million, up nearly 50% sequentially.",
+   "link": "https://www.nasdaq.com/articles/amtech-3-key-takeaways-long-term-investors",
+   "published": "2026-12-13T06:02:58+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4681883-global-top-stories-this-week-broadcoms-ai-boom-rate-hike-avgo-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-13T06:00:33+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "AI 與科技"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "AVGO",
+     "pct": 8.72
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "published": "2026-12-13T06:00:00+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "經濟數據",
+    "政策與地緣政治"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Duluth Holdings: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Key PointsFull-year net sales guidance was lowered to $535 million to $545 million.",
+   "link": "https://www.nasdaq.com/articles/duluth-holdings-3-key-takeaways-long-term-investors",
+   "published": "2026-12-13T05:57:04+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Eli Lilly May Have a New Blockbuster Drug. Should You Invest?",
+   "summary": "Key PointsThe drug outperformed Lilly's blockbuster Zepbound in a late-stage trial.",
+   "link": "https://www.nasdaq.com/articles/eli-lilly-may-have-new-blockbuster-drug-should-you-invest",
+   "published": "2026-12-13T05:50:02+00:00",
+   "relevant": true,
+   "topics": [
+    "醫療與製藥"
+   ],
+   "topic": "醫療與製藥",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "LLY",
+     "pct": 0.36
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "published": "2026-12-13T05:40:54+00:00",
+   "relevant": true,
+   "topics": [
+    "能源與原物料",
+    "政策與地緣政治"
+   ],
+   "topic": "能源與原物料",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?",
+   "summary": "Key PointsA correction in a technology-heavy index tells me little about the earnings outlook for a specific healthcare stock.",
+   "link": "https://www.nasdaq.com/articles/nasdaq-correction-now-time-rotate-healthcare",
+   "published": "2026-12-13T05:39:02+00:00",
+   "relevant": true,
+   "topics": [
+    "醫療與製藥"
+   ],
+   "topic": "醫療與製藥",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NDAQ",
+     "pct": -0.75
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+   "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "published": "2026-12-13T05:37:55+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Live Ventures: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Key PointsRetail-Flooring segment revenue fell 28% due to housing market weakness.",
+   "link": "https://www.nasdaq.com/articles/live-ventures-3-key-takeaways-long-term-investors",
+   "published": "2026-12-13T05:34:37+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "消費與零售"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
+   "summary": "Key PointsCrypto investors could decide to reward early adopters of post-quantum cryptography.",
+   "link": "https://www.nasdaq.com/articles/cryptos-quantum-crash-could-set-big-gains-these-3-cryptocurrencies-2027",
+   "published": "2026-12-13T05:27:01+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "加密貨幣"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
+   "summary": "Key PointsDividend-paying stocks tend to offer a more stable return than volatile technology stocks.",
+   "link": "https://www.nasdaq.com/articles/im-not-worried-about-nasdaq-sell-heres-stock-22-year-dividend-streak-id-buy-instead",
+   "published": "2026-12-13T05:27:01+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -2,
+   "tickers": [
+    {
+     "t": "NDAQ",
+     "pct": -0.75
+    }
+   ]
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
+   "summary": "Key PointsRising interest rates weigh on bond prices, but there’s a way around that headwind.",
+   "link": "https://www.nasdaq.com/articles/wall-street-pricing-more-fed-rate-hikes-2027-heres-how-it-affects-my-investing-strategy",
+   "published": "2026-12-13T05:20:02+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
+   "summary": "Key PointsInterest rates continue to rise, seemingly working against stocks’ valuations.",
+   "link": "https://www.nasdaq.com/articles/fed-raised-rates-december-history-says-what-stock-market-does-next",
+   "published": "2026-12-13T05:20:02+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Still Bullish on AI? This 1 Popular Stock Is the One to Sell Before 2027.",
+   "summary": "Key PointsOracle's heavy reliance on OpenAI is causing concern.",
+   "link": "https://www.nasdaq.com/articles/still-bullish-ai-1-popular-stock-one-sell-2027",
+   "published": "2026-12-13T05:20:02+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "We're Witnessing Value Stocks Do Something For the First Time in Roughly 26 Years.",
+   "summary": "Key PointsIt may be surprising to hear that growth is underperforming, given the focus on artificial intelligence.",
+   "link": "https://www.nasdaq.com/articles/were-witnessing-value-stocks-do-something-first-time-roughly-26-years",
+   "published": "2026-12-13T05:20:02+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Quanex: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Key PointsFiscal 2026 adjusted EBITDA fell to $216.3 million from $242.9 million.",
+   "link": "https://www.nasdaq.com/articles/quanex-3-key-takeaways-long-term-investors",
+   "published": "2026-12-13T05:13:39+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Warren Buffett's Final Scorecard: $1,000 Became $61 Million",
+   "summary": "Key PointsBerkshire Hathaway shares compounded at nearly double the S&P 500's annual rate for 61 years.",
+   "link": "https://www.nasdaq.com/articles/warren-buffetts-final-scorecard-1000-became-61-million",
+   "published": "2026-12-13T05:13:01+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC",
+   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "published": "2026-12-13T05:00:01+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "AI is changing how shoppers find gifts this holiday season",
+   "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+   "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+   "published": "2026-12-13T05:00:01+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "消費與零售"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+   "summary": "What exactly happens in your brain when you ask \"Chat\" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.",
+   "link": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
+   "published": "2026-12-13T05:00:01+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.35%",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-035-5083957",
+   "published": "2026-12-13T04:45:04+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "BofA says buy this market given concerns about the AI capex cycle",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/bofa-says-buy-this-market-given-concerns-about-the-ai-capex-cycle-5083956",
+   "published": "2026-12-13T04:35:35+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Street Calls of the Week",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5082327",
+   "published": "2026-12-13T02:00:03+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Investing.com",
+   "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+   "published": "2026-12-13T01:00:02+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": 6.62
+    },
+    {
+     "t": "TSLA",
+     "pct": 0.37
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+   "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "published": "2026-12-12T22:00:01+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治",
+    "併購與 IPO"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Auto industry slump gives booming defense sector a hiring boost",
+   "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+   "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "published": "2026-12-12T22:00:01+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Investing.com",
+   "title": "India’s $814 billion stock market rebound faces major tests in 2027",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
+   "published": "2026-12-12T20:32:18+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "5 urgent governance challenges AI must answer",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781",
+   "published": "2026-12-12T18:34:46+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
+   "published": "2026-12-12T16:56:57+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "What can the ‘Dot-com’ dollar teach us about the ‘AI Dollar’?",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736",
+   "published": "2026-12-12T15:56:19+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "2026-12-12T15:00:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-12T14:45:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "summary": "“I finally decided on two separate brokerage accounts.”",
+   "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "published": "2026-12-12T14:30:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump signs funding bill to avoid government shutdown",
+   "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+   "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "published": "2026-12-12T14:01:53+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
+   "published": "2026-12-12T13:42:23+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NFLX",
+     "pct": 3.17
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+   "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+   "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "published": "2026-12-12T12:28:14+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治",
+    "併購與 IPO"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "published": "2026-12-12T11:50:00+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "政策與地緣政治"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "published": "2026-12-12T11:16:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "MarketWatch",
+   "title": "These investors didn’t blink when their retirement accounts fell 30%",
+   "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+   "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+   "published": "2026-12-12T10:41:00+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+   "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+   "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+   "published": "2026-12-12T10:28:00+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+   "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+   "published": "2026-12-12T10:20:23+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "PFG",
+     "pct": -8.63
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "published": "2026-12-12T10:00:01+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+   "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
+   "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+   "published": "2026-12-12T09:57:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "MarketWatch",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "summary": "“My wife loves it and calls it her happy place.”",
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "published": "2026-12-12T09:45:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Benzinga",
+   "title": "What Happens to Satoshi Nakamoto's $52B Bitcoin Stash? There Are 3 Options",
+   "summary": "Bitcoin (CRYPTO: BTC) developers face a contentious decision over whether to freeze an estimated $52 billion fortune attributed to Satoshi Nakamoto amid quantum computing threats.\n\n\n\nAround 6.9 million BTC, including Satoshi’s estimated 1.1 million BTC, could be vulnerable to future quantum attacks ",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64103002/what-happens-to-satoshi-nakamotos-52b-bitcoin-stash-there-are-3-options",
+   "published": "2026-12-12T09:00:06+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  }
+ ],
+ "charts": {
+  "dark": {
+   "indices": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/indices.png",
+   "trend": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/trend.png",
+   "macro_today": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/macro_today.png",
+   "sectors": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/sectors.png",
+   "breadth": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/breadth.png",
+   "movers": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/movers.png",
+   "mag7": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/mag7.png",
+   "earnings_next": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/earnings_next.png",
+   "cross_asset": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/cross_asset.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark/news_an.png"
+  },
+  "light": {
+   "indices": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/indices.png",
+   "trend": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/trend.png",
+   "macro_today": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/macro_today.png",
+   "sectors": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/sectors.png",
+   "breadth": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/breadth.png",
+   "movers": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/movers.png",
+   "mag7": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/mag7.png",
+   "earnings_next": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/earnings_next.png",
+   "cross_asset": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/cross_asset.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light/news_an.png"
+  },
+  "dark_en": {
+   "indices": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/indices.png",
+   "trend": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/trend.png",
+   "macro_today": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/macro_today.png",
+   "sectors": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/sectors.png",
+   "breadth": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/breadth.png",
+   "movers": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/movers.png",
+   "mag7": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/mag7.png",
+   "earnings_next": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/earnings_next.png",
+   "cross_asset": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/cross_asset.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/dark_en/news_an.png"
+  },
+  "light_en": {
+   "indices": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/indices.png",
+   "trend": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/trend.png",
+   "macro_today": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/macro_today.png",
+   "sectors": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/sectors.png",
+   "breadth": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/breadth.png",
+   "movers": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/movers.png",
+   "mag7": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/mag7.png",
+   "earnings_next": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/earnings_next.png",
+   "cross_asset": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/cross_asset.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-11/daily/charts/light_en/news_an.png"
+  }
+ },
+ "content": {
+  "headline": "標普500收高（+0.28%），通訊服務類股領漲、能源落後",
+  "key_points": [
+   "標普500 +0.28%、那斯達克 +1.09%",
+   "類股：通訊服務 +1.32% 最強，能源 -4.81% 最弱",
+   "廣度：242 漲 / 256 跌，51% 站上 200 日線"
+  ],
+  "blocks": {
+   "indices": "標普500 7,066.17（+0.28%）、那斯達克 23,587.96（+1.09%）、道瓊 48,993.88（-0.31%）、羅素2000 2,646.16（-0.26%）。表現最強為那斯達克，最弱為道瓊。",
+   "trend": "近一個月累計：標普500 -7.3%、那斯達克 -7.4%、道瓊 -6.7%、羅素2000 -7.0%。",
+   "macro_today": "今日公布：\n・六 12/12 03:00 FOMC Member Waller 談話",
+   "sectors": "11 大類股 6 漲 5 跌。領漲：通訊服務（+1.32%）、科技（+1.21%）、非必需消費（+0.80%）；落後：能源（-4.81%）、公用事業（-2.50%）、必需消費（-0.70%）。",
+   "breadth": "S&P 500 成分股 242 家上漲、256 家下跌、2 家平盤；站上 50 日線比例 41.8%、站上 200 日線 51.1%（以有 200 日資料的 497 家計）；創 52 週新高 1 家、新低 13 家。統計以 500 家公司為準（同一家公司的兩種股票只算一次）。",
+   "movers": "漲幅前段：UAL（+10.81%）、AVGO（+8.72%）、COHR（+6.96%）；跌幅前段：DELL（-8.85%）、PFG（-8.63%）、APA（-8.26%）。",
+   "mag7": "七巨頭：Meta +5.85%、輝達 +1.56%、亞馬遜 +1.00%、特斯拉 +0.37%、微軟 -0.38%、蘋果 -0.81%、Alphabet -1.15%。",
+   "earnings_next": "下一個交易日的重要財報：\n・一 12/14 盤後 ORCL（Oracle），EPS 預期 $1.56",
+   "cross_asset": "VIX 恐慌指數 23.25（-11.36%）；美10年期公債殖利率 4.88%（-4.6bp）；美元指數 DXY 105.51（-0.15%）；WTI 原油 $77.20（-5.75%）；黃金 $3,744（-0.06%）；比特幣 $46,930（+0.11%）。",
+   "news_an": "共 44 則財經新聞（濾掉 10 則生活、理財專欄等無關內容）。討論最多的是AI 與科技（11 則）、市場動態（8 則）、聯準會與利率（6 則）。標題整體情緒中性（-9；正面 4、負面 8、中性 32）；標普 500 當天 +0.28%。新聞點名的個股當天表現：AVGO +8.72%、PFG -8.63%、MU +6.62%、XOM -5.26%、NFLX +3.17%。"
+  },
+  "market_view": "（目前為範本模式：設定 Claude API 憑證後，這裡會自動產生 AI 解讀。）\n\n【結論】標普500 +0.28%、那斯達克 +1.09%，市場漲少跌多、上漲集中在少數權值股。近 5 日標普 -3.16%、近 1 個月 -7.26%。\n\n【分析】類股方面，通訊服務（+1.32%）最強、能源（-4.81%）最弱；表現較好的是循環／成長型類股，風險偏好較強；七巨頭中Meta（+5.85%）最強、Alphabet（-1.15%）最弱；廣度 242 漲 256 跌，51% 成分股站上 200 日線；VIX 23.25（-11.4%），恐慌降溫。\n\n【觀察】下一個交易日的財報：ORCL；若站上 200 日線的比例跌破 50%，代表多數個股已轉入長期弱勢。",
+  "news_digest": [
+   {
+    "title_zh": "Armani is said to near deal to sell 15% stake by year-end",
+    "why": "Seeking Alpha"
+   },
+   {
+    "title_zh": "Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea",
+    "why": "Seeking Alpha"
+   },
+   {
+    "title_zh": "‘Dunesday’ could deliver record $500M weekend for movie theaters",
+    "why": "Seeking Alpha"
+   },
+   {
+    "title_zh": "Anthropic’s early investor calls for AI training pause as market pressures mount",
+    "why": "Seeking Alpha"
+   },
+   {
+    "title_zh": "Daktronics: 3 Key Takeaways for Long-Term Investors",
+    "why": "Nasdaq"
+   }
+  ],
+  "short_post": "2026-12-11 美股盤後｜標普500收高（+0.28%），通訊服務類股領漲、能源落後。廣度：242 漲 / 256 跌，51% 站上 200 日線。"
+ },
+ "meta": {
+  "mode": "template",
+  "error": "TypeError: \"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\""
+ },
+ "cover_tiles": [
+  {
+   "label": "標普500",
+   "value": "7,066",
+   "delta": "▲ +0.28%",
+   "tone": "up"
+  },
+  {
+   "label": "那斯達克",
+   "value": "23,588",
+   "delta": "▲ +1.09%",
+   "tone": "up"
+  },
+  {
+   "label": "道瓊",
+   "value": "48,994",
+   "delta": "▼ -0.31%",
+   "tone": "down"
+  },
+  {
+   "label": "羅素2000",
+   "value": "2,646",
+   "delta": "▼ -0.26%",
+   "tone": "down"
+  }
+ ],
+ "blocks": [
+  "indices",
+  "trend",
+  "macro_today",
+  "sectors",
+  "breadth",
+  "movers",
+  "mag7",
+  "earnings_next",
+  "cross_asset",
+  "news_an",
+  "news",
+  "market_view"
+ ],
+ "checks": [
+  {
+   "level": "ok",
+   "area": "日期",
+   "msg": "資料日 2026-12-11 為交易日"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "四大指數齊全"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "收盤、漲跌點數與漲跌幅三者一致"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "11 大類股齊全"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "類股漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭齊全"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢 22 個交易日、各指數長度一致"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢最後一天與資料日相符"
+  },
+  {
+   "level": "ok",
+   "area": "市場廣度",
+   "msg": "漲跌家數加總 500 家 = 有報價的成分股數"
+  },
+  {
+   "level": "ok",
+   "area": "市場廣度",
+   "msg": "成分股 500 家公司（雙股份公司只算一檔）"
+  },
+  {
+   "level": "ok",
+   "area": "市場廣度",
+   "msg": "200 日線比例以有足夠歷史的 497 家計算（3 家上市時間不足）"
+  },
+  {
+   "level": "warn",
+   "area": "今日總經數據",
+   "msg": "FOMC Member Waller 談話 已公布但還沒有實際值"
+  }
+ ],
+ "check_summary": {
+  "ok": 13,
+  "warn": 1,
+  "error": 0,
+  "status": "warn",
+  "at": "2026-12-13T22:52:51"
+ }
+}

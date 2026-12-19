@@ -1,0 +1,2566 @@
+{
+ "kind": "earnings",
+ "label": "財報週報",
+ "asof": "2026-12-18",
+ "snapshot": {
+  "asof": "2026-12-18",
+  "generated": "2026-12-19T09:45:54",
+  "min_cap": 20000000000.0,
+  "past_range": "12/12–12/18",
+  "upcoming_range": "12/22–12/22",
+  "results": [
+   {
+    "symbol": "MU",
+    "name": "Micron Technology",
+    "cap": 841926970000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 38.44,
+    "n_est": 8,
+    "last_year_eps": 4.61,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤後",
+    "eps_act": 39.93,
+    "surprise": 3.88,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle",
+    "cap": 327531069000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 1.89,
+    "n_est": 10,
+    "last_year_eps": null,
+    "date": "2026-12-14",
+    "weekday_tw": "一 12/14",
+    "timing_zh": "盤後",
+    "eps_act": 2.04,
+    "surprise": 7.94,
+    "react_date": "2026-12-15",
+    "reaction": 9.86
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "cap": 152815714000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 3.93,
+    "n_est": 8,
+    "last_year_eps": 3.94,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前",
+    "eps_act": 4.06,
+    "surprise": 3.31,
+    "react_date": "2026-12-17",
+    "reaction": -3.13
+   },
+   {
+    "symbol": "CTAS",
+    "name": "Cintas",
+    "cap": 85978669000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 1.36,
+    "n_est": 9,
+    "last_year_eps": 1.21,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前",
+    "eps_act": 1.41,
+    "surprise": 3.68,
+    "react_date": "2026-12-17",
+    "reaction": 3.58
+   },
+   {
+    "symbol": "NKE",
+    "name": "Nike",
+    "cap": 50203439000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 0.37,
+    "n_est": 11,
+    "last_year_eps": 0.53,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤後",
+    "eps_act": 0.37,
+    "surprise": 0.0,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "HEI",
+    "name": "Heico",
+    "cap": 49963274000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 1.64,
+    "n_est": 6,
+    "last_year_eps": null,
+    "date": "2026-12-15",
+    "weekday_tw": "二 12/15",
+    "timing_zh": "盤後",
+    "eps_act": 1.77,
+    "surprise": 7.93,
+    "react_date": "2026-12-16",
+    "reaction": -5.86
+   },
+   {
+    "symbol": "CCL",
+    "name": "Carnival",
+    "cap": 38065914000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 0.22,
+    "n_est": 7,
+    "last_year_eps": 0.34,
+    "date": "2026-12-18",
+    "weekday_tw": "五 12/18",
+    "timing_zh": "盤前",
+    "eps_act": 0.24,
+    "surprise": 9.09,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "DRI",
+    "name": "Darden Restaurants",
+    "cap": 25697089500.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 2.25,
+    "n_est": 10,
+    "last_year_eps": 2.08,
+    "date": "2026-12-18",
+    "weekday_tw": "五 12/18",
+    "timing_zh": "盤前",
+    "eps_act": 2.21,
+    "surprise": -1.78,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "JBL",
+    "name": "Jabil",
+    "cap": 24383576100.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 4.05,
+    "n_est": 3,
+    "last_year_eps": 2.3,
+    "date": "2026-12-16",
+    "weekday_tw": "三 12/16",
+    "timing_zh": "盤前",
+    "eps_act": 4.96,
+    "surprise": 22.47,
+    "react_date": "2026-12-16",
+    "reaction": 20.99
+   }
+  ],
+  "reactions": [
+   {
+    "symbol": "ORCL",
+    "name": "Oracle",
+    "cap": 327531069000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 1.89,
+    "n_est": 10,
+    "last_year_eps": null,
+    "date": "2026-12-14",
+    "weekday_tw": "一 12/14",
+    "timing_zh": "盤後",
+    "eps_act": 2.04,
+    "surprise": 7.94,
+    "react_date": "2026-12-15",
+    "reaction": 9.86
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "cap": 152815714000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 3.93,
+    "n_est": 8,
+    "last_year_eps": 3.94,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前",
+    "eps_act": 4.06,
+    "surprise": 3.31,
+    "react_date": "2026-12-17",
+    "reaction": -3.13
+   },
+   {
+    "symbol": "CTAS",
+    "name": "Cintas",
+    "cap": 85978669000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 1.36,
+    "n_est": 9,
+    "last_year_eps": 1.21,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前",
+    "eps_act": 1.41,
+    "surprise": 3.68,
+    "react_date": "2026-12-17",
+    "reaction": 3.58
+   },
+   {
+    "symbol": "HEI",
+    "name": "Heico",
+    "cap": 49963274000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 1.64,
+    "n_est": 6,
+    "last_year_eps": null,
+    "date": "2026-12-15",
+    "weekday_tw": "二 12/15",
+    "timing_zh": "盤後",
+    "eps_act": 1.77,
+    "surprise": 7.93,
+    "react_date": "2026-12-16",
+    "reaction": -5.86
+   },
+   {
+    "symbol": "JBL",
+    "name": "Jabil",
+    "cap": 24383576100.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 4.05,
+    "n_est": 3,
+    "last_year_eps": 2.3,
+    "date": "2026-12-16",
+    "weekday_tw": "三 12/16",
+    "timing_zh": "盤前",
+    "eps_act": 4.96,
+    "surprise": 22.47,
+    "react_date": "2026-12-16",
+    "reaction": 20.99
+   }
+  ],
+  "upcoming": [
+   {
+    "symbol": "PAYX",
+    "name": "Paychex",
+    "cap": 37869203000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 1.29,
+    "n_est": 7,
+    "last_year_eps": 1.26,
+    "date": "2026-12-22",
+    "weekday_tw": "二 12/22",
+    "timing_zh": "盤前"
+   },
+   {
+    "symbol": "BHP",
+    "name": "BHP",
+    "cap": 180945273000.0,
+    "timing": "",
+    "fq": "Sep/2026",
+    "eps_est": null,
+    "n_est": 2,
+    "last_year_eps": null,
+    "date": "2026-12-22",
+    "weekday_tw": "二 12/22",
+    "timing_zh": "未定"
+   }
+  ],
+  "scorecard": {
+   "n": 9,
+   "beats": 7,
+   "misses": 1,
+   "inline": 1,
+   "median_surprise": 3.88,
+   "avg_reaction": 5.09,
+   "up": 3,
+   "down": 2,
+   "beat_rate": 78
+  },
+  "news_an": {
+   "total": 119,
+   "kept": 109,
+   "dropped": 10,
+   "topics": [
+    {
+     "name": "AI 與科技",
+     "n": 27,
+     "pos": 2,
+     "neu": 19,
+     "neg": 6
+    },
+    {
+     "name": "市場動態",
+     "n": 16,
+     "pos": 2,
+     "neu": 11,
+     "neg": 3
+    },
+    {
+     "name": "政策與地緣政治",
+     "n": 15,
+     "pos": 1,
+     "neu": 10,
+     "neg": 4
+    },
+    {
+     "name": "聯準會與利率",
+     "n": 10,
+     "pos": 2,
+     "neu": 6,
+     "neg": 2
+    },
+    {
+     "name": "財報與財測",
+     "n": 10,
+     "pos": 5,
+     "neu": 3,
+     "neg": 2
+    },
+    {
+     "name": "併購與 IPO",
+     "n": 9,
+     "pos": 3,
+     "neu": 6,
+     "neg": 0
+    },
+    {
+     "name": "加密貨幣",
+     "n": 7,
+     "pos": 0,
+     "neu": 6,
+     "neg": 1
+    },
+    {
+     "name": "金融與銀行",
+     "n": 6,
+     "pos": 1,
+     "neu": 3,
+     "neg": 2
+    },
+    {
+     "name": "能源與原物料",
+     "n": 4,
+     "pos": 2,
+     "neu": 2,
+     "neg": 0
+    },
+    {
+     "name": "消費與零售",
+     "n": 3,
+     "pos": 1,
+     "neu": 1,
+     "neg": 1
+    },
+    {
+     "name": "醫療與製藥",
+     "n": 1,
+     "pos": 0,
+     "neu": 1,
+     "neg": 0
+    },
+    {
+     "name": "經濟數據",
+     "n": 1,
+     "pos": 1,
+     "neu": 0,
+     "neg": 0
+    }
+   ],
+   "pos": 20,
+   "neg": 21,
+   "neu": 68,
+   "score": -1,
+   "mentions": [
+    {
+     "t": "MU",
+     "pct": null,
+     "n": 9,
+     "sent": 5,
+     "title": "Stocks close higher for third day but Micron weighs on chip rally"
+    },
+    {
+     "t": "NVDA",
+     "pct": null,
+     "n": 6,
+     "sent": 0,
+     "title": "Nvidia board consulted US national security officials before Huang’s return"
+    },
+    {
+     "t": "NKE",
+     "pct": null,
+     "n": 4,
+     "sent": -4,
+     "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge"
+    },
+    {
+     "t": "FRT",
+     "pct": null,
+     "n": 3,
+     "sent": 0,
+     "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+    },
+    {
+     "t": "BAC",
+     "pct": null,
+     "n": 3,
+     "sent": 0,
+     "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
+    },
+    {
+     "t": "COF",
+     "pct": null,
+     "n": 2,
+     "sent": 0,
+     "title": "Sparta Capital CEO resigns"
+    },
+    {
+     "t": "NDAQ",
+     "pct": null,
+     "n": 2,
+     "sent": 0,
+     "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain"
+    },
+    {
+     "t": "AMZN",
+     "pct": null,
+     "n": 2,
+     "sent": 1,
+     "title": "Amazon signs deal with rival Zipline to boost drone deliveries"
+    },
+    {
+     "t": "DRI",
+     "pct": null,
+     "n": 2,
+     "sent": 2,
+     "title": "Darden Stock Hits 52-Week High With Olive Garden Momentum and Exclusive Uber Deal"
+    },
+    {
+     "t": "UBER",
+     "pct": null,
+     "n": 2,
+     "sent": 2,
+     "title": "Darden Stock Hits 52-Week High With Olive Garden Momentum and Exclusive Uber Deal"
+    },
+    {
+     "t": "AAPL",
+     "pct": null,
+     "n": 2,
+     "sent": 1,
+     "title": "What's Going On With Apple Stock Friday?"
+    },
+    {
+     "t": "SCHW",
+     "pct": null,
+     "n": 2,
+     "sent": 0,
+     "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear"
+    }
+   ],
+   "top": [
+    {
+     "source": "CNBC",
+     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+     "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+     "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+     "published": "2026-12-18T07:57:44+00:00",
+     "relevant": true,
+     "topics": [
+      "消費與零售"
+     ],
+     "topic": "消費與零售",
+     "sent": 2,
+     "tickers": [
+      {
+       "t": "DRI",
+       "pct": null
+      },
+      {
+       "t": "UBER",
+       "pct": null
+      }
+     ]
+    },
+    {
+     "source": "Investing.com",
+     "title": "Stocks close higher for third day but Micron weighs on chip rally",
+     "summary": "",
+     "link": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+     "published": "2026-12-18T16:30:21+00:00",
+     "relevant": true,
+     "topics": [
+      "AI 與科技"
+     ],
+     "topic": "AI 與科技",
+     "sent": 2,
+     "tickers": [
+      {
+       "t": "MU",
+       "pct": null
+      }
+     ]
+    },
+    {
+     "source": "CNBC",
+     "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+     "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+     "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "published": "2026-12-17T14:15:31+00:00",
+     "relevant": true,
+     "topics": [
+      "財報與財測"
+     ],
+     "topic": "財報與財測",
+     "sent": -2,
+     "tickers": [
+      {
+       "t": "NKE",
+       "pct": null
+      }
+     ]
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
+     "summary": "",
+     "link": "https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "published": "2026-12-18T14:32:10+00:00",
+     "relevant": true,
+     "topics": [
+      "聯準會與利率",
+      "財報與財測"
+     ],
+     "topic": "聯準會與利率",
+     "sent": 2,
+     "tickers": []
+    },
+    {
+     "source": "MarketWatch",
+     "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+     "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+     "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+     "published": "2026-12-18T12:47:00+00:00",
+     "relevant": true,
+     "topics": [
+      "金融與銀行"
+     ],
+     "topic": "金融與銀行",
+     "sent": -2,
+     "tickers": []
+    },
+    {
+     "source": "CNBC 市場",
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+     "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "published": "2026-12-17T05:51:23+00:00",
+     "relevant": true,
+     "topics": [
+      "AI 與科技"
+     ],
+     "topic": "AI 與科技",
+     "sent": -2,
+     "tickers": []
+    }
+   ]
+  }
+ },
+ "news": [
+  {
+   "source": "Investing.com",
+   "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
+   "published": "2026-12-18T17:18:35+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Investing.com",
+   "title": "Vietnam’s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
+   "published": "2026-12-18T17:18:22+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "BA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684806-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T16:40:09+00:00",
+   "relevant": true,
+   "topics": [
+    "能源與原物料"
+   ],
+   "topic": "能源與原物料",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Stocks close higher for third day but Micron weighs on chip rally",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "published": "2026-12-18T16:30:21+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 2,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "2026-12-18T16:15:00+00:00",
+   "relevant": true,
+   "topics": [
+    "消費與零售"
+   ],
+   "topic": "消費與零售",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
+   "published": "2026-12-18T16:00:22+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "SEC scraps decades-old stock trading rule in major market overhaul",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940",
+   "published": "2026-12-18T15:58:22+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684805-energy-transfer-pipeline-for-oracle-openai-new-mexico-data-center-delayed-by-three-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T15:57:10+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "能源與原物料"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "ORCL",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "summary": "“He’s promised to pay me back in full by the end of March.”",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-18T15:45:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Investing.com",
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/un-to-pick-caretaker-chief-after-no-deal-on-secretarygeneral-diplomat-says-5095849",
+   "published": "2026-12-18T15:42:20+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "published": "2026-12-18T15:35:23+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-18T15:32:00+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "金融與銀行"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Nvidia board consulted US national security officials before Huang’s return",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+   "published": "2026-12-18T15:30:37+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
+   "published": "2026-12-18T15:19:15+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "published": "2026-12-18T15:14:06+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+   "published": "2026-12-18T15:12:00+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+   "published": "2026-12-18T14:54:53+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Quest Diagnostics data breach impacts 2.45M customers",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684803-quest-diagnostics-data-breach-impacts-2_45m-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T14:49:40+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "DGX",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "published": "2026-12-18T14:43:03+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Sparta Capital CEO resigns",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684804-sparta-capital-ceo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T14:42:19+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "COF",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Gold resumes sharp slide on Fed rate-hike outlook",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T14:40:19+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "財報與財測",
+    "能源與原物料"
+   ],
+   "topic": "聯準會與利率",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T14:32:10+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "財報與財測"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 2,
+   "tickers": []
+  },
+  {
+   "source": "Investing.com",
+   "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+   "summary": "",
+   "link": "https://www.investing.com/news/stock-market-news/nike-plans-to-freeze-hiring-cut-back-on-travel-bloomberg-news-reports-5095425",
+   "published": "2026-12-18T14:31:31+00:00",
+   "relevant": true,
+   "topics": [
+    "消費與零售"
+   ],
+   "topic": "消費與零售",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "NKE",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "Lumine Group appoints new COO",
+   "summary": "",
+   "link": "https://seekingalpha.com/news/4684801-lumine-group-appoints-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "published": "2026-12-18T14:22:44+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "published": "2026-12-18T14:13:40+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "published": "2026-12-18T14:01:00+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "published": "2026-12-18T13:47:27+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "published": "2026-12-18T13:47:00+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Anthropic Tops $2 Trillion, Nike Stock Eyes Its Worst Year Ever: This Week on Wall Street",
+   "summary": "By Tuesday night, the S&P 500 had almost nothing left to show for 2026, and the artificial intelligence trade looked out of buyers.\n\n\n\nThree days later, the index had its first weekly gain of December, and a company that went public a month ago was worth more than $2 trillion.\n\n\n\nThe turn came Thurs",
+   "link": "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street",
+   "published": "2026-12-18T13:40:48+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NKE",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "published": "2026-12-18T13:38:05+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "published": "2026-12-18T13:37:00+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Forget Bitcoin, XRP: This Altcoin Could Go 100X If Standard Chartered Is Right",
+   "summary": "Standard Chartered is sticking with its bullish call on Arbitrum (CRYPTO: ARB), which the bank projected in September could climb nearly 100-fold to $10 by 2030, even after slashing its Bitcoin (CRYPTO: BTC) forecasts this month.\n\n\n\nStandard Chartered Sticks With Its $10 Arbitrum Call\n\n\n\nGeoffrey Ke",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64321890/forget-bitcoin-xrp-this-altcoin-could-go-100x-if-standard-chartered-is-right",
+   "published": "2026-12-18T13:30:08+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "published": "2026-12-18T13:27:34+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "published": "2026-12-18T13:26:06+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
+   "summary": "U.S. Bitcoin (CRYPTO: BTC) ETFs posted a $7.1 billion net outflow in 2026 through Dec. 15, their first down year after two straight years of record inflows.\n\n\n\nThe funds had pulled in $56.6 billion over 2024 and 2025. This year’s flows tracked price swings instead of buffering them:\n\n\n\n\nJanuary: $1.",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64319998/bitcoin-etfs-face-first-ever-7b-annual-outflows-what-is-going-on",
+   "published": "2026-12-18T13:00:08+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "published": "2026-12-18T12:47:00+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": -2,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "published": "2026-12-18T12:06:55+00:00",
+   "relevant": true,
+   "topics": [
+    "能源與原物料",
+    "政策與地緣政治"
+   ],
+   "topic": "能源與原物料",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says",
+   "summary": "Bitcoin (CRYPTO: BTC) is approaching a potential cycle bottom between $30,000 and $40,000, according to cryptocurrency analyst Benjamin Cowen.\n\n\n\nSpeaking on Scott Melker’s The Wolf of All Streets podcast, Cowen highlighted several indicators suggesting Bitcoin is approaching the end of its bear mar",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64315812/has-bitcoins-bottoming-process-begun-40000-is-enough-analyst-says",
+   "published": "2026-12-18T12:00:07+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "published": "2026-12-18T11:58:58+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "加密貨幣"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "MSFT",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "published": "2026-12-18T11:54:20+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "經濟數據",
+    "AI 與科技"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
+   "summary": "U.S. spot Bitcoin ETFs are facing their toughest test since launching in January 2024, with record redemptions raising questions about investor conviction as tighter monetary conditions weigh on risk assets.\n\n\n\nThe funds lost a record $6.2 billion in November, and almost $1.7 billion so far this mon",
+   "link": "https://www.benzinga.com/etfs/sector-etfs/26/12/64314746/bitcoin-etfs-face-a-reality-check-what-qqqs-2002-crash-says-about-their-future",
+   "published": "2026-12-18T11:39:58+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "published": "2026-12-18T11:31:31+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "併購與 IPO"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    },
+    {
+     "t": "NDAQ",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "published": "2026-12-18T11:25:48+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "AMZN",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "published": "2026-12-18T11:20:57+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "GOOGL",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "QUICK SPARK: Nike Stock Heads for Worst Year Ever, Topping 1984, When It Signed Michael Jordan",
+   "summary": "In 1984, Nike Inc. (NYSE:NKE) was in trouble. The running boom was fading, Reebok owned the aerobics craze and the stock lost about 46%, its worst year ever.\n\n\n\nSo Nike bet its future on a rookie named Michael Jordan.\n\n\n\nFour decades later, the stock is doing worse. This time, the rescue has yet to ",
+   "link": "https://www.benzinga.com/markets/equities/26/12/64312877/nike-stock-worst-year-ever-1984-michael-jordan",
+   "published": "2026-12-18T11:09:49+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "NKE",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies",
+   "summary": "Quantum computing stocks rallied broadly on Friday as investors cheered new contracts and the National Security Agency’s call for faster adoption of post-quantum cryptography continued to lift the sector.\n\n\n\n      •D-Wave Quantum stock is among today’s top performers. What’s driving QBTS stock highe",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64310897/quantum-stock-tracker-nsa-encryption-warning-sets-off-a-month-of-rallies",
+   "published": "2026-12-18T10:38:35+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Warren Buffett’s will is full of information — but is it too much information?",
+   "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "published": "2026-12-18T10:37:00+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Benzinga",
+   "title": "Cintas Has Room to Run, but a Cooling Job Market Poses Risks: Analyst",
+   "summary": "Cintas Corporation (NASDAQ:CTAS) posted a strong beat-and-raise second quarter, supported by volume-driven organic growth, customer acquisition, cross-selling opportunities, and technology investments, RBC Capital said.RBC Capital analyst Ashish Sabadra reiterated a Sector Perform rating on Cintas o",
+   "link": "https://www.benzinga.com/analyst-stock-ratings/reiteration/26/12/64310566/cintas-has-room-to-run-but-a-cooling-job-market-poses-risks-analyst",
+   "published": "2026-12-18T10:33:46+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "AI 與科技",
+    "併購與 IPO"
+   ],
+   "topic": "財報與財測",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "CTAS",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+   "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "published": "2026-12-18T10:25:00+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治",
+    "消費與零售"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Figma Analyst Turns Bearish: Cites Growth Slowdown as Tailwinds Fade, AI Tools Pose Stiff Competition",
+   "summary": "Figma Inc (NYSE:FIG) shares remained under pressure after another downgrade followed Piper Sandler’s move on Tuesday to cut its rating on the company from Overweight to Neutral.\n\n\n\nHeading into 2027, Figma’s past growth drivers seem to be fading, while AI tools are posing stiff competition and the c",
+   "link": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64309240/figma-analyst-turns-bearish-cites-growth-slowdown-as-tailwinds-fade-ai-tools-pose-stiff-competition",
+   "published": "2026-12-18T10:15:58+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Why Is Jupiter Neurosciences Stock Skyrocketing Friday?",
+   "summary": "Jupiter Neurosciences Inc. (NASDAQ:JUNS) stock more than tripled Friday after the biotechnology company announced the completion of its all-stock acquisition of privately held Vibes Therapeutics Inc. and secured commitments for an $80 million private placement.\n\n\n\nThe acquisition pivots Jupiter, pre",
+   "link": "https://www.benzinga.com/m-a/26/12/64308958/why-is-jupiter-neurosciences-stock-skyrocketing-friday",
+   "published": "2026-12-18T10:11:04+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "併購與 IPO",
+    "醫療與製藥"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "CarMax Stock Surges Again Friday: What's Going On?",
+   "summary": "CarMax Inc. (NYSE:KMX) stock surged Friday after the used-car retailer reported better-than-expected third-quarter results on Thursday, driven by operational efficiencies and resilient consumer demand.The strong results prompted several Wall Street analysts to raise their price forecasts for the sto",
+   "link": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64307909/carmax-stock-surges-again-friday-whats-going-on",
+   "published": "2026-12-18T09:55:25+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "消費與零售"
+   ],
+   "topic": "財報與財測",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+   "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "published": "2026-12-18T09:50:23+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Benzinga",
+   "title": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
+   "summary": "Wall Street extended Thursday’s rebound on Friday, putting the S&P 500 on pace for its best two-day gain of 2026, even as the market’s hottest chip stock fell after a record quarter. Investors pulled money out of memory chipmakers and moved it into cybersecurity, software and consumer stocks.\n\n\n\nThe",
+   "link": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "published": "2026-12-18T09:40:45+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "published": "2026-12-18T09:11:02+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+   "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+   "published": "2026-12-18T08:59:15+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+   "summary": "On Friday, the U.S. Food and Drug Administration (FDA) approved Novo Nordisk A/S’ (NYSE:NVO) Glemway, its once-weekly CagriSema subcutaneous injection, to reduce excess body weight and sustain long-term weight reduction.\n\n\n\nHow Glemway’s Dual-Pathway Combination Works\n\n\n\nGlemway delivers a fixed-dos",
+   "link": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64302451/eli-lillys-zepbound-to-reign-supreme-over-novo-nordisk-despite-new-weight-loss-drug-approval-analyst",
+   "published": "2026-12-18T08:50:30+00:00",
+   "relevant": true,
+   "topics": [
+    "醫療與製藥"
+   ],
+   "topic": "醫療與製藥",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "LLY",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Darden Stock Hits 52-Week High With Olive Garden Momentum and Exclusive Uber Deal",
+   "summary": "Darden Restaurants, Inc. (NYSE:DRI) stock rose Friday after the restaurant operator reported mixed second-quarter results, raised its full-year earnings outlook and announced an expanded delivery partnership with Uber Technologies, Inc. (NYSE:UBER).\n\n\n\nStrong sales growth at Olive Garden helped Dard",
+   "link": "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+   "published": "2026-12-18T08:49:25+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "DRI",
+     "pct": null
+    },
+    {
+     "t": "UBER",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Are Bitcoin Whales Accumulating? Not Quite, VanEck Says",
+   "summary": "VanEck pushed back Thursday against claims that large Bitcoin holders are aggressively buying the dip, pointing instead to security-driven wallet migrations.\n\n\n\nMatthew Sigel, VanEck’s head of digital assets research, wrote on X that apparent accumulation among wallets holding 10,000 to 100,000 BTC ",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64302185/are-bitcoin-whales-accumulating-not-quite-vaneck-says",
+   "published": "2026-12-18T08:47:19+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "What's Going On With Apple Stock Friday?",
+   "summary": "Apple Inc. (NASDAQ:AAPL) stock climbed more than 2% on Friday, outperforming the broader technology sector amid optimism that its expanded partnership with Micron Technology Inc. (NASDAQ:MU) could secure long-term memory chip supplies and ease mounting cost pressures.Meanwhile, broader market streng",
+   "link": "https://www.benzinga.com/markets/tech/26/12/64299065/whats-going-on-with-apple-stock-friday-3",
+   "published": "2026-12-18T08:10:54+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "政策與地緣政治"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "AAPL",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows",
+   "summary": "Ethereum’s (CRYPTO: ETH) latest rally has put the cryptocurrency back in second place by market capitalization, overtaking Tether’s USDT (CRYPTO: USDT/USD) after briefly losing the ranking. But while the rebound has revived hopes of an Ethereum recovery, ETF flows and analyst commentary suggest inve",
+   "link": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows",
+   "published": "2026-12-18T08:08:44+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "published": "2026-12-18T07:57:44+00:00",
+   "relevant": true,
+   "topics": [
+    "消費與零售"
+   ],
+   "topic": "消費與零售",
+   "sent": 2,
+   "tickers": [
+    {
+     "t": "DRI",
+     "pct": null
+    },
+    {
+     "t": "UBER",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Family offices butt heads as they try to boost headcount",
+   "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+   "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "published": "2026-12-18T07:54:28+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+   "summary": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+   "link": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+   "published": "2026-12-18T07:41:19+00:00",
+   "relevant": false
+  },
+  {
+   "source": "Benzinga",
+   "title": "China's Borrowing Costs Hit Record Lows as Deflation Fears Mount — But There's a Bigger Macro Question",
+   "summary": "China’s borrowing costs have fallen to record lows, as investors bet that sluggish economic growth and persistent deflationary pressures will keep interest rates low well into 2027.\n\n\n\n“China’s 10-year government bond yield has hit a record low of around 1.5%, yet bank lending rates remain stuck at ",
+   "link": "https://www.benzinga.com/markets/asia/26/12/64295763/chinas-borrowing-costs-hit-record-lows-as-deflation-fears-mount-but-theres-a-bigger-macro-question",
+   "published": "2026-12-18T07:35:31+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+   "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "published": "2026-12-18T07:30:19+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "SCHW",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "published": "2026-12-18T07:21:21+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "消費與零售"
+   ],
+   "topic": "財報與財測",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+   "published": "2026-12-18T07:15:23+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+   "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+   "published": "2026-12-18T07:08:54+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Stock of the Day: Is This the New Range for Astera Labs?",
+   "summary": "Astera Labs, Inc. (NASDAQ:ALAB) is giving back some of yesterday’s gains. The shares rallied by almost 15% and a new trading range formed. This is why Astera Labs is the Stock of the Day.\n\n\n\n      •Astera Labs stock is gaining positive traction. Why is ALAB stock advancing?\n\n\n\nIn financial markets, ",
+   "link": "https://www.benzinga.com/trading-ideas/technicals/26/12/64292266/stock-of-the-day-is-this-the-new-range-for-astera-labs",
+   "published": "2026-12-18T07:03:14+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "summary": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "published": "2026-12-18T07:00:53+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NDAQ",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "Benzinga",
+   "title": "Why Kevin O'Leary Could 'Easily See' Bitcoin Going to $25,000",
+   "summary": "Kevin O’Leary warned that stalled U.S. cryptocurrency legislation and rising quantum computing concerns are keeping institutional investors out of Bitcoin (CRYPTO: BTC), saying he could “easily see” $25,000 on the downside.\n\n\n\nO’Leary Says Bitcoin Is Stuck in a Regulatory Penalty Box\n\n\n\nIn an interv",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64291891/why-kevin-oleary-could-easily-see-bitcoin-going-to-25000",
+   "published": "2026-12-18T07:00:08+00:00",
+   "relevant": true,
+   "topics": [
+    "加密貨幣"
+   ],
+   "topic": "加密貨幣",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Tilray Eyes Canada's No. 4 Brewer Spot With Carlsberg Deal",
+   "summary": "Tilray Brands, Inc. (NASDAQ:TLRY) stock is trading higher Friday after the company entered into a definitive agreement to acquire Carlsberg Group’s Canadian business for 100 million Canadian dollars (about $71 million), positioning itself to become Canada’s fourth-largest brewer.The acquisition is e",
+   "link": "https://www.benzinga.com/m-a/26/12/64289992/tilray-eyes-canadas-no-4-brewer-spot-with-carlsberg-deal",
+   "published": "2026-12-18T06:42:51+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising",
+   "summary": "Donald Trump suffered one of the heaviest defeats of his presidency in Congress on Thursday. Wall Street celebrated one of its best days of the year.\n\n\n\nThe House voted 415-5 to override his veto of a bill forcing the release of more files about Jeffrey Epstein. The Senate followed, 98-1, and the bi",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64289590/trump-impeachment-odds-stock-market-epstein-files-veto",
+   "published": "2026-12-18T06:39:36+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+   "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+   "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+   "published": "2026-12-18T06:32:46+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "AI 與科技",
+    "能源與原物料"
+   ],
+   "topic": "財報與財測",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Rocket Lab's Iridium Takeover Could Nearly Double Revenue — And Its Stock Price, Analyst Says",
+   "summary": "Rocket Lab Corp. (NASDAQ:RKLB) stock fell in Friday’s premarket trading, giving back some of Thursday’s gains after the company announced the completion of its acquisition of Iridium Communications Inc.\n\n\n\nThe acquisition expands Rocket Lab’s business beyond rocket launches and satellite manufacturi",
+   "link": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64288800/rocket-labs-iridium-takeover-could-nearly-double-revenue-and-its-stock-price-analyst-says",
+   "published": "2026-12-18T06:24:54+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "併購與 IPO"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "CN Energy Stock Hits 52-Week High — What's Going On?",
+   "summary": "CN Energy Group Inc. (NASDAQ:CNEY) stock jumped more than 48% in Friday’s premarket trading to a new 52-week high, extending a surge that began in Thursday’s after-hours session, though the stock remained below its after-hours highs.\n\n\n\nThe sharp gains come just days after the activated carbon manuf",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64288248/cn-energy-stock-hits-52-week-high-whats-going-on",
+   "published": "2026-12-18T06:11:05+00:00",
+   "relevant": true,
+   "topics": [
+    "能源與原物料"
+   ],
+   "topic": "能源與原物料",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "Benzinga",
+   "title": "Bill Ackman Says Stocks Are 'Stupid Cheap': The Last 4 Market Bottoms Came Within 6 Trading Days of His Calls, This Chart Shows",
+   "summary": "Bill Ackman has a habit that Wall Street has learned to respect in recent years. \n\n\n\nWhen fear peaks, he calls stocks cheap, and the selling tends to stop within days.\n\n\n\nOn Wednesday, he did it again. “All the stocks I know are really cheap. Stupid cheap,” the Pershing Square chief executive said o",
+   "link": "https://www.benzinga.com/markets/equities/26/12/64287845/bill-ackman-stocks-cheap-track-record-market-bottom",
+   "published": "2026-12-18T05:59:46+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "published": "2026-12-18T05:49:13+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "published": "2026-12-18T05:24:32+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+   "summary": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+   "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+   "published": "2026-12-18T05:15:02+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 財報",
+   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+   "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "published": "2026-12-18T04:41:17+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "How managers can coach their teams as AI changes the job",
+   "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+   "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "published": "2026-12-18T04:36:59+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+   "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "published": "2026-12-18T03:51:24+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Micron earnings test tech-fueled stock market rally",
+   "summary": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+   "link": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+   "published": "2026-12-18T03:14:04+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測",
+    "AI 與科技"
+   ],
+   "topic": "財報與財測",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+   "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+   "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+   "published": "2026-12-18T02:34:01+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "published": "2026-12-18T02:25:10+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 經濟",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "published": "2026-12-17T19:58:03+00:00",
+   "relevant": true,
+   "topics": [
+    "經濟數據"
+   ],
+   "topic": "經濟數據",
+   "sent": 1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+   "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
+   "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+   "published": "2026-12-17T15:38:41+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "published": "2026-12-17T15:33:36+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC",
+   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "published": "2026-12-17T14:15:31+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": -2,
+   "tickers": [
+    {
+     "t": "NKE",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+   "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "published": "2026-12-17T13:40:31+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "published": "2026-12-17T13:33:21+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "AMZN",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+   "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "published": "2026-12-17T13:15:30+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "聯準會",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "published": "2026-12-17T12:30:00+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "經濟數據",
+    "政策與地緣政治",
+    "金融與銀行"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "FRT",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+   "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "published": "2026-12-17T11:53:03+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "併購與 IPO",
+    "消費與零售"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "published": "2026-12-17T11:40:59+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "經濟數據",
+    "AI 與科技"
+   ],
+   "topic": "聯準會與利率",
+   "sent": -1,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+   "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "published": "2026-12-17T10:01:52+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "聯準會",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "published": "2026-12-17T08:00:00+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "金融與銀行"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "FRT",
+     "pct": null
+    },
+    {
+     "t": "BAC",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "聯準會",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "published": "2026-12-17T08:00:00+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "金融與銀行"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "FRT",
+     "pct": null
+    },
+    {
+     "t": "BAC",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "published": "2026-12-17T07:11:08+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 經濟",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T07:09:51+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "金融與銀行"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "BAC",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "published": "2026-12-17T06:30:01+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "JPM",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "published": "2026-12-17T05:51:23+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": -2,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "published": "2026-12-17T05:06:02+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+   "summary": "Commerce Secretary Howard Lutnick is due to provide his public testimony on his department's enforcement of chip export controls.",
+   "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+   "published": "2026-12-17T04:43:19+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+   "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+   "link": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+   "published": "2026-12-17T04:40:35+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技",
+    "政策與地緣政治",
+    "金融與銀行"
+   ],
+   "topic": "AI 與科技",
+   "sent": -1,
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "published": "2026-12-17T04:17:23+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+   "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+   "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+   "published": "2026-12-17T02:30:01+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 經濟",
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "published": "2026-12-17T00:56:23+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "published": "2026-12-16T21:07:40+00:00",
+   "relevant": false
+  },
+  {
+   "source": "CNBC 經濟",
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "published": "2026-12-16T19:52:12+00:00",
+   "relevant": true,
+   "topics": [
+    "能源與原物料"
+   ],
+   "topic": "能源與原物料",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 科技",
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
+   "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "published": "2026-12-16T19:40:41+00:00",
+   "relevant": true,
+   "topics": [
+    "AI 與科技"
+   ],
+   "topic": "AI 與科技",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 經濟",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-16T16:01:01+00:00",
+   "relevant": true,
+   "topics": [
+    "聯準會與利率",
+    "金融與銀行"
+   ],
+   "topic": "聯準會與利率",
+   "sent": 0,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "published": "2026-12-16T15:48:39+00:00",
+   "relevant": true,
+   "topics": [
+    "政策與地緣政治",
+    "金融與銀行"
+   ],
+   "topic": "政策與地緣政治",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "JPM",
+     "pct": null
+    },
+    {
+     "t": "COF",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "published": "2026-12-16T14:44:02+00:00",
+   "relevant": true,
+   "topics": [
+    "金融與銀行"
+   ],
+   "topic": "金融與銀行",
+   "sent": -2,
+   "tickers": []
+  },
+  {
+   "source": "CNBC 市場",
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "published": "2026-12-16T14:11:21+00:00",
+   "relevant": true,
+   "topics": [],
+   "topic": "市場動態",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "SCHW",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 財報",
+   "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "summary": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "published": "2026-12-16T11:42:05+00:00",
+   "relevant": true,
+   "topics": [
+    "併購與 IPO"
+   ],
+   "topic": "併購與 IPO",
+   "sent": 1,
+   "tickers": [
+    {
+     "t": "MU",
+     "pct": null
+    },
+    {
+     "t": "AAPL",
+     "pct": null
+    }
+   ]
+  },
+  {
+   "source": "CNBC 財報",
+   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+   "summary": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "published": "2026-12-16T05:52:39+00:00",
+   "relevant": true,
+   "topics": [
+    "財報與財測"
+   ],
+   "topic": "財報與財測",
+   "sent": 0,
+   "tickers": [
+    {
+     "t": "UNH",
+     "pct": null
+    }
+   ]
+  }
+ ],
+ "charts": {
+  "dark": {
+   "results": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark/results.png",
+   "reactions": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark/reactions.png",
+   "upcoming": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark/upcoming.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark/news_an.png"
+  },
+  "light": {
+   "results": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light/results.png",
+   "reactions": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light/reactions.png",
+   "upcoming": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light/upcoming.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light/news_an.png"
+  },
+  "dark_en": {
+   "results": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark_en/results.png",
+   "reactions": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark_en/reactions.png",
+   "upcoming": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark_en/upcoming.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/dark_en/news_an.png"
+  },
+  "light_en": {
+   "results": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light_en/results.png",
+   "reactions": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light_en/reactions.png",
+   "upcoming": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light_en/upcoming.png",
+   "news_an": "/home/runner/work/quantpost/quantpost/output/2026-12-18/earnings/charts/light_en/news_an.png"
+  }
+ },
+ "content": {
+  "headline": "財報週報：78% 優於預期，JBL 財報後大漲 21.0%",
+  "key_points": [
+   "9 家公布，7 家 EPS 優於預期（78%）",
+   "財報後最強 JBL +21.0%，最弱 HEI -5.9%",
+   "接下來：BHP（二 12/22）、PAYX（二 12/22）"
+  ],
+  "blocks": {
+   "results": "過去一週 9 家大型公司公布財報，7 家 EPS 優於預期（78%），財報後股價平均 +5.09%。\n・MU（Micron Technology）EPS $39.93，預期 $38.44，優於預期 +3.9%\n・ORCL（Oracle）EPS $2.04，預期 $1.89，優於預期 +7.9%；股價 +9.86%\n・ACN（Accenture）EPS $4.06，預期 $3.93，優於預期 +3.3%；股價 -3.13%\n・CTAS（Cintas）EPS $1.41，預期 $1.36，優於預期 +3.7%；股價 +3.58%\n・NKE（Nike）EPS $0.37，預期 $0.37，符合預期 +0.0%\n・HEI（Heico）EPS $1.77，預期 $1.64，優於預期 +7.9%；股價 -5.86%\n・CCL（Carnival）EPS $0.24，預期 $0.22，優於預期 +9.1%\n・DRI（Darden Restaurants）EPS $2.21，預期 $2.25，低於預期 -1.8%\n・JBL（Jabil）EPS $4.96，預期 $4.05，優於預期 +22.5%；股價 +20.99%",
+   "reactions": "反應最好：JBL +20.99%；最差：HEI -5.86%。EPS 優於預期但股價下跌：ACN、HEI，市場更在意營收與財測。",
+   "upcoming": "接下來的重要財報：\n・二 12/22 盤前 PAYX（Paychex），EPS 預期 $1.29\n・二 12/22 未定 BHP（BHP），EPS 預期 —",
+   "news_an": "共 109 則財經新聞（濾掉 10 則生活、理財專欄等無關內容）。討論最多的是AI 與科技（27 則）、市場動態（16 則）、政策與地緣政治（15 則）。標題整體情緒中性（-1；正面 20、負面 21、中性 68）。被點名最多的個股：MU（9 則）、NVDA（6 則）、NKE（4 則）、FRT（3 則）、BAC（3 則）。"
+  },
+  "market_view": "（目前為範本模式：設定 Claude API 憑證後，這裡會自動產生 AI 解讀。）\n\n【結論】9 家大型公司公布，7 家 EPS 優於預期（78%），驚喜幅度中位數 +3.9%。\n\n【分析】財報後股價 3 漲 2 跌、平均 +5.1%；ACN、HEI 優於預期但股價下跌，市場更在意財測與營收品質。\n\n【觀察】接下來：BHP（二 12/22 未定）、PAYX（二 12/22 盤前）。若大型股財測保守，留意對同產業的連動。",
+  "news_digest": [
+   {
+    "title_zh": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+    "why": "Investing.com"
+   },
+   {
+    "title_zh": "Vietnam’s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+    "why": "Investing.com"
+   },
+   {
+    "title_zh": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+    "why": "Seeking Alpha"
+   },
+   {
+    "title_zh": "Stocks close higher for third day but Micron weighs on chip rally",
+    "why": "Investing.com"
+   },
+   {
+    "title_zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "why": "MarketWatch"
+   }
+  ],
+  "short_post": "12/12–12/18 美股財報｜9 家公布，7 家 EPS 優於預期（78%）；財報後最強 JBL +21.0%，最弱 HEI -5.9%。"
+ },
+ "meta": {
+  "mode": "template",
+  "error": "TypeError: \"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\""
+ },
+ "cover_tiles": [
+  {
+   "label": "公布家數",
+   "value": "9",
+   "delta": "市值 20B 以上",
+   "tone": "muted"
+  },
+  {
+   "label": "EPS 優於預期",
+   "value": "78%",
+   "delta": "7 優於／1 低於",
+   "tone": "muted"
+  },
+  {
+   "label": "驚喜中位數",
+   "value": "+3.9%",
+   "delta": "實際 vs 預期 EPS",
+   "tone": "muted"
+  },
+  {
+   "label": "財報後股價平均",
+   "value": "+5.09%",
+   "delta": "▲ 3 漲 2 跌",
+   "tone": "up"
+  }
+ ],
+ "blocks": [
+  "results",
+  "reactions",
+  "upcoming",
+  "news_an",
+  "news",
+  "market_view"
+ ],
+ "checks": [
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "本週已公布 9 家"
+  },
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "每家都有實際 EPS"
+  },
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "驚喜幅度＝(實際−預期)÷|預期|，逐筆重算一致"
+  },
+  {
+   "level": "ok",
+   "area": "統計",
+   "msg": "統計家數 9 與成績單一致"
+  },
+  {
+   "level": "ok",
+   "area": "統計",
+   "msg": "優於＋低於＋符合預期＝總家數"
+  }
+ ],
+ "check_summary": {
+  "ok": 5,
+  "warn": 0,
+  "error": 0,
+  "status": "ok",
+  "at": "2026-12-19T09:46:19"
+ }
+}

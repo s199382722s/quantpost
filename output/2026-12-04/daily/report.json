@@ -1,0 +1,729 @@
+{
+ "kind": "daily",
+ "label": "美股盤後",
+ "asof": "2026-12-04",
+ "snapshot": {
+  "asof": "2026-12-04",
+  "generated": "2026-12-10T18:03:50",
+  "indices": [
+   {
+    "ticker": "^GSPC",
+    "name": "S&P 500",
+    "name_zh": "標普500",
+    "close": 7297.06982421875,
+    "prev": 7405.97998046875,
+    "chg": -108.91015625,
+    "pct": -1.4705704921863294,
+    "pct_5d": -0.005761023896544426,
+    "pct_1m": -5.092595121112309,
+    "ytd": 6.596593736304879
+   },
+   {
+    "ticker": "^IXIC",
+    "name": "Nasdaq",
+    "name_zh": "那斯達克",
+    "close": 24186.779296875,
+    "prev": 24773.01953125,
+    "chg": -586.240234375,
+    "pct": -2.366446422227564,
+    "pct_5d": 0.2373828586377691,
+    "pct_1m": -6.02152538499956,
+    "ytd": 4.065009291255328
+   },
+   {
+    "ticker": "^DJI",
+    "name": "Dow Jones",
+    "name_zh": "道瓊",
+    "close": 50760.7890625,
+    "prev": 51156.87109375,
+    "chg": -396.08203125,
+    "pct": -0.7742499155668492,
+    "pct_5d": -0.027872693415376126,
+    "pct_1m": -4.864169242531413,
+    "ytd": 5.612391604104028
+   },
+   {
+    "ticker": "^RUT",
+    "name": "Russell 2000",
+    "name_zh": "羅素2000",
+    "close": 2772.909912109375,
+    "prev": 2778.699951171875,
+    "chg": -5.7900390625,
+    "pct": -0.208372230332321,
+    "pct_5d": 0.8220871497596649,
+    "pct_1m": -2.941599975457332,
+    "ytd": 11.72484136431362
+   }
+  ],
+  "index_trend": {
+   "dates": [
+    "11/04",
+    "11/05",
+    "11/06",
+    "11/09",
+    "11/10",
+    "11/11",
+    "11/12",
+    "11/13",
+    "11/16",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "11/23",
+    "11/24",
+    "11/25",
+    "11/27",
+    "11/30",
+    "12/01",
+    "12/02",
+    "12/03",
+    "12/04"
+   ],
+   "series": {
+    "^GSPC": [
+     100.0,
+     95.64,
+     95.95,
+     98.2,
+     97.82,
+     99.1,
+     98.75,
+     98.35,
+     96.46,
+     95.47,
+     95.25,
+     93.33,
+     89.88,
+     94.13,
+     93.66,
+     93.42,
+     94.91,
+     95.53,
+     96.3,
+     96.26,
+     96.32,
+     94.91
+    ],
+    "^IXIC": [
+     100.0,
+     94.48,
+     95.5,
+     98.12,
+     97.39,
+     98.95,
+     98.56,
+     97.67,
+     95.23,
+     94.53,
+     94.92,
+     92.78,
+     87.88,
+     93.6,
+     92.22,
+     91.64,
+     93.76,
+     95.11,
+     96.36,
+     95.93,
+     96.26,
+     93.98
+    ],
+    "^DJI": [
+     100.0,
+     96.56,
+     96.12,
+     98.19,
+     97.89,
+     98.37,
+     98.02,
+     98.11,
+     96.72,
+     95.13,
+     94.08,
+     92.02,
+     90.24,
+     92.95,
+     93.75,
+     94.05,
+     95.16,
+     95.25,
+     95.46,
+     96.07,
+     95.88,
+     95.14
+    ],
+    "^RUT": [
+     100.0,
+     95.55,
+     96.4,
+     99.44,
+     98.75,
+     99.63,
+     97.97,
+     97.67,
+     96.01,
+     94.57,
+     95.01,
+     92.94,
+     90.37,
+     93.44,
+     93.98,
+     94.65,
+     96.27,
+     96.3,
+     96.82,
+     97.35,
+     97.26,
+     97.06
+    ]
+   }
+  },
+  "volume": {
+   "spx_volume": 4973020000.0,
+   "vs_20d": -8.105936631971389
+  },
+  "sectors": [
+   {
+    "ticker": "XLV",
+    "name_zh": "醫療保健",
+    "close": 185.3800048828125,
+    "prev": 182.52000427246094,
+    "chg": 2.8600006103515625,
+    "pct": 1.5669518646746372,
+    "pct_5d": 0.6406123529425933,
+    "pct_1m": -2.2566691430218166,
+    "ytd": 21.239383501631217
+   },
+   {
+    "ticker": "XLRE",
+    "name_zh": "房地產",
+    "close": 44.36000061035156,
+    "prev": 43.88999938964844,
+    "chg": 0.470001220703125,
+    "pct": 1.0708617617661176,
+    "pct_5d": 0.4984169092551394,
+    "pct_1m": -1.684393482988622,
+    "ytd": 12.58659505247477
+   },
+   {
+    "ticker": "XLP",
+    "name_zh": "必需消費",
+    "close": 92.62000274658203,
+    "prev": 91.69999694824219,
+    "chg": 0.9200057983398438,
+    "pct": 1.003277894173893,
+    "pct_5d": -0.06473625204594935,
+    "pct_1m": 0.7396131032399555,
+    "ytd": 21.52991139747762
+   },
+   {
+    "ticker": "XLB",
+    "name_zh": "原物料",
+    "close": 52.59000015258789,
+    "prev": 52.20000076293945,
+    "chg": 0.3899993896484375,
+    "pct": 0.7471252566059849,
+    "pct_5d": 0.8437173803161668,
+    "pct_1m": -2.4304291951866563,
+    "ytd": 17.45401274037295
+   },
+   {
+    "ticker": "XLE",
+    "name_zh": "能源",
+    "close": 62.90999984741211,
+    "prev": 62.83000183105469,
+    "chg": 0.07999801635742188,
+    "pct": 0.12732454882387056,
+    "pct_5d": 2.0107049056006243,
+    "pct_1m": -0.9603284098796072,
+    "ytd": 43.4953908523932
+   },
+   {
+    "ticker": "XLF",
+    "name_zh": "金融",
+    "close": 56.45000076293945,
+    "prev": 56.599998474121094,
+    "chg": -0.14999771118164062,
+    "pct": -0.2650136311403317,
+    "pct_5d": -1.2421257634149585,
+    "pct_1m": -4.645270210404395,
+    "ytd": 4.328010627082168
+   },
+   {
+    "ticker": "XLU",
+    "name_zh": "公用事業",
+    "close": 44.40999984741211,
+    "prev": 44.650001525878906,
+    "chg": -0.24000167846679688,
+    "pct": -0.537517738555271,
+    "pct_5d": 1.5549972840018134,
+    "pct_1m": 1.834439866691162,
+    "ytd": 6.2004651840388725
+   },
+   {
+    "ticker": "XLC",
+    "name_zh": "通訊服務",
+    "close": 108.02999877929688,
+    "prev": 108.62999725341797,
+    "chg": -0.5999984741210938,
+    "pct": -0.5523322188082047,
+    "pct_5d": 0.5117188362348424,
+    "pct_1m": 2.924923515246469,
+    "ytd": -7.39485027577087
+   },
+   {
+    "ticker": "XLY",
+    "name_zh": "非必需消費",
+    "close": 119.94999694824219,
+    "prev": 120.7699966430664,
+    "chg": -0.8199996948242188,
+    "pct": -0.6789763332094134,
+    "pct_5d": -0.01667439548003191,
+    "pct_1m": -1.94556106203565,
+    "ytd": 1.0767033745431975
+   },
+   {
+    "ticker": "XLI",
+    "name_zh": "工業",
+    "close": 170.64999389648438,
+    "prev": 172.3000030517578,
+    "chg": -1.6500091552734375,
+    "pct": -0.9576373337484956,
+    "pct_5d": 3.0744119430716976,
+    "pct_1m": 0.7022230234101645,
+    "ytd": 10.889375242985633
+   },
+   {
+    "ticker": "XLK",
+    "name_zh": "科技",
+    "close": 160.80999755859375,
+    "prev": 167.08999633789062,
+    "chg": -6.279998779296875,
+    "pct": -3.7584528798465078,
+    "pct_5d": 0.4121159458401191,
+    "pct_1m": -8.889519796830736,
+    "ytd": 12.099775063190688
+   }
+  ],
+  "mag7": [
+   {
+    "ticker": "AAPL",
+    "name_zh": "蘋果",
+    "close": 345.8699951171875,
+    "prev": 346.8500061035156,
+    "chg": -0.980010986328125,
+    "pct": -0.2825460484598197,
+    "pct_5d": -3.533779529697012,
+    "pct_1m": -0.966275135662209,
+    "ytd": 27.66679722319003
+   },
+   {
+    "ticker": "META",
+    "name_zh": "Meta",
+    "close": 625.7000122070312,
+    "prev": 627.510009765625,
+    "chg": -1.80999755859375,
+    "pct": -0.28844122490887525,
+    "pct_5d": -0.5183174846948746,
+    "pct_1m": -0.6825377449156789,
+    "ytd": -4.965864922170315
+   },
+   {
+    "ticker": "AMZN",
+    "name_zh": "亞馬遜",
+    "close": 254.52000427246094,
+    "prev": 258.7799987792969,
+    "chg": -4.2599945068359375,
+    "pct": -1.6461838345045776,
+    "pct_5d": 0.15740955570575643,
+    "pct_1m": -4.326577664041875,
+    "ytd": 10.267739449012424
+   },
+   {
+    "ticker": "GOOGL",
+    "name_zh": "Alphabet",
+    "close": 285.1700134277344,
+    "prev": 291.485107421875,
+    "chg": -6.315093994140625,
+    "pct": -2.1665237205414467,
+    "pct_5d": 3.7932813977294533,
+    "pct_1m": -1.22520707457221,
+    "ytd": -8.643720961881218
+   },
+   {
+    "ticker": "TSLA",
+    "name_zh": "特斯拉",
+    "close": 410.6499938964844,
+    "prev": 424.760009765625,
+    "chg": -14.110015869140625,
+    "pct": -3.321879542503603,
+    "pct_5d": 2.6624984741211,
+    "pct_1m": 6.609722810485197,
+    "ytd": -8.687629462369607
+   },
+   {
+    "ticker": "MSFT",
+    "name_zh": "微軟",
+    "close": 450.0,
+    "prev": 467.1099853515625,
+    "chg": -17.1099853515625,
+    "pct": -3.6629457489942063,
+    "pct_5d": -8.694330034058195,
+    "pct_1m": -18.87921995187415,
+    "ytd": -6.180538964350369
+   },
+   {
+    "ticker": "NVDA",
+    "name_zh": "輝達",
+    "close": 138.80999755859375,
+    "prev": 150.57000732421875,
+    "chg": -11.760009765625,
+    "pct": -7.810326886882891,
+    "pct_5d": -7.613893889115975,
+    "pct_1m": -30.52923105072849,
+    "ytd": -25.277646537771826
+   }
+  ],
+  "cross_asset": [
+   {
+    "close": 21.670000076293945,
+    "prev": 18.459999084472656,
+    "chg": 3.210000991821289,
+    "pct": 17.388955314311637,
+    "pct_5d": -8.987817881766336,
+    "pct_1m": -23.101490980772464,
+    "ytd": 44.949835135543914,
+    "ticker": "^VIX",
+    "name_zh": "VIX 恐慌指數",
+    "fmt": "{:.2f}",
+    "mode": "pt"
+   },
+   {
+    "close": 5.021999835968018,
+    "prev": 5.076000213623047,
+    "chg": -0.0540003776550293,
+    "pct": -1.063837182474936,
+    "pct_5d": 1.7423008089036296,
+    "pct_1m": 2.6154430152320884,
+    "ytd": 20.634151023705094,
+    "ticker": "^TNX",
+    "name_zh": "美10年期公債殖利率",
+    "fmt": "{:.2f}%",
+    "mode": "bp",
+    "chg_bp": -5.40003776550293
+   },
+   {
+    "close": 104.9000015258789,
+    "prev": 105.04000091552734,
+    "chg": -0.1399993896484375,
+    "pct": -0.13328197679760567,
+    "pct_5d": 0.8556863487828137,
+    "pct_1m": 3.339571784363593,
+    "ytd": 6.735859614170625,
+    "ticker": "DX-Y.NYB",
+    "name_zh": "美元指數 DXY",
+    "fmt": "{:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 83.1500015258789,
+    "prev": 84.36000061035156,
+    "chg": -1.2099990844726562,
+    "pct": -1.4343279702681566,
+    "pct_5d": 0.08425576947694857,
+    "pct_1m": -5.640037523598352,
+    "ytd": 44.810177947461604,
+    "ticker": "CL=F",
+    "name_zh": "WTI 原油",
+    "fmt": "${:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 3783.300048828125,
+    "prev": 3770.89990234375,
+    "chg": 12.400146484375,
+    "pct": 0.3288378584822116,
+    "pct_5d": 3.9482346223809417,
+    "pct_1m": -7.112692147603116,
+    "ytd": -12.849278668540265,
+    "ticker": "GC=F",
+    "name_zh": "黃金",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   },
+   {
+    "close": 45358.2890625,
+    "prev": 52760.890625,
+    "chg": -7402.6015625,
+    "pct": -14.030471197149163,
+    "pct_5d": -24.35176930672196,
+    "pct_1m": -33.54026090250274,
+    "ytd": -48.167184917950244,
+    "ticker": "BTC-USD",
+    "name_zh": "比特幣",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   }
+  ],
+  "breadth": {
+   "count": 503,
+   "advancers": 284,
+   "decliners": 218,
+   "unchanged": 1,
+   "above_50dma": 65.13944223107569,
+   "above_200dma": 62.6,
+   "new_52w_high": 32,
+   "new_52w_low": 2,
+   "top_gainers": [
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "sector": "Information Technology",
+     "pct": 8.305989802441417,
+     "close": 178.25,
+     "label": "FTNT  Fortinet"
+    },
+    {
+     "ticker": "AKAM",
+     "name": "Akamai Technologies",
+     "sector": "Information Technology",
+     "pct": 7.275233710370621,
+     "close": 108.81999969482422,
+     "label": "AKAM  Akamai Technologie"
+    },
+    {
+     "ticker": "ULTA",
+     "name": "Ulta Beauty",
+     "sector": "Consumer Discretionary",
+     "pct": 5.88263048524027,
+     "close": 673.8900146484375,
+     "label": "ULTA  Ulta Beauty"
+    },
+    {
+     "ticker": "F",
+     "name": "Ford Motor Company",
+     "sector": "Consumer Discretionary",
+     "pct": 5.830387501811307,
+     "close": 11.979999542236328,
+     "label": "F  Ford Motor Company"
+    },
+    {
+     "ticker": "COO",
+     "name": "Cooper Companies (The)",
+     "sector": "Health Care",
+     "pct": 5.676709351488252,
+     "close": 61.060001373291016,
+     "label": "COO  Cooper Companies ("
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "sector": "Information Technology",
+     "pct": -9.531922929443304,
+     "close": 244.3000030517578,
+     "label": "COHR  Coherent Corp."
+    },
+    {
+     "ticker": "ORCL",
+     "name": "Oracle Corporation",
+     "sector": "Information Technology",
+     "pct": -9.443778965343885,
+     "close": 97.5199966430664,
+     "label": "ORCL  Oracle Corporation"
+    },
+    {
+     "ticker": "MPWR",
+     "name": "Monolithic Power Systems",
+     "sector": "Information Technology",
+     "pct": -8.116781430517184,
+     "close": 1339.739990234375,
+     "label": "MPWR  Monolithic Power S"
+    },
+    {
+     "ticker": "AMD",
+     "name": "Advanced Micro Devices",
+     "sector": "Information Technology",
+     "pct": -8.011332629347978,
+     "close": 451.1400146484375,
+     "label": "AMD  Advanced Micro Dev"
+    },
+    {
+     "ticker": "AVGO",
+     "name": "Broadcom",
+     "sector": "Information Technology",
+     "pct": -7.81794784534342,
+     "close": 317.17999267578125,
+     "label": "AVGO  Broadcom"
+    }
+   ]
+  },
+  "backfill": true,
+  "macro_today": []
+ },
+ "news": [],
+ "charts": {
+  "dark": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\trend.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\mag7.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark\\cross_asset.png"
+  },
+  "light": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\trend.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\mag7.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light\\cross_asset.png"
+  },
+  "dark_en": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\trend.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\mag7.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\dark_en\\cross_asset.png"
+  },
+  "light_en": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\trend.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\mag7.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-04\\daily\\charts\\light_en\\cross_asset.png"
+  }
+ },
+ "content": {
+  "headline": "標普500收低（-1.47%），醫療保健類股領漲",
+  "key_points": [
+   "標普500 -1.47%、那斯達克 -2.37%",
+   "類股：醫療保健 +1.57% 最強，科技 -3.76% 最弱",
+   "廣度：284 漲 / 218 跌，63% 站上 200 日線"
+  ],
+  "blocks": {
+   "indices": "標普500 7,297.07（-1.47%）、那斯達克 24,186.78（-2.37%）、道瓊 50,760.79（-0.77%）、羅素2000 2,772.91（-0.21%）。表現最強為羅素2000，最弱為那斯達克。",
+   "trend": "近一個月累計：標普500 -5.1%、那斯達克 -6.0%、道瓊 -4.9%、羅素2000 -2.9%。",
+   "sectors": "11 大類股 5 漲 6 跌。領漲：醫療保健（+1.57%）、房地產（+1.07%）、必需消費（+1.00%）；落後：科技（-3.76%）、工業（-0.96%）、非必需消費（-0.68%）。",
+   "breadth": "S&P 500 成分股 284 家上漲、218 家下跌；站上 50 日線比例 65.1%、站上 200 日線 62.6%；創 52 週新高 32 檔、新低 2 檔。",
+   "movers": "漲幅前段：FTNT（+8.31%）、AKAM（+7.28%）、ULTA（+5.88%）；跌幅前段：COHR（-9.53%）、ORCL（-9.44%）、MPWR（-8.12%）。",
+   "mag7": "七巨頭：蘋果 -0.28%、Meta -0.29%、亞馬遜 -1.65%、Alphabet -2.17%、特斯拉 -3.32%、微軟 -3.66%、輝達 -7.81%。",
+   "cross_asset": "VIX 恐慌指數 21.67（+17.39%）；美10年期公債殖利率 5.02%（-5.4bp）；美元指數 DXY 104.90（-0.13%）；WTI 原油 $83.15（-1.43%）；黃金 $3,783（+0.33%）；比特幣 $45,358（-14.03%）。"
+  },
+  "market_view": "（目前為範本模式：設定 Claude API 憑證後，這裡會自動產生 AI 解讀。）\n\n【結論】標普500 -1.47%、那斯達克 -2.37%，市場指數小跌但多數個股上漲；近 5 日標普 -0.01%、近 1 個月 -5.09%。\n\n【分析】類股方面，醫療保健（+1.57%）最強、科技（-3.76%）最弱；領漲的多是防禦型類股，資金偏保守；廣度 284 漲 218 跌，63% 成分股站上 200 日線，健康；VIX 21.67（+17.4%），避險需求升溫。\n\n【觀察】若站上 200 日線的比例跌破 50%，代表多數個股已轉入長期弱勢。",
+  "news_digest": [],
+  "short_post": "2026-12-04 美股盤後｜標普500收低（-1.47%），醫療保健類股領漲。廣度：284 漲 / 218 跌，63% 站上 200 日線。"
+ },
+ "meta": {
+  "mode": "template"
+ },
+ "cover_tiles": [
+  {
+   "label": "標普500",
+   "value": "7,297",
+   "delta": "▼ -1.47%",
+   "tone": "down"
+  },
+  {
+   "label": "那斯達克",
+   "value": "24,187",
+   "delta": "▼ -2.37%",
+   "tone": "down"
+  },
+  {
+   "label": "道瓊",
+   "value": "50,761",
+   "delta": "▼ -0.77%",
+   "tone": "down"
+  },
+  {
+   "label": "羅素2000",
+   "value": "2,773",
+   "delta": "▼ -0.21%",
+   "tone": "down"
+  }
+ ],
+ "blocks": [
+  "indices",
+  "trend",
+  "sectors",
+  "breadth",
+  "movers",
+  "mag7",
+  "cross_asset",
+  "news",
+  "market_view"
+ ],
+ "checks": [
+  {
+   "level": "ok",
+   "area": "日期",
+   "msg": "資料日 2026-12-04 為交易日"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "四大指數齊全"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "收盤、漲跌點數與漲跌幅三者一致"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "11 大類股齊全"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "類股漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭齊全"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢 22 個交易日、各指數長度一致"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢最後一天與資料日相符"
+  },
+  {
+   "level": "ok",
+   "area": "市場廣度",
+   "msg": "漲跌家數加總 503 家 = 有報價的成分股數"
+  }
+ ],
+ "check_summary": {
+  "ok": 11,
+  "warn": 0,
+  "error": 0,
+  "status": "ok",
+  "at": "2026-12-11T21:54:15"
+ }
+}

@@ -1,0 +1,894 @@
+{
+ "kind": "earnings",
+ "label": "財報週報",
+ "asof": "2026-12-09",
+ "snapshot": {
+  "asof": "2026-12-09",
+  "generated": "2026-12-10T17:13:13",
+  "min_cap": 20000000000.0,
+  "past_range": "12/03–12/09",
+  "upcoming_range": "12/10–12/17",
+  "results": [
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "cap": 1489563420000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 3.83,
+    "n_est": 11,
+    "last_year_eps": null,
+    "date": "2026-12-09",
+    "weekday_tw": "三 12/9",
+    "timing_zh": "盤後",
+    "eps_act": 3.91,
+    "surprise": 2.09,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "RY",
+    "name": "Royal Bank Of Canada",
+    "cap": 262291243000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 4.15,
+    "n_est": 4,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 4.13,
+    "surprise": -0.48,
+    "react_date": "2026-12-03",
+    "reaction": -0.48
+   },
+   {
+    "symbol": "TD",
+    "name": "Toronto Dominion Bank (…",
+    "cap": 184030282000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 2.49,
+    "n_est": 3,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 2.44,
+    "surprise": -2.01,
+    "react_date": "2026-12-03",
+    "reaction": -4.13
+   },
+   {
+    "symbol": "CM",
+    "name": "Canadian Imperial Bank…",
+    "cap": 99093324000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 2.52,
+    "n_est": 3,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 2.58,
+    "surprise": 2.38,
+    "react_date": "2026-12-04",
+    "reaction": 0.54
+   },
+   {
+    "symbol": "ADBE",
+    "name": "Adobe",
+    "cap": 85849735000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 6.33,
+    "n_est": 12,
+    "last_year_eps": null,
+    "date": "2026-12-09",
+    "weekday_tw": "三 12/9",
+    "timing_zh": "盤後",
+    "eps_act": 6.38,
+    "surprise": 0.79,
+    "react_date": null,
+    "reaction": null
+   },
+   {
+    "symbol": "SNPS",
+    "name": "Synopsys",
+    "cap": 80450978000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 4.13,
+    "n_est": 6,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤後",
+    "eps_act": 4.42,
+    "surprise": 7.02,
+    "react_date": "2026-12-09",
+    "reaction": 8.94
+   },
+   {
+    "symbol": "AZO",
+    "name": "AutoZone",
+    "cap": 48588009000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 35.14,
+    "n_est": 10,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤前",
+    "eps_act": 37.51,
+    "surprise": 6.74,
+    "react_date": "2026-12-08",
+    "reaction": -6.74
+   },
+   {
+    "symbol": "VEEV",
+    "name": "Veeva Systems",
+    "cap": 45776712000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 2.34,
+    "n_est": 7,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 2.4,
+    "surprise": 2.56,
+    "react_date": "2026-12-04",
+    "reaction": 2.71
+   },
+   {
+    "symbol": "KR",
+    "name": "Kroger",
+    "cap": 41051820000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.16,
+    "n_est": 9,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 1.23,
+    "surprise": 6.03,
+    "react_date": "2026-12-03",
+    "reaction": 1.21
+   },
+   {
+    "symbol": "SUNB",
+    "name": "Sunbelt Rentals",
+    "cap": 34342395900.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.27,
+    "n_est": 1,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤前",
+    "eps_act": 1.42,
+    "surprise": 11.81,
+    "react_date": "2026-12-08",
+    "reaction": 3.93
+   },
+   {
+    "symbol": "DG",
+    "name": "Dollar General",
+    "cap": 29855932400.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.41,
+    "n_est": 13,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 1.49,
+    "surprise": 5.67,
+    "react_date": "2026-12-03",
+    "reaction": 0.53
+   },
+   {
+    "symbol": "ULTA",
+    "name": "Ulta Beauty",
+    "cap": 27813312500.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 5.67,
+    "n_est": 12,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 5.9,
+    "surprise": 4.06,
+    "react_date": "2026-12-04",
+    "reaction": 5.88
+   },
+   {
+    "symbol": "CASY",
+    "name": "Caseys General Stores",
+    "cap": 26629799900.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 5.73,
+    "n_est": 8,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤後",
+    "eps_act": 5.95,
+    "surprise": 3.84,
+    "react_date": "2026-12-09",
+    "reaction": 2.42
+   },
+   {
+    "symbol": "IOT",
+    "name": "Samsara",
+    "cap": 25397698600.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 0.19,
+    "n_est": 5,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 0.24,
+    "surprise": 26.32,
+    "react_date": "2026-12-04",
+    "reaction": 2.87
+   }
+  ],
+  "reactions": [
+   {
+    "symbol": "RY",
+    "name": "Royal Bank Of Canada",
+    "cap": 262291243000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 4.15,
+    "n_est": 4,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 4.13,
+    "surprise": -0.48,
+    "react_date": "2026-12-03",
+    "reaction": -0.48
+   },
+   {
+    "symbol": "TD",
+    "name": "Toronto Dominion Bank (…",
+    "cap": 184030282000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 2.49,
+    "n_est": 3,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 2.44,
+    "surprise": -2.01,
+    "react_date": "2026-12-03",
+    "reaction": -4.13
+   },
+   {
+    "symbol": "CM",
+    "name": "Canadian Imperial Bank…",
+    "cap": 99093324000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 2.52,
+    "n_est": 3,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 2.58,
+    "surprise": 2.38,
+    "react_date": "2026-12-04",
+    "reaction": 0.54
+   },
+   {
+    "symbol": "SNPS",
+    "name": "Synopsys",
+    "cap": 80450978000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 4.13,
+    "n_est": 6,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤後",
+    "eps_act": 4.42,
+    "surprise": 7.02,
+    "react_date": "2026-12-09",
+    "reaction": 8.94
+   },
+   {
+    "symbol": "AZO",
+    "name": "AutoZone",
+    "cap": 48588009000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 35.14,
+    "n_est": 10,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤前",
+    "eps_act": 37.51,
+    "surprise": 6.74,
+    "react_date": "2026-12-08",
+    "reaction": -6.74
+   },
+   {
+    "symbol": "VEEV",
+    "name": "Veeva Systems",
+    "cap": 45776712000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 2.34,
+    "n_est": 7,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 2.4,
+    "surprise": 2.56,
+    "react_date": "2026-12-04",
+    "reaction": 2.71
+   },
+   {
+    "symbol": "KR",
+    "name": "Kroger",
+    "cap": 41051820000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.16,
+    "n_est": 9,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 1.23,
+    "surprise": 6.03,
+    "react_date": "2026-12-03",
+    "reaction": 1.21
+   },
+   {
+    "symbol": "SUNB",
+    "name": "Sunbelt Rentals",
+    "cap": 34342395900.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.27,
+    "n_est": 1,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤前",
+    "eps_act": 1.42,
+    "surprise": 11.81,
+    "react_date": "2026-12-08",
+    "reaction": 3.93
+   },
+   {
+    "symbol": "DG",
+    "name": "Dollar General",
+    "cap": 29855932400.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.41,
+    "n_est": 13,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤前",
+    "eps_act": 1.49,
+    "surprise": 5.67,
+    "react_date": "2026-12-03",
+    "reaction": 0.53
+   },
+   {
+    "symbol": "ULTA",
+    "name": "Ulta Beauty",
+    "cap": 27813312500.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 5.67,
+    "n_est": 12,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 5.9,
+    "surprise": 4.06,
+    "react_date": "2026-12-04",
+    "reaction": 5.88
+   },
+   {
+    "symbol": "CASY",
+    "name": "Caseys General Stores",
+    "cap": 26629799900.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 5.73,
+    "n_est": 8,
+    "last_year_eps": null,
+    "date": "2026-12-08",
+    "weekday_tw": "二 12/8",
+    "timing_zh": "盤後",
+    "eps_act": 5.95,
+    "surprise": 3.84,
+    "react_date": "2026-12-09",
+    "reaction": 2.42
+   },
+   {
+    "symbol": "IOT",
+    "name": "Samsara",
+    "cap": 25397698600.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 0.19,
+    "n_est": 5,
+    "last_year_eps": null,
+    "date": "2026-12-03",
+    "weekday_tw": "四 12/3",
+    "timing_zh": "盤後",
+    "eps_act": 0.24,
+    "surprise": 26.32,
+    "react_date": "2026-12-04",
+    "reaction": 2.87
+   }
+  ],
+  "upcoming": [
+   {
+    "symbol": "COST",
+    "name": "Costco Wholesale",
+    "cap": 481176420000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 4.9,
+    "n_est": 11,
+    "last_year_eps": 4.34,
+    "date": "2026-12-10",
+    "weekday_tw": "四 12/10",
+    "timing_zh": "盤後"
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle",
+    "cap": 293846680000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 1.56,
+    "n_est": 10,
+    "last_year_eps": 1.95,
+    "date": "2026-12-14",
+    "weekday_tw": "一 12/14",
+    "timing_zh": "盤後"
+   },
+   {
+    "symbol": "HEI",
+    "name": "Heico",
+    "cap": 49929732000.0,
+    "timing": "amc",
+    "fq": "Oct/2026",
+    "eps_est": 1.62,
+    "n_est": 6,
+    "last_year_eps": 1.33,
+    "date": "2026-12-15",
+    "weekday_tw": "二 12/15",
+    "timing_zh": "盤後"
+   },
+   {
+    "symbol": "BHP",
+    "name": "BHP",
+    "cap": 192486670000.0,
+    "timing": "",
+    "fq": "Sep/2026",
+    "eps_est": null,
+    "n_est": 0,
+    "last_year_eps": null,
+    "date": "2026-12-15",
+    "weekday_tw": "二 12/15",
+    "timing_zh": "未定"
+   },
+   {
+    "symbol": "JBL",
+    "name": "Jabil",
+    "cap": 24291678200.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 3.54,
+    "n_est": 3,
+    "last_year_eps": 2.3,
+    "date": "2026-12-16",
+    "weekday_tw": "三 12/16",
+    "timing_zh": "盤前"
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "cap": 169031156000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 3.9,
+    "n_est": 8,
+    "last_year_eps": 3.94,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前"
+   },
+   {
+    "symbol": "CTAS",
+    "name": "Cintas",
+    "cap": 88051401000.0,
+    "timing": "bmo",
+    "fq": "Nov/2026",
+    "eps_est": 1.36,
+    "n_est": 9,
+    "last_year_eps": 1.21,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤前"
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology",
+    "cap": 753447990000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 37.95,
+    "n_est": 8,
+    "last_year_eps": 4.61,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤後"
+   },
+   {
+    "symbol": "NKE",
+    "name": "Nike",
+    "cap": 51064918000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 0.36,
+    "n_est": 11,
+    "last_year_eps": 0.53,
+    "date": "2026-12-17",
+    "weekday_tw": "四 12/17",
+    "timing_zh": "盤後"
+   }
+  ],
+  "scorecard": {
+   "n": 14,
+   "beats": 12,
+   "misses": 2,
+   "inline": 0,
+   "median_surprise": 3.95,
+   "avg_reaction": 1.47,
+   "up": 9,
+   "down": 3,
+   "beat_rate": 86
+  }
+ },
+ "news": [
+  {
+   "source": "CNBC Markets",
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "published": "2026-12-09T23:24:51+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:45:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:05:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:04:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:03:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "published": "2026-12-09T15:24:00+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "published": "2026-12-09T14:59:12+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:52:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+   "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:38:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:33:00+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "published": "2026-12-09T14:31:06+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:27:00+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "published": "2026-12-09T14:10:57+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "published": "2026-12-09T13:38:45+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Here is what changed in the new Fed statement",
+   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "published": "2026-12-09T11:17:00+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T09:41:15+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "2026-12-09T06:35:28+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-08T19:15:59+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "published": "2026-12-08T18:19:47+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+   "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "published": "2026-12-08T09:01:51+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "summary": "Kalshi and S&amp;P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
+   "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "published": "2026-12-08T08:48:19+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T08:05:05+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T06:32:57+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+   "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "published": "2026-12-07T12:42:19+00:00"
+  }
+ ],
+ "charts": {
+  "dark": {
+   "results": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark\\results.png",
+   "reactions": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark\\reactions.png",
+   "upcoming": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark\\upcoming.png"
+  },
+  "light": {
+   "results": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light\\results.png",
+   "reactions": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light\\reactions.png",
+   "upcoming": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light\\upcoming.png"
+  },
+  "dark_en": {
+   "results": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark_en\\results.png",
+   "reactions": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark_en\\reactions.png",
+   "upcoming": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\dark_en\\upcoming.png"
+  },
+  "light_en": {
+   "results": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light_en\\results.png",
+   "reactions": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light_en\\reactions.png",
+   "upcoming": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\earnings\\charts\\light_en\\upcoming.png"
+  }
+ },
+ "content": {
+  "headline": "財報週報：86% 優於預期，SNPS 財報後大漲 8.9%",
+  "key_points": [
+   "14 家公布，12 家 EPS 優於預期（86%）",
+   "財報後最強 SNPS +8.9%，最弱 AZO -6.7%",
+   "接下來：MU（四 12/17）、COST（四 12/10）、ORCL（一 12/14）"
+  ],
+  "blocks": {
+   "results": "過去一週 14 家大型公司公布財報，12 家 EPS 優於預期（86%），財報後股價平均 +1.47%。\n・AVGO（Broadcom）EPS $3.91，預期 $3.83，優於預期 +2.1%\n・RY（Royal Bank Of Canada）EPS $4.13，預期 $4.15，低於預期 -0.5%；股價 -0.48%\n・TD（Toronto Dominion Bank (…）EPS $2.44，預期 $2.49，低於預期 -2.0%；股價 -4.13%\n・CM（Canadian Imperial Bank…）EPS $2.58，預期 $2.52，優於預期 +2.4%；股價 +0.54%\n・ADBE（Adobe）EPS $6.38，預期 $6.33，優於預期 +0.8%\n・SNPS（Synopsys）EPS $4.42，預期 $4.13，優於預期 +7.0%；股價 +8.94%\n・AZO（AutoZone）EPS $37.51，預期 $35.14，優於預期 +6.7%；股價 -6.74%\n・VEEV（Veeva Systems）EPS $2.40，預期 $2.34，優於預期 +2.6%；股價 +2.71%\n・KR（Kroger）EPS $1.23，預期 $1.16，優於預期 +6.0%；股價 +1.21%\n・SUNB（Sunbelt Rentals）EPS $1.42，預期 $1.27，優於預期 +11.8%；股價 +3.93%",
+   "reactions": "反應最好：SNPS +8.94%；最差：AZO -6.74%。EPS 優於預期但股價下跌：AZO，市場更在意營收與財測。",
+   "upcoming": "接下來的重要財報：\n・四 12/10 盤後 COST（Costco Wholesale），EPS 預期 $4.90\n・一 12/14 盤後 ORCL（Oracle），EPS 預期 $1.56\n・二 12/15 盤後 HEI（Heico），EPS 預期 $1.62\n・二 12/15 未定 BHP（BHP），EPS 預期 —\n・三 12/16 盤前 JBL（Jabil），EPS 預期 $3.54\n・四 12/17 盤前 ACN（Accenture），EPS 預期 $3.90\n・四 12/17 盤前 CTAS（Cintas），EPS 預期 $1.36\n・四 12/17 盤後 MU（Micron Technology），EPS 預期 $37.95\n・四 12/17 盤後 NKE（Nike），EPS 預期 $0.36"
+  },
+  "market_view": "（目前為範本模式：設定 Claude API 憑證後，這裡會自動產生 AI 解讀。）\n\n【結論】14 家大型公司公布，12 家 EPS 優於預期（86%），驚喜幅度中位數 +4.0%。\n\n【分析】財報後股價 9 漲 3 跌、平均 +1.5%；AZO 優於預期但股價下跌，市場更在意財測與營收品質。\n\n【觀察】接下來：MU（四 12/17 盤後）、COST（四 12/10 盤後）、ORCL（一 12/14 盤後）、BHP（二 12/15 未定）。若大型股財測保守，留意對同產業的連動。",
+  "news_digest": [
+   {
+    "title_zh": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "why": "CNBC Markets"
+   },
+   {
+    "title_zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "Broadcom’s stock rises as the chip maker expects revenue to double",
+    "why": "MarketWatch"
+   }
+  ],
+  "short_post": "12/03–12/09 美股財報｜14 家公布，12 家 EPS 優於預期（86%）；財報後最強 SNPS +8.9%，最弱 AZO -6.7%。"
+ },
+ "meta": {
+  "mode": "template"
+ },
+ "cover_tiles": [
+  {
+   "label": "公布家數",
+   "value": "14",
+   "delta": "市值 20B 以上",
+   "tone": "muted"
+  },
+  {
+   "label": "EPS 優於預期",
+   "value": "86%",
+   "delta": "12 優於／2 低於",
+   "tone": "muted"
+  },
+  {
+   "label": "驚喜中位數",
+   "value": "+4.0%",
+   "delta": "實際 vs 預期 EPS",
+   "tone": "muted"
+  },
+  {
+   "label": "財報後股價平均",
+   "value": "+1.47%",
+   "delta": "▲ 9 漲 3 跌",
+   "tone": "up"
+  }
+ ],
+ "blocks": [
+  "results",
+  "reactions",
+  "upcoming",
+  "news",
+  "market_view"
+ ],
+ "checks": [
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "本週已公布 14 家"
+  },
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "每家都有實際 EPS"
+  },
+  {
+   "level": "ok",
+   "area": "財報成績單",
+   "msg": "驚喜幅度＝(實際−預期)÷|預期|，逐筆重算一致"
+  },
+  {
+   "level": "ok",
+   "area": "統計",
+   "msg": "統計家數 14 與成績單一致"
+  },
+  {
+   "level": "ok",
+   "area": "統計",
+   "msg": "優於＋低於＋符合預期＝總家數"
+  }
+ ],
+ "check_summary": {
+  "ok": 5,
+  "warn": 0,
+  "error": 0,
+  "status": "ok",
+  "at": "2026-12-11T21:53:16"
+ }
+}

@@ -1,0 +1,992 @@
+{
+ "kind": "daily",
+ "label": "美股盤後",
+ "asof": "2026-12-09",
+ "snapshot": {
+  "asof": "2026-12-09",
+  "generated": "2026-12-10T17:10:28",
+  "indices": [
+   {
+    "ticker": "^GSPC",
+    "name": "S&P 500",
+    "name_zh": "標普500",
+    "close": 7258.06982421875,
+    "prev": 7257.080078125,
+    "chg": 0.98974609375,
+    "pct": 0.013638351555922412,
+    "pct_5d": -1.9346698527093031,
+    "pct_1m": -3.8658601187910424,
+    "ytd": 6.026876403750636
+   },
+   {
+    "ticker": "^IXIC",
+    "name": "Nasdaq",
+    "name_zh": "那斯達克",
+    "close": 24063.380859375,
+    "prev": 24026.109375,
+    "chg": 37.271484375,
+    "pct": 0.15512908808190673,
+    "pct_5d": -2.5340380687162045,
+    "pct_1m": -4.7113338625579315,
+    "ytd": 3.5340804153043637
+   },
+   {
+    "ticker": "^DJI",
+    "name": "Dow Jones",
+    "name_zh": "道瓊",
+    "close": 50735.171875,
+    "prev": 50738.80078125,
+    "chg": -3.62890625,
+    "pct": -0.007152132478738249,
+    "pct_5d": -1.0186807158794497,
+    "pct_1m": -3.1582096211568156,
+    "ytd": 5.559092739212179
+   },
+   {
+    "ticker": "^RUT",
+    "name": "Russell 2000",
+    "name_zh": "羅素2000",
+    "close": 2734.860107421875,
+    "prev": 2716.489990234375,
+    "chg": 18.3701171875,
+    "pct": 0.6762446117430709,
+    "pct_5d": -1.6675972938456018,
+    "pct_1m": -3.7295682916696715,
+    "ytd": 10.191755715158802
+   }
+  ],
+  "index_trend": {
+   "dates": [
+    "11/09",
+    "11/10",
+    "11/11",
+    "11/12",
+    "11/13",
+    "11/16",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "11/23",
+    "11/24",
+    "11/25",
+    "11/27",
+    "11/30",
+    "12/01",
+    "12/02",
+    "12/03",
+    "12/04",
+    "12/07",
+    "12/08",
+    "12/09"
+   ],
+   "series": {
+    "^GSPC": [
+     100.0,
+     99.62,
+     100.92,
+     100.56,
+     100.16,
+     98.23,
+     97.23,
+     97.0,
+     95.04,
+     91.53,
+     95.86,
+     95.38,
+     95.14,
+     96.66,
+     97.28,
+     98.07,
+     98.03,
+     98.09,
+     96.65,
+     95.66,
+     96.12,
+     96.13
+    ],
+    "^IXIC": [
+     100.0,
+     99.26,
+     100.84,
+     100.45,
+     99.54,
+     97.06,
+     96.34,
+     96.74,
+     94.56,
+     89.56,
+     95.39,
+     93.98,
+     93.4,
+     95.55,
+     96.94,
+     98.21,
+     97.77,
+     98.1,
+     95.78,
+     94.35,
+     95.14,
+     95.29
+    ],
+    "^DJI": [
+     100.0,
+     99.7,
+     100.18,
+     99.82,
+     99.92,
+     98.51,
+     96.89,
+     95.82,
+     93.72,
+     91.9,
+     94.67,
+     95.47,
+     95.79,
+     96.92,
+     97.01,
+     97.22,
+     97.84,
+     97.65,
+     96.89,
+     96.24,
+     96.85,
+     96.84
+    ],
+    "^RUT": [
+     100.0,
+     99.32,
+     100.19,
+     98.53,
+     98.23,
+     96.55,
+     95.11,
+     95.55,
+     93.46,
+     90.88,
+     93.98,
+     94.51,
+     95.19,
+     96.81,
+     96.85,
+     97.37,
+     97.9,
+     97.81,
+     97.61,
+     95.93,
+     95.62,
+     96.27
+    ]
+   }
+  },
+  "volume": {
+   "spx_volume": 5412050000.0,
+   "vs_20d": 3.9262123028526164
+  },
+  "sectors": [
+   {
+    "ticker": "XLB",
+    "name_zh": "原物料",
+    "close": 51.779998779296875,
+    "prev": 51.130001068115234,
+    "chg": 0.6499977111816406,
+    "pct": 1.2712648104890922,
+    "pct_5d": 0.42668231215334806,
+    "pct_1m": -2.191159572163026,
+    "ytd": 15.644963275794055
+   },
+   {
+    "ticker": "XLI",
+    "name_zh": "工業",
+    "close": 168.5800018310547,
+    "prev": 166.77000427246094,
+    "chg": 1.80999755859375,
+    "pct": 1.0853256054587979,
+    "pct_5d": -1.3459755302179022,
+    "pct_1m": -0.18354997910714488,
+    "ytd": 9.544282157118467
+   },
+   {
+    "ticker": "XLK",
+    "name_zh": "科技",
+    "close": 160.8699951171875,
+    "prev": 159.5500030517578,
+    "chg": 1.3199920654296875,
+    "pct": 0.8273218678670258,
+    "pct_5d": -1.9503943829951242,
+    "pct_1m": -5.857917532533863,
+    "ytd": 12.141599035112893
+   },
+   {
+    "ticker": "XLRE",
+    "name_zh": "房地產",
+    "close": 44.20000076293945,
+    "prev": 44.06999969482422,
+    "chg": 0.13000106811523438,
+    "pct": 0.29498767645896873,
+    "pct_5d": 0.9362864554467887,
+    "pct_1m": -0.9856600195451981,
+    "ytd": 12.1805121448735
+   },
+   {
+    "ticker": "XLE",
+    "name_zh": "能源",
+    "close": 62.81999969482422,
+    "prev": 62.65999984741211,
+    "chg": 0.15999984741210938,
+    "pct": 0.25534607054218394,
+    "pct_5d": -1.288497332948746,
+    "pct_1m": 1.4207314943913696,
+    "ytd": 43.290103821655656
+   },
+   {
+    "ticker": "XLU",
+    "name_zh": "公用事業",
+    "close": 43.720001220703125,
+    "prev": 43.720001220703125,
+    "chg": 0.0,
+    "pct": 0.0,
+    "pct_5d": -1.7528062456109605,
+    "pct_1m": -0.15985314766092662,
+    "ytd": 4.550417921214822
+   },
+   {
+    "ticker": "XLF",
+    "name_zh": "金融",
+    "close": 56.20000076293945,
+    "prev": 56.369998931884766,
+    "chg": -0.1699981689453125,
+    "pct": -0.3015756114360224,
+    "pct_5d": -1.7654227192730798,
+    "pct_1m": -3.0867405823718386,
+    "ytd": 3.865973385199717
+   },
+   {
+    "ticker": "XLC",
+    "name_zh": "通訊服務",
+    "close": 111.33999633789062,
+    "prev": 111.7699966430664,
+    "chg": -0.43000030517578125,
+    "pct": -0.3847189031855991,
+    "pct_5d": 0.6963883921421887,
+    "pct_1m": 3.7071495015950306,
+    "ytd": -4.557464151879243
+   },
+   {
+    "ticker": "XLY",
+    "name_zh": "非必需消費",
+    "close": 116.70999908447266,
+    "prev": 117.19000244140625,
+    "chg": -0.48000335693359375,
+    "pct": -0.40959411804226686,
+    "pct_5d": -3.831576715963103,
+    "pct_1m": -3.553427795924635,
+    "ytd": -1.6534971501692586
+   },
+   {
+    "ticker": "XLP",
+    "name_zh": "必需消費",
+    "close": 91.38999938964844,
+    "prev": 91.9800033569336,
+    "chg": -0.5900039672851562,
+    "pct": -0.6414480819223467,
+    "pct_5d": -0.305442112893739,
+    "pct_1m": 0.5501155279542758,
+    "ytd": 19.9159694150294
+   },
+   {
+    "ticker": "XLV",
+    "name_zh": "醫療保健",
+    "close": 183.80999755859375,
+    "prev": 185.10000610351562,
+    "chg": -1.290008544921875,
+    "pct": -0.6969251768692231,
+    "pct_5d": -0.0163178741810599,
+    "pct_1m": -2.400044723896777,
+    "ytd": 20.212591425529737
+   }
+  ],
+  "mag7": [
+   {
+    "ticker": "NVDA",
+    "name_zh": "輝達",
+    "close": 132.82000732421875,
+    "prev": 129.86000061035156,
+    "chg": 2.9600067138671875,
+    "pct": 2.2793829508354735,
+    "pct_5d": -12.457153799380116,
+    "pct_1m": -25.5430159806587,
+    "ytd": -28.502098489363647
+   },
+   {
+    "ticker": "AAPL",
+    "name_zh": "蘋果",
+    "close": 352.2699890136719,
+    "prev": 354.04998779296875,
+    "chg": -1.779998779296875,
+    "pct": -0.5027535208778855,
+    "pct_5d": 0.376115332875937,
+    "pct_1m": 0.5268628373938711,
+    "ytd": 30.029149362858256
+   },
+   {
+    "ticker": "GOOGL",
+    "name_zh": "Alphabet",
+    "close": 282.5400085449219,
+    "prev": 284.54998779296875,
+    "chg": -2.009979248046875,
+    "pct": -0.7063712297570968,
+    "pct_5d": -3.042215406913873,
+    "pct_1m": -1.871249266016739,
+    "ytd": -9.486262072911188
+   },
+   {
+    "ticker": "AMZN",
+    "name_zh": "亞馬遜",
+    "close": 257.54998779296875,
+    "prev": 259.42999267578125,
+    "chg": -1.8800048828125,
+    "pct": -0.7246675156646232,
+    "pct_5d": -1.8745050500446614,
+    "pct_1m": -3.514031821147068,
+    "ytd": 11.580443471351254
+   },
+   {
+    "ticker": "META",
+    "name_zh": "Meta",
+    "close": 651.1699829101562,
+    "prev": 660.6199951171875,
+    "chg": -9.45001220703125,
+    "pct": -1.4304762612210808,
+    "pct_5d": 0.7535192958641135,
+    "pct_1m": 1.5279772779483114,
+    "ytd": -1.097371092849042
+   },
+   {
+    "ticker": "MSFT",
+    "name_zh": "微軟",
+    "close": 457.8900146484375,
+    "prev": 476.8800048828125,
+    "chg": -18.989990234375,
+    "pct": -3.9821317815666335,
+    "pct_5d": -3.91362604651615,
+    "pct_1m": -15.848972412472584,
+    "ytd": -4.535568026839732
+   },
+   {
+    "ticker": "TSLA",
+    "name_zh": "特斯拉",
+    "close": 349.0199890136719,
+    "prev": 364.70001220703125,
+    "chg": -15.680023193359375,
+    "pct": -4.299430399925019,
+    "pct_5d": -17.798348518809615,
+    "pct_1m": -7.678878380283017,
+    "ytd": -22.391713051164043
+   }
+  ],
+  "cross_asset": [
+   {
+    "close": 20.729999542236328,
+    "prev": 21.829999923706055,
+    "chg": -1.1000003814697266,
+    "pct": -5.038939007394094,
+    "pct_5d": 12.785639220734947,
+    "pct_1m": 6.526210264711785,
+    "ytd": 38.66220606497323,
+    "ticker": "^VIX",
+    "name_zh": "VIX 恐慌指數",
+    "fmt": "{:.2f}",
+    "mode": "pt"
+   },
+   {
+    "close": 4.936999797821045,
+    "prev": 5.004000186920166,
+    "chg": -0.0670003890991211,
+    "pct": -1.338936582661443,
+    "pct_5d": -2.738384750830991,
+    "pct_1m": 1.5008214755541927,
+    "ytd": 18.592353378591064,
+    "ticker": "^TNX",
+    "name_zh": "美10年期公債殖利率",
+    "fmt": "{:.2f}%",
+    "mode": "bp",
+    "chg_bp": -6.700038909912109
+   },
+   {
+    "close": 104.6500015258789,
+    "prev": 104.73999786376953,
+    "chg": -0.089996337890625,
+    "pct": -0.08592356284718994,
+    "pct_5d": -0.18122359657413156,
+    "pct_1m": 2.9513034480734612,
+    "ytd": 6.481484356635847,
+    "ticker": "DX-Y.NYB",
+    "name_zh": "美元指數 DXY",
+    "fmt": "{:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 82.01000213623047,
+    "prev": 82.29000091552734,
+    "chg": -0.279998779296875,
+    "pct": -0.3402585686981596,
+    "pct_5d": -5.724791182703526,
+    "pct_1m": -5.572822594041627,
+    "ytd": 42.82480799622223,
+    "ticker": "CL=F",
+    "name_zh": "WTI 原油",
+    "fmt": "${:.2f}",
+    "mode": "pct"
+   },
+   {
+    "close": 3801.800048828125,
+    "prev": 3797.10009765625,
+    "chg": 4.699951171875,
+    "pct": 0.12377738408255734,
+    "pct_5d": 3.3238224983863196,
+    "pct_1m": -7.599950204687689,
+    "ytd": -12.423119409738836,
+    "ticker": "GC=F",
+    "name_zh": "黃金",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   },
+   {
+    "close": 50420.12890625,
+    "prev": 47297.51953125,
+    "chg": 3122.609375,
+    "pct": 6.602057372029546,
+    "pct_5d": 11.1596798476574,
+    "pct_1m": -19.95186899137599,
+    "ytd": -42.38280869876522,
+    "ticker": "BTC-USD",
+    "name_zh": "比特幣",
+    "fmt": "${:,.0f}",
+    "mode": "pct"
+   }
+  ],
+  "breadth": {
+   "count": 503,
+   "advancers": 245,
+   "decliners": 257,
+   "unchanged": 1,
+   "above_50dma": 58.76494023904383,
+   "above_200dma": 58.8,
+   "new_52w_high": 7,
+   "new_52w_low": 5,
+   "top_gainers": [
+    {
+     "ticker": "MU",
+     "name": "Micron Technology",
+     "sector": "Information Technology",
+     "pct": 11.114784629363417,
+     "close": 739.0800170898438,
+     "label": "MU  Micron Technology"
+    },
+    {
+     "ticker": "SNPS",
+     "name": "Synopsys",
+     "sector": "Information Technology",
+     "pct": 8.937373867194554,
+     "close": 457.3299865722656,
+     "label": "SNPS  Synopsys"
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "sector": "Financials",
+     "pct": 8.837540673480614,
+     "close": 107.38999938964844,
+     "label": "COIN  Coinbase"
+    },
+    {
+     "ticker": "HOOD",
+     "name": "Robinhood Markets",
+     "sector": "Financials",
+     "pct": 7.163449722474979,
+     "close": 74.3499984741211,
+     "label": "HOOD  Robinhood Markets"
+    },
+    {
+     "ticker": "CMG",
+     "name": "Chipotle Mexican Grill",
+     "sector": "Consumer Discretionary",
+     "pct": 6.946258467077704,
+     "close": 40.79999923706055,
+     "label": "CMG  Chipotle Mexican G"
+    }
+   ],
+   "top_losers": [
+    {
+     "ticker": "OKTA",
+     "name": "Okta, Inc.",
+     "sector": "Information Technology",
+     "pct": -6.6720381172701515,
+     "close": 208.55999755859375,
+     "label": "OKTA  Okta, Inc."
+    },
+    {
+     "ticker": "NTRS",
+     "name": "Northern Trust",
+     "sector": "Financials",
+     "pct": -6.486684414950705,
+     "close": 158.2899932861328,
+     "label": "NTRS  Northern Trust"
+    },
+    {
+     "ticker": "ADBE",
+     "name": "Adobe Inc.",
+     "sector": "Information Technology",
+     "pct": -5.657809241065137,
+     "close": 208.10000610351562,
+     "label": "ADBE  Adobe Inc."
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "sector": "Information Technology",
+     "pct": -4.741005697739064,
+     "close": 175.80999755859375,
+     "label": "FTNT  Fortinet"
+    },
+    {
+     "ticker": "CRM",
+     "name": "Salesforce",
+     "sector": "Information Technology",
+     "pct": -4.695168710380237,
+     "close": 174.77000427246094,
+     "label": "CRM  Salesforce"
+    }
+   ]
+  },
+  "macro_today": [
+   {
+    "id": "2026-12-09T14:00:00-05:00|Federal Funds Rate",
+    "title": "Federal Funds Rate",
+    "title_zh": "聯準會利率決策",
+    "dt": "2026-12-09T14:00:00-05:00",
+    "date_et": "2026-12-09",
+    "tw_time": "12/10 03:00",
+    "weekday_tw": "四",
+    "impact": "High",
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "actual": "4.25%",
+    "surprise": 0.0,
+    "released": true
+   },
+   {
+    "id": "2026-12-09T14:00:00-05:00|FOMC Economic Projections",
+    "title": "FOMC Economic Projections",
+    "title_zh": "FOMC 經濟預測（點陣圖）",
+    "dt": "2026-12-09T14:00:00-05:00",
+    "date_et": "2026-12-09",
+    "tw_time": "12/10 03:00",
+    "weekday_tw": "四",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "surprise": null,
+    "released": true
+   },
+   {
+    "id": "2026-12-09T14:00:00-05:00|FOMC Statement",
+    "title": "FOMC Statement",
+    "title_zh": "FOMC 會後聲明",
+    "dt": "2026-12-09T14:00:00-05:00",
+    "date_et": "2026-12-09",
+    "tw_time": "12/10 03:00",
+    "weekday_tw": "四",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "surprise": null,
+    "released": true
+   },
+   {
+    "id": "2026-12-09T14:30:00-05:00|FOMC Press Conference",
+    "title": "FOMC Press Conference",
+    "title_zh": "鮑爾／主席記者會",
+    "dt": "2026-12-09T14:30:00-05:00",
+    "date_et": "2026-12-09",
+    "tw_time": "12/10 03:30",
+    "weekday_tw": "四",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "surprise": null,
+    "released": true
+   }
+  ],
+  "earnings_next": [
+   {
+    "symbol": "CIEN",
+    "name": "Ciena",
+    "cap": 37400580000.0,
+    "timing": "bmo",
+    "fq": "Oct/2026",
+    "eps_est": 1.76,
+    "n_est": 8,
+    "last_year_eps": 0.64,
+    "date": "2026-12-10",
+    "weekday_tw": "四 12/10",
+    "timing_zh": "盤前"
+   },
+   {
+    "symbol": "COST",
+    "name": "Costco Wholesale",
+    "cap": 481176420000.0,
+    "timing": "amc",
+    "fq": "Nov/2026",
+    "eps_est": 4.9,
+    "n_est": 11,
+    "last_year_eps": 4.34,
+    "date": "2026-12-10",
+    "weekday_tw": "四 12/10",
+    "timing_zh": "盤後"
+   }
+  ]
+ },
+ "news": [
+  {
+   "source": "CNBC Markets",
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "published": "2026-12-09T23:24:51+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:45:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:05:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:04:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "published": "2026-12-09T17:03:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "published": "2026-12-09T15:24:00+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "published": "2026-12-09T14:59:12+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:52:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+   "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:38:00+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:33:00+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "published": "2026-12-09T14:31:06+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "published": "2026-12-09T14:27:00+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "published": "2026-12-09T14:10:57+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "published": "2026-12-09T13:38:45+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Here is what changed in the new Fed statement",
+   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "published": "2026-12-09T11:17:00+00:00"
+  },
+  {
+   "source": "CNBC Economy",
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T09:41:15+00:00"
+  },
+  {
+   "source": "CNBC Markets",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "2026-12-09T06:35:28+00:00"
+  }
+ ],
+ "charts": {
+  "dark": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\trend.png",
+   "macro_today": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\macro_today.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\mag7.png",
+   "earnings_next": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\earnings_next.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark\\cross_asset.png"
+  },
+  "light": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\trend.png",
+   "macro_today": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\macro_today.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\mag7.png",
+   "earnings_next": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\earnings_next.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light\\cross_asset.png"
+  },
+  "dark_en": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\trend.png",
+   "macro_today": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\macro_today.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\mag7.png",
+   "earnings_next": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\earnings_next.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\dark_en\\cross_asset.png"
+  },
+  "light_en": {
+   "indices": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\indices.png",
+   "trend": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\trend.png",
+   "macro_today": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\macro_today.png",
+   "sectors": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\sectors.png",
+   "breadth": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\breadth.png",
+   "movers": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\movers.png",
+   "mag7": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\mag7.png",
+   "earnings_next": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\earnings_next.png",
+   "cross_asset": "C:\\Users\\88691\\quantpost\\output\\2026-12-09\\daily\\charts\\light_en\\cross_asset.png"
+  }
+ },
+ "content": {
+  "headline": "標普500持平（+0.01%），原物料類股領漲、醫療保健落後",
+  "key_points": [
+   "標普500 +0.01%、那斯達克 +0.16%",
+   "類股：原物料 +1.27% 最強，醫療保健 -0.70% 最弱",
+   "廣度：245 漲 / 257 跌，59% 站上 200 日線"
+  ],
+  "blocks": {
+   "indices": "標普500 7,258.07（+0.01%）、那斯達克 24,063.38（+0.16%）、道瓊 50,735.17（-0.01%）、羅素2000 2,734.86（+0.68%）。表現最強為羅素2000，最弱為道瓊。",
+   "trend": "近一個月累計：標普500 -3.9%、那斯達克 -4.7%、道瓊 -3.2%、羅素2000 -3.7%。",
+   "macro_today": "今日公布：\n・四 12/10 03:00 聯準會利率決策，預期 4.25%，前值 4.00%，實際 4.25%\n・四 12/10 03:00 FOMC 經濟預測（點陣圖）\n・四 12/10 03:00 FOMC 會後聲明\n・四 12/10 03:30 鮑爾／主席記者會",
+   "sectors": "11 大類股 5 漲 6 跌。領漲：原物料（+1.27%）、工業（+1.09%）、科技（+0.83%）；落後：醫療保健（-0.70%）、必需消費（-0.64%）、非必需消費（-0.41%）。",
+   "breadth": "S&P 500 成分股 245 家上漲、257 家下跌；站上 50 日線比例 58.8%、站上 200 日線 58.8%；創 52 週新高 7 檔、新低 5 檔。",
+   "movers": "漲幅前段：MU（+11.11%）、SNPS（+8.94%）、COIN（+8.84%）；跌幅前段：OKTA（-6.67%）、NTRS（-6.49%）、ADBE（-5.66%）。",
+   "mag7": "七巨頭：輝達 +2.28%、蘋果 -0.50%、Alphabet -0.71%、亞馬遜 -0.72%、Meta -1.43%、微軟 -3.98%、特斯拉 -4.30%。",
+   "earnings_next": "下一個交易日的重要財報：\n・四 12/10 盤前 CIEN（Ciena），EPS 預期 $1.76\n・四 12/10 盤後 COST（Costco Wholesale），EPS 預期 $4.90",
+   "cross_asset": "VIX 恐慌指數 20.73（-5.04%）；美10年期公債殖利率 4.94%（-6.7bp）；美元指數 DXY 104.65（-0.09%）；WTI 原油 $82.01（-0.34%）；黃金 $3,802（+0.12%）；比特幣 $50,420（+6.60%）。"
+  },
+  "market_view": "（目前為範本模式：設定 Claude API 憑證後，這裡會自動產生 AI 解讀。）\n\n【結論】標普500 +0.01%、那斯達克 +0.16%，市場持平、多空拉鋸；今天公布聯準會升息 1 碼至 4.25%。近 5 日標普 -1.93%、近 1 個月 -3.87%。\n\n【分析】類股方面，原物料（+1.27%）最強、醫療保健（-0.70%）最弱；表現較好的是循環／成長型類股，風險偏好較強；七巨頭中 輝達（+2.28%）最強、特斯拉（-4.30%）最弱；廣度 245 漲 257 跌，59% 成分股站上 200 日線；VIX 20.73（-5.0%），恐慌降溫。\n\n【觀察】數據公布後的利率預期變化，留意殖利率與成長股能否止穩；下一個交易日的財報：CIEN、COST；若站上 200 日線的比例跌破 50%，代表多數個股已轉入長期弱勢。",
+  "news_digest": [
+   {
+    "title_zh": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "why": "CNBC Markets"
+   },
+   {
+    "title_zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "why": "MarketWatch"
+   },
+   {
+    "title_zh": "Broadcom’s stock rises as the chip maker expects revenue to double",
+    "why": "MarketWatch"
+   }
+  ],
+  "short_post": "2026-12-09 美股盤後｜標普500持平（+0.01%），原物料類股領漲、醫療保健落後。廣度：245 漲 / 257 跌，59% 站上 200 日線。"
+ },
+ "meta": {
+  "mode": "template"
+ },
+ "cover_tiles": [
+  {
+   "label": "標普500",
+   "value": "7,258",
+   "delta": "▲ +0.01%",
+   "tone": "up"
+  },
+  {
+   "label": "那斯達克",
+   "value": "24,063",
+   "delta": "▲ +0.16%",
+   "tone": "up"
+  },
+  {
+   "label": "道瓊",
+   "value": "50,735",
+   "delta": "▼ -0.01%",
+   "tone": "down"
+  },
+  {
+   "label": "羅素2000",
+   "value": "2,735",
+   "delta": "▲ +0.68%",
+   "tone": "up"
+  }
+ ],
+ "blocks": [
+  "indices",
+  "trend",
+  "macro_today",
+  "sectors",
+  "breadth",
+  "movers",
+  "mag7",
+  "earnings_next",
+  "cross_asset",
+  "news",
+  "market_view"
+ ],
+ "checks": [
+  {
+   "level": "ok",
+   "area": "日期",
+   "msg": "資料日 2026-12-09 為交易日"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "四大指數齊全"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "四大指數",
+   "msg": "收盤、漲跌點數與漲跌幅三者一致"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "11 大類股齊全"
+  },
+  {
+   "level": "ok",
+   "area": "類股",
+   "msg": "類股漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭齊全"
+  },
+  {
+   "level": "ok",
+   "area": "七巨頭",
+   "msg": "七巨頭漲跌幅在合理範圍"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢 22 個交易日、各指數長度一致"
+  },
+  {
+   "level": "ok",
+   "area": "近一個月走勢",
+   "msg": "走勢最後一天與資料日相符"
+  },
+  {
+   "level": "ok",
+   "area": "市場廣度",
+   "msg": "漲跌家數加總 503 家 = 有報價的成分股數"
+  },
+  {
+   "level": "warn",
+   "area": "今日總經數據",
+   "msg": "FOMC 經濟預測（點陣圖） 已公布但還沒有實際值"
+  },
+  {
+   "level": "warn",
+   "area": "今日總經數據",
+   "msg": "FOMC 會後聲明 已公布但還沒有實際值"
+  },
+  {
+   "level": "warn",
+   "area": "今日總經數據",
+   "msg": "鮑爾／主席記者會 已公布但還沒有實際值"
+  }
+ ],
+ "check_summary": {
+  "ok": 11,
+  "warn": 3,
+  "error": 0,
+  "status": "warn",
+  "at": "2026-12-11T21:53:24"
+ }
+}
